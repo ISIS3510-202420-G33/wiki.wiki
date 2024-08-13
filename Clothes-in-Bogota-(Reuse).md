@@ -20,7 +20,7 @@ _Author: Sebastian Guerrero_
 
 - **Question:** How often do you visit a store or mall with the intentions of looking at or buying clothes?
 
--- **Purpose:** 
+- - **Purpose:** 
 
 
 1. ¿Has utilizado alguna vez aplicaciones de marketplace para comprar o vender artículos usados? ¿Cuáles?
