@@ -1,6 +1,11 @@
 # Kotlin Team
 
-- Sebastian Guerrero - s.guerrero3@uniandes.edu.co - sguerrero3
+
+| Name | Email | GitHub |
+| --- | --- | --- |
+| Sebastian Guerrero | s.guerrero3@uniandes.edu.co | sguerrero3 |
+
+
 - Dionny Santiago Cardenas - 
 - 
 
