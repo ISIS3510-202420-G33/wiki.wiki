@@ -16,6 +16,13 @@ _Author: Sebastian Guerrero_
 
 - **Purpose:** To ensure informed consent and legal compliance for recording the intervew and its intent.
 
+**1. User Interest and Behavior**
+
+- **Question:** How often do you visit a store or mall with the intentions of looking at or buying clothes?
+
+-- **Purpose:** 
+
+
 1. ¿Has utilizado alguna vez aplicaciones de marketplace para comprar o vender artículos usados? ¿Cuáles?
 2. ¿Estás familiarizado/a con el concepto de moda sostenible? ¿Qué opinas al respecto?
 3. ¿Has comprado o donado ropa de segunda mano antes? ¿Por qué medios lo has hecho?
