@@ -3,4 +3,4 @@
 
 # Sprint 1
 - [MS1 Deliverable](https://github.com/ISIS3510-202420-G33/wiki/wiki/MS1)
-- [MS2 Deliverable](https://github.com/ISIS3510-202420-G33/wiki/wiki/MS2)
+- [MS2 Deliverable](https://github.com/ISIS3510-202420-G33/wiki/wiki/MS2-Deliverable)
