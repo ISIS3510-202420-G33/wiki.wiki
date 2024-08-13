@@ -45,7 +45,11 @@ _Author: Sebastian Guerrero_
 
 Describe cómo te gustaría que fuera el proceso de subir un artículo de ropa a la plataforma.
 
-** 6. Conclusion and Next Steps**
+**6. Privacy and Sharing Preferences**
+
+
+
+**7. Conclusion and Next Steps**
 
 
 ## Full Interview 
