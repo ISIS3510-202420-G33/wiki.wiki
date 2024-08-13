@@ -41,10 +41,6 @@ Purpose: To assess the demand for accessibility features and ensure the app is i
 
 **3. User Experience and Design**
 
-Question: What would be your preferred method of interacting with art information (e.g., text, images, audio, video)?
-
-Purpose: To understand user preferences for content presentation and design the app accordingly.
-
 Question: How important is it for you that the app provides accurate and verified information about the artwork?
 
 Purpose: To determine the importance of information credibility and the potential need for partnerships with reliable sources or institutions.
@@ -68,12 +64,6 @@ Purpose: To explore potential monetization strategies and assess user willingnes
 Question: How would you react if the app included a feature to purchase tickets to museums or art exhibitions directly?
 
 Purpose: To investigate additional revenue streams and the app's potential to offer complementary services.
-
-**6. Technology and Usability**
-
-Question: Have you ever used an app with accessibility features? How was your experience?
-
-Purpose: To gather insights into user expectations and experiences with accessibility features, which can inform the design and functionality of your app.
 
 ## Full Interview 
 
