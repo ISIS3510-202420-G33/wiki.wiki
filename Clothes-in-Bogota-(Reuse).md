@@ -18,7 +18,7 @@ _Author: Sebastian Guerrero_
 **1. User Interest and Behavior**
 
 - Question: How often do you visit a store or mall with the intentions of looking at or buying clothes?
-  - Purpose: 
+  - Purpose: To gauge the interviewee relevance and representation of the target audience
 
 
 1. ¿Has utilizado alguna vez aplicaciones de marketplace para comprar o vender artículos usados? ¿Cuáles?
