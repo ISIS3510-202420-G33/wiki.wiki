@@ -36,17 +36,24 @@ _Author: Sebastian Guerrero_
 
 **3. Previous experience**
 
-¿Has utilizado alguna vez aplicaciones de marketplace para comprar o vender artículos usados? ¿Cuáles?
-¿Has comprado o donado ropa de segunda mano antes? ¿Por qué medios lo has hecho?
+- Have you ever used a marketplace app to buy or sell used goods? 
+  - Purpose: 
+
+- Have you ever bought, sold or donated second hand clothes? 
+  - Purpose: 
 
 **4. App functionality**
 
-¿Te interesaría usar una aplicación que conecte a personas para intercambiar ropa usada o donarla a fundaciones? ¿Por qué?
+- Would you use an app that connects people to exchange, buy, sell or even donate second hand clothes? 
+  - Purpose: 
 
+- What are the three top functionalities that you would like to see in this app?
+  - Purpose: 
 
-**5. App Involvement**
+**5. App Use Flow**
 
-Describe cómo te gustaría que fuera el proceso de subir un artículo de ropa a la plataforma.
+- Describe how would you like the process of posting an clothing item for sale in the app.
+  - Purpose: 
 
 **6. Privacy and Sharing Preferences**
 
