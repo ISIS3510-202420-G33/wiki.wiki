@@ -21,9 +21,10 @@ _Author: Sebastian Guerrero_
   - Purpose: To gauge the interviewee relevance and representation of the target audience
 
 - When you buy a new peice of clothing how many times do you use it in average before disposing or never using it again?
-  - Purpose: To understand the interviewee habits and its consumist trends
+  - Purpose: To understand the interviewee habits and its consumer trends
 
-- Have 
+- Dou you think that you use every single piece of clothing that you own? Would you sell or gift it?
+  - Purpose: To understand if the interviewee is likely to want to sell or despose of old clothes that they dont use.
 
 **2. Knowledge on the problem**
 
