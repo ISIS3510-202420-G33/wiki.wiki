@@ -17,9 +17,13 @@ _Author: Sebastian Guerrero_
 
 **1. User Interest and Behavior**
 
-- Question: How often do you visit a store or mall with the intentions of looking at or buying clothes?
+- How often do you visit a store or mall with the intentions of looking at or buying clothes?
   - Purpose: To gauge the interviewee relevance and representation of the target audience
 
+- When you buy a new peice of clothing how many times do you use it in average before disposing or never using it again?
+  - Purpose: To understand the interviewee habits and its consumist trends
+
+- Have 
 
 1. ¿Has utilizado alguna vez aplicaciones de marketplace para comprar o vender artículos usados? ¿Cuáles?
 2. ¿Estás familiarizado/a con el concepto de moda sostenible? ¿Qué opinas al respecto?
