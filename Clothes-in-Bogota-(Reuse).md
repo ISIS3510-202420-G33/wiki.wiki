@@ -10,7 +10,7 @@ _Author: Sebastian Guerrero_
 
 ## Interview Structure
 
-0. Introduction
+**0. Introduction**
 
 - **Question:** Could you please confirm your understanding and agreement for this interview to be recorded for analysis and research purposes?
 
