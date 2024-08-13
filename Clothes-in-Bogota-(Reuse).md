@@ -57,7 +57,8 @@ _Author: Sebastian Guerrero_
 
 **6. Privacy and Sharing Preferences**
 
-
+- What are your main concerns regarding privacy when selling or buying second hand clothes?
+  -Purpose: To gauge privacy concerns and preferences in the context of online schedule sharing.
 
 **7. Conclusion and Next Steps**
 
