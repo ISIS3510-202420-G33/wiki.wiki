@@ -1,10 +1,20 @@
 # Problem Description
 
+The fashion industry is one of the most polluting industries in the world, most of the clothes people use end up in landfills which can be really contaminating. Many times, the disposed items are still in good condition, and can be used more times. Giving them to the right people or institution to be reused can help reduce the impact on the environment.
+
+This issue could be solved by connecting people who want to get rid of clothes with people or institutions who can reuse or repurpose them, giving the clothing items a second life. 
+
 # Interview 1
 _Author: Sebastian Guerrero_
 
 
 ## Interview Structure
+
+0. Introduction
+
+- **Question: **Could you please confirm your understanding and agreement for this interview to be recorded for analysis and research purposes?
+
+- **Purpose: **To ensure informed consent and legal compliance for recording the intervew and its intent.
 
 1. ¿Has utilizado alguna vez aplicaciones de marketplace para comprar o vender artículos usados? ¿Cuáles?
 2. ¿Estás familiarizado/a con el concepto de moda sostenible? ¿Qué opinas al respecto?
