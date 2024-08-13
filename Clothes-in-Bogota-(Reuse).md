@@ -12,9 +12,9 @@ _Author: Sebastian Guerrero_
 
 0. Introduction
 
-- **Question: **Could you please confirm your understanding and agreement for this interview to be recorded for analysis and research purposes?
+- **Question:** Could you please confirm your understanding and agreement for this interview to be recorded for analysis and research purposes?
 
-- **Purpose: **To ensure informed consent and legal compliance for recording the intervew and its intent.
+- **Purpose:** To ensure informed consent and legal compliance for recording the intervew and its intent.
 
 1. ¿Has utilizado alguna vez aplicaciones de marketplace para comprar o vender artículos usados? ¿Cuáles?
 2. ¿Estás familiarizado/a con el concepto de moda sostenible? ¿Qué opinas al respecto?
