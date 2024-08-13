@@ -23,14 +23,16 @@ _Author: Sebastian Guerrero_
 - When you buy a new peice of clothing how many times do you use it in average before disposing or never using it again?
   - Purpose: To understand the interviewee habits and its consumer trends
 
-- Dou you think that you use every single piece of clothing that you own? Would you sell or gift it?
+- Do you think that you use every single piece of clothing that you own? Would you sell or gift it?
   - Purpose: To understand if the interviewee is likely to want to sell or despose of old clothes that they dont use.
 
 **2. Knowledge on the problem**
 
+- Are you familiar with the fast fashion model and how it can afect the environment?
+  - Purpose: 
 
-¿Estás familiarizado/a con el concepto de moda sostenible? ¿Qué opinas al respecto?
-
+- Are you familiar with sustainable fashion trends? What do you think about the idea?
+  - Purpose: 
 
 **3. Previous experience**
 
