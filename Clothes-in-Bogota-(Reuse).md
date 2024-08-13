@@ -15,7 +15,7 @@ _Author: Sebastian Guerrero_
 - Could you please confirm your understanding and agreement for this interview to be recorded for analysis and research purposes?
   - Purpose: To ensure informed consent and legal compliance for recording the intervew and its intent.
 
-**1. User behavior **
+**1. User behavior**
 
 - How often do you visit a store or mall with the intentions of looking at or buying clothes?
   - Purpose: To gauge the interviewee relevance and representation of the target audience
