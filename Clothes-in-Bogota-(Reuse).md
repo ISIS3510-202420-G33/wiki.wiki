@@ -19,7 +19,7 @@ _Author: Sebastian Guerrero_
 ## Insights
 
 # Interview 2
-_Author:  Santiago Najar
+_Author:  Santiago Najar_
 
 
 ## Interview Structure
