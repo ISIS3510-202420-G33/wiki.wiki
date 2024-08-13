@@ -1,7 +1,7 @@
 # Problem Description
 
 # Interview 1
-_Author: Sebastian Guerrero
+_Author: Sebastian Guerrero_
 
 
 ## Interview Structure
