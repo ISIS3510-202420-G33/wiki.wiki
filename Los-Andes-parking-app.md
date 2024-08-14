@@ -69,4 +69,45 @@ https://github.com/user-attachments/assets/b4fd4c57-75ac-4ad9-be90-1fc329c729fc
 
 ## Insights
 
+## 1. Stress from Limited Parking Availability During Peak Hours
+
+**What?** Gabriela experiences significant stress due to the limited availability of parking spaces at the university, particularly after 8 AM, when peak hours make it nearly impossible to find an open spot.
+
+**How?** Despite leaving home early, Gabriela often finds herself anxious and frustrated because the time spent searching for parking can cause her to arrive late to her classes. This situation becomes even more stressful during critical times, such as exam weeks, where the consequences of being late are more severe.
+
+**Why?** Gabriela's stress stems from the unpredictability of finding a parking spot in time, which directly impacts her punctuality and performance in her academic commitments, particularly during exams.
+
+**Who?** This situation involves Gabriela, a university student who values punctuality and academic success, and is negatively impacted by the inefficiencies in the current parking system.
+
+## 2. Financial Concerns Regarding Parking Costs
+
+**What?** Gabriela is concerned about the high costs of parking at the university, particularly when the more affordable options are unavailable, forcing her to pay for more expensive spaces.
+
+**How?** This situation causes Gabriela financial stress, as she sometimes struggles to afford the higher parking fees, yet feels compelled to pay them in order to secure a parking spot and avoid being late.
+
+**Why?** The lack of affordable parking options during peak hours puts Gabriela in a difficult position, where she has to choose between financial strain and risking tardiness to her classes.
+
+**Who?** This issue affects Gabriela, who is a cost-conscious student trying to balance her limited budget with the need to park conveniently near her classes.
+
+## 3. The Need for a User-Friendly Parking Solution
+
+**What?** Gabriela believes that there is a lack of existing tools or solutions to address the parking issues at the university, and she strongly supports the development of an app that could help.
+
+**How?** While Gabriela is enthusiastic about the idea of a parking app, she emphasizes the importance of having an interface that is simple and user-friendly, so that it can be easily adopted by students like herself. She also suggests that the ability to reserve a parking spot in advance would greatly reduce stress and help avoid traffic congestion within the parking areas.
+
+**Why?** Gabriela's emphasis on ease of use and reservation features suggests that she values efficiency and intuitiveness in the tools she uses, and she would likely reject a solution that is complicated or time-consuming to navigate.
+
+**Who?** The primary user would be Gabriela and other students at the university who need a straightforward, effective way to manage their parking needs, including the convenience of reserving a spot.
+
+## 4. Privacy Concerns with Sharing Vehicle Information
+
+**What?** Gabriela expresses concern about the potential sensitivity of the data that a parking app might request, particularly regarding her vehicle information.
+
+**How?** Although she sees the benefit of a parking app, Gabriela is cautious about sharing personal and vehicle-related data, fearing that this information could be misused or compromised.
+
+**Why?** Gabriela's concerns are rooted in a desire to protect her privacy and ensure that any data she shares is secure and only used for its intended purpose.
+
+**Who?** This issue involves Gabriela and other privacy-conscious users who would consider using a parking app but need assurance that their personal data will be handled securely.
+
+
 
