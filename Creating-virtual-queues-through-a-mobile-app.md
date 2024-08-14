@@ -64,7 +64,7 @@ _Author: Daniel Villar_
 
 **6. Impact on Businesses**
 
-- From your perspective, what benefits could a business gain from implementing a mobile solution for queue management?
+- From your perspective, what benefits could a business gain from implementing a mobile solution for queue management? 
   - Purpose: To understand the value a mobile solution could bring to businesses.
 
 
@@ -73,8 +73,6 @@ _Author: Daniel Villar_
 - What factors would motivate you to switch to a new solution for queue management?
   - Purpose: To understand motivations and barriers to adopting new solutions.
 
-- What incentives would you consider important for trying out a new mobile app for queue management?
-  - Purpose: To identify key incentives for the adoption of new solutions.
 
 **8. Conclusion and Recommendations**
 
