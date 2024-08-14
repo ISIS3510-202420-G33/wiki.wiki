@@ -60,6 +60,8 @@ _Author: Santiago Vargas_
 
 ## Full Interview 
 
+https://github.com/user-attachments/assets/d634d5a9-4e58-4e85-833e-d7ae067d15ae
+
 ## Interview Summary
 
 ## Insights
