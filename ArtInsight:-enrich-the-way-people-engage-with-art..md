@@ -55,6 +55,8 @@ https://github.com/user-attachments/assets/0a4303bf-23c3-41d7-924d-7f7d6c485092
 
 ## Interview Summary
 
+https://github.com/user-attachments/assets/94d968a6-e06c-448f-827c-a8f799e9d60d
+
 ## Insights
 
 **Situation 1: Interest and Engagement with Art**
