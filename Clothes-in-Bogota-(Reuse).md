@@ -104,7 +104,10 @@ _Author:  Santiago Najar_
 
 ## Full Interview 
 
-Uploading WhatsApp Audio 2024-08-14 at 3.59.23 PM.mp4…
+
+https://github.com/user-attachments/assets/b437182a-43b2-418d-b520-ad0e6bc33844
+
+
 
 ## Interview Summary
 
