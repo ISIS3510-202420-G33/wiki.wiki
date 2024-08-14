@@ -75,29 +75,29 @@ _Author:  Santiago Najar_
 
 ## Interview Structure
 
-### 1. Identificación del Problema de Demanda
-*Pregunta: ¿Has tenido dificultades para encontrar una manera conveniente de comprar o donar ropa de segunda mano? Si es así, ¿cuáles han sido los principales obstáculos?*
-- Objetivo: Identificar las barreras actuales que enfrentan los usuarios en el mercado de ropa de segunda mano, lo que ayuda a comprender la demanda insatisfecha.
+### 1. Identifying the Demand Problem
+*Question: Have you experienced difficulties finding a convenient way to purchase or donate second-hand clothing? If so, what were the main obstacles?*
+- Objective: To identify the current barriers users face in the second-hand clothing market, helping to understand unmet demand.
 
-### 2. Evaluación del Problema de Interés del Usuario
-*Pregunta: ¿Qué problemas experimentas al intentar intercambiar o donar ropa usada?*
-- Objetivo: Identificar las frustraciones o desafíos específicos que los usuarios enfrentan actualmente, lo que podría impulsar la necesidad de una nueva solución.
+### 2. Assessing the User Interest Problem
+*Question: What problems do you encounter when trying to exchange or donate used clothing?*
+- Objective: To identify specific frustrations or challenges that users currently face, which could drive the need for a new solution.
 
-### 3. Determinación de Funcionalidades Críticas para Resolver Problemas
-*Pregunta: ¿Qué características crees que resolverían mejor los problemas que has encontrado al intentar intercambiar o donar ropa usada?*
-- Objetivo: Identificar las funcionalidades que son clave para superar los obstáculos actuales y mejorar la experiencia del usuario.
+### 3. Determining Critical Features to Solve Problems
+*Question: What features do you think would best address the problems you've found when trying to exchange or donate used clothing?*
+- Objective: To pinpoint the key functionalities needed to overcome current obstacles and improve the user experience.
 
-### 4. Evaluación de Expectativas de Usabilidad para la Solución
-*Pregunta: ¿Qué tan frustrante ha sido para ti usar plataformas o métodos actuales para intercambiar o donar ropa, y cómo podría una nueva solución hacer esto más fácil?*
-- Objetivo: Evaluar la importancia de la facilidad de uso como una solución al problema de la frustración en el intercambio o donación de ropa.
+### 4. Evaluating Usability Expectations for the Solution
+*Question: How frustrating has it been for you to use current platforms or methods for exchanging or donating clothing, and how could a new solution make this easier?*
+- Objective: To assess the importance of ease of use as a solution to the frustration problem in clothing exchange or donation.
 
-### 5. Comparación de Competidores para Abordar Problemas
-*Pregunta: ¿Qué problemas has encontrado en las plataformas actuales que ofrecen servicios similares?*
-- Objetivo: Identificar las debilidades en las soluciones actuales, lo que podría guiar el desarrollo de una solución más efectiva.
+### 5. Comparing Competitors to Address Problems
+*Question: What problems have you encountered with existing platforms that offer similar services?*
+- Objective: To identify weaknesses in current solutions, which could guide the development of a more effective solution.
 
-### 6. Compromiso con la Sostenibilidad como Solución
-*Pregunta: ¿Qué tan relevante es para ti que una aplicación resuelva el problema de sostenibilidad relacionado con la moda, mostrando un compromiso claro y activo con la reducción del desperdicio?*
-- Objetivo: Comprender cómo el enfoque en la sostenibilidad podría resolver problemas específicos de percepción y elección del usuario, guiando estrategias de marketing y desarrollo de producto.
+### 6. Commitment to Sustainability as a Solution
+*Question: How relevant is it for you that an app addresses the sustainability problem in fashion by showing a clear and active commitment to reducing waste?*
+- Objective: To understand how focusing on sustainability could solve specific perception and choice problems for users, guiding marketing and product development strategies.
 
 ## Full Interview 
 
