@@ -8,6 +8,9 @@ This issue could be solved by connecting people who want to get rid of clothes w
 _Author: Sebastian Guerrero_
 
 
+
+
+
 ## Interview Structure
 
 **0. Introduction**
@@ -101,6 +104,38 @@ _Author:  Santiago Najar_
 
 ## Full Interview 
 
+Uploading WhatsApp Audio 2024-08-14 at 3.59.23 PM.mp4…
+
 ## Interview Summary
 
+### 1. Identifying the Demand Problem
+*Question: Have you experienced difficulties finding a convenient way to purchase or donate second-hand clothing? If so, what were the main obstacles?*
+- Answer: In the donation part not exactly, I prefer to donate articles to specifics foundations. Equally I have never experience difficulties to sell clothes, it exists apps already like GoTrendier that allows people to buy and sell second-hand clothing.
+
+### 2. Assessing the User Interest Problem
+*Question: What problems do you encounter when trying to exchange or donate used clothing?*
+- AnsWer: Not experienced problems
+
+### 3. Determining Critical Features to Solve Problems
+*Question: What features do you think would best address the problems you've found when trying to exchange or donate used clothing?*
+- Answer: It should be easy to use. More than a feature is important to have few and very intuitive steps.
+
+### 4. Evaluating Usability Expectations for the Solution
+*Question: How frustrating has it been for you to use current platforms or methods for exchanging or donating clothing, and how could a new solution make this easier?*
+- Answer: Not at all.
+
+### 5. Comparing Competitors to Address Problems
+*Question: What problems have you encountered with existing platforms that offer similar services?*
+- Answer: The commission  is excessively hight por the value they are generating.  
+
+### 6. Commitment to Sustainability as a Solution
+*Question: How relevant is it for you that an app addresses the sustainability problem in fashion by showing a clear and active commitment to reducing waste?*
+- Answer: Is not relevant.
+
 ## Insights
+
+### 1. Not a big Problem
+From what i perceived there was not a real problem in the user. She already knewed how to donate or sell second-hand clothing
+
+### 2. Trust
+Trust is critical for this transactions. The user preferred real stores for her to see the quality and the state of the cloth.This is specially important due to the fact that is used-clothing.
