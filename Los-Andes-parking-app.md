@@ -1,4 +1,4 @@
-# Problem descrpition
+# Problem description
 
 It's well known that Los Andes University's parking lots are limited, all potential users (specially students), have to make long lines and wait tens of minutes for being able to park inside the only parking lot that this institution has. One of the biggest problems is not knowing when a parking lot is free, if are they full or what's the approximate time in line for getting a place to park. 
 Knowing the actual situation, if the potential users of the parking lot could get real time information about the parking lot state, statistics about it or even make a reservation, lots of problems related with it could be solved.  
@@ -60,13 +60,9 @@ _Author: Santiago Vargas_
 
 ## Full Interview 
 
-
-https://github.com/user-attachments/assets/8541831b-1bfa-49dd-91a7-7b19f85ceab2
+https://github.com/user-attachments/assets/d634d5a9-4e58-4e85-833e-d7ae067d15ae
 
 ## Interview Summary
-
-https://github.com/user-attachments/assets/6af22041-8e9a-4309-9a4c-c11ab37eb46a
-
 
 ## Insights
 
