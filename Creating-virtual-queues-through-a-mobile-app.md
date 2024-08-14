@@ -1,1 +1,3 @@
-aca va 
+## Problem Description
+
+Queues can be frustrating and time-consuming, often causing people to wait anywhere from minutes to hours. This waiting time could be better spent on more productive activities, leading to a diminished user experience at various businesses. While reservation and delivery models have addressed this issue in many scenarios, spontaneous queues in daily life remain a challenge. For instance, people often find themselves waiting in line at restaurants, pharmacies, or other service locations.
