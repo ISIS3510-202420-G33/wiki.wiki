@@ -45,7 +45,7 @@ _Author: Daniel Villar_
   - Purpose: To explore specific experiences that may provide insights into the weaknesses of current solutions.
 
 - How much time do you usually spend on a queue?
-  - Purpose: 
+  - Purpose: To gauge the average duration of waiting times experienced by the interviewee.
 
 
 **4. Current Tools and Solutions**
@@ -53,8 +53,33 @@ _Author: Daniel Villar_
 - What tools or methods have you used to try to improve your experience with queues? How have they worked?
   - Purpose: To understand current solutions and their effectiveness.
 
-- Are there any features or functions in these tools that you have found particularly useful or useless?
-  - Purpose: To evaluate the usefulness of current features and identify areas for improvement.
+**5. Opinions on Mobile Solutions**
+
+- How do you think a mobile solution could improve your experience with queues? What features would you like to see in such an application?
+  - Purpose: To gather ideas on how a mobile solution could address existing problems.
+
+- What concerns would you have about using a mobile app for managing queues?
+  - Purpose: To identify concerns about privacy, security, or other aspects of mobile solutions.
+
+
+**6. Impact on Businesses**
+
+- From your perspective, what benefits could a business gain from implementing a mobile solution for queue management?
+  - Purpose: To understand the value a mobile solution could bring to businesses.
+
+
+**7. Motivation to Change**
+
+- What factors would motivate you to switch to a new solution for queue management?
+  - Purpose: To understand motivations and barriers to adopting new solutions.
+
+- What incentives would you consider important for trying out a new mobile app for queue management?
+  - Purpose: To identify key incentives for the adoption of new solutions.
+
+**8. Conclusion and Recommendations**
+
+- Is there any other aspect of your experience with queues that we haven’t discussed and that you think would be important to consider for improving queue management?
+  - Purpose: To ensure all relevant topics have been covered and to gather any additional insights.
 
 
 ## Full Interview 
