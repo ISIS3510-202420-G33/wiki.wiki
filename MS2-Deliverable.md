@@ -5,3 +5,7 @@
 - [ArtInsight: enrich the way people engage with art](https://github.com/ISIS3510-202420-G33/wiki/wiki/ArtInsight:-enrich-the-way-people-engage-with-art.) 
 
 # Journey Maps
+
+## Journey Map 1
+
+![Journey Map](https://github.com/user-attachments/assets/8cd61354-4173-4fc8-aca0-7674ee9fe3e8)
