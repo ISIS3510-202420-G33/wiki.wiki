@@ -58,4 +58,10 @@ _Author: Santiago Vargas_
 - Is there anything else related to parking at the university that you consider important to mention that we haven't discussed?
   - Purpose: To ensure that all relevant points have been covered and to give the interviewee space to share additional information.
 
+## Full Interview 
+
+## Interview Summary
+
+## Insights
+
 
