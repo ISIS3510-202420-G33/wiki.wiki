@@ -56,3 +56,31 @@ https://github.com/user-attachments/assets/0a4303bf-23c3-41d7-924d-7f7d6c485092
 ## Interview Summary
 
 ## Insights
+
+**Situation 1: Interest and Engagement with Art**
+
+- What: The interviewee visits museums about once a month, specifically the Botero Museum, but generally doesn’t frequent them often.
+- How: The interviewee stays engaged with the art world through other means but visits museums less frequently.
+- Why: They enjoy keeping up with the art world but don’t prioritize visiting museums unless the exhibitions change or there is something specific to see.
+- Insight: Frequent app users might not be regular museum-goers but still have a deep interest in art. An app that offers updated content, such as rotating exhibitions or new artist information, could cater to users who engage with art in ways other than visiting museums.
+
+**Situation 2: Seeking Information about Art**
+
+- What: The interviewee frequently seeks information about a piece of art that interests them, particularly focusing on the technique and the artist.
+- How: They actively search for relevant information when they find a piece of art intriguing, often using external resources.
+- Why: Understanding the technique and learning about the artist helps them appreciate the artwork more and possibly discover more works by the same artist.
+- Insight: Users are motivated to learn more about art, especially regarding the technique and artist background. The app should emphasize detailed and accessible information on these aspects, perhaps even offering deep dives or related content to enhance the user’s learning experience.
+
+**Situation 3: App Features and User Interaction**
+
+- What: The interviewee finds it appealing to have an app feature that allows users to leave comments and discuss artworks, but they emphasize the need for moderation to maintain quality discussions.
+- How: They would use the app to engage in conversations about art, provided there’s some form of regulation to prevent negative or judgmental comments.
+- Why: The interviewee values a community aspect where people can share their appreciation of art, but they are concerned about maintaining a respectful and constructive environment.
+- Insight: Community interaction is valuable but requires careful moderation to ensure a positive experience. Implementing community guidelines and moderating content is crucial to creating a respectful and constructive environment for art discussions within the app.
+
+**Situation 4: Accessibility and Additional Features**
+
+- What: The interviewee doesn’t need audio descriptions personally but recognizes their importance for making art accessible to everyone, particularly for people with disabilities.
+- How: They would support the inclusion of accessibility features, even if they wouldn’t use them themselves.
+- Why: The interviewee believes that art should be accessible to everyone, and providing tools like audio descriptions ensures inclusivity for all users.
+- Insight: Inclusivity is a priority even for users who do not need accessibility features themselves. Offering features like audio descriptions can increase the app's appeal by demonstrating a commitment to making art accessible to a broader audience, including those with disabilities.
