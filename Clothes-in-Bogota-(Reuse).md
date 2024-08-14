@@ -155,7 +155,7 @@ How? The user emphasized the need for intuitive steps and an easy-to-use interfa
 Why? A complicated process could deter users from using the platform, leading to a poor user experience.
 Who? This insight is crucial for developers and designers who are creating platforms or apps to facilitate second-hand clothing transactions.
 
-###4. High Commissions as a Barrier
+### 4. High Commissions as a Barrier
 What? High commissions on existing platforms are a significant deterrent for users.
 How? The user expressed dissatisfaction with the high commissions relative to the value provided by these platforms.
 Why? Excessive commissions reduce the attractiveness of using such platforms for selling second-hand clothing.
