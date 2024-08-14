@@ -75,27 +75,27 @@ _Author:  Santiago Najar_
 
 ## Interview Structure
 
-###1. Understanding Market Demand
+### 1. Understanding Market Demand
 **Question: Have you ever purchased or donated second-hand clothing? If so, through what means?**
 - Objective: To find the familiarity and comfort level of potential users with the concept of second-hand clothing, which helps in understanding the existing market demand.
 
-###2. Assessing User Interest
+### 2. Assessing User Interest
 **Question: Would you be interested in using an app that connects people for the purpose of exchanging or donating used clothing? Why or why not?**
 - Objective: To identify the level of interest and potential engagement among target users with the app’s core concept.
 
-###3. Determining Key Features
+### 3. Determining Key Features
 **Question: What features would you consider essential for an app that facilitates the exchange or donation of used clothing?**
 Objective: To pinpoint the must-have functionalities that could drive user adoption and satisfaction.
 
-###4. Evaluating Usability Expectations
+### 4. Evaluating Usability Expectations
 **Question: How important is ease of use in an app for you, especially in an app dealing with clothing exchange or donations?**
 -Objective: To determine the importance of user interface and user experience in the adoption of the app.
 
-###5. Comparing Competitors
+### 5. Comparing Competitors
 **Question: What do you like and dislike about existing platforms that offer similar services?**
 - Objective: To identify strengths and weaknesses of current market competitors, which can inform the development of unique value propositions.
 
-###6. Commitment to Sustainability
+### 6. Commitment to Sustainability
 **Question: How important is it for you that an app shows a clear and active commitment to sustainability?**
 -Objective: To understand the potential impact of the app’s sustainability credentials on user perception and choice, which can guide marketing and branding strategies.
 
