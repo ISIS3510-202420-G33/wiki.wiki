@@ -91,4 +91,47 @@ https://github.com/user-attachments/assets/65283529-95ac-4296-b44c-2510448b6545
 ## Interview Summary
 
 ## Insights
+**1. Emotional Impact of Waiting Times**
+
+- **What?** Adriana describes feeling frustrated, bored, and even angry when faced with long queues and waiting times.
+
+- **How?** Her emotions are visibly negative, with the waiting times causing significant discomfort and affecting her mood and productivity. The frustration is heightened in situations involving urgent needs, like medical emergencies.
+
+- **Why?** The prolonged waiting periods exacerbate her sense of wasted time, which is particularly critical due to her need to use daylight for her work. The emotional impact is tied to the perceived inefficiency and inconvenience of the current queue management systems.
+
+- **Who?** This issue affects individuals who have time-sensitive needs and are dependent on specific resources or services that are subject to long wait times.
+
+
+**2. Challenges with Current Queue Management Methods**
+
+- **What?** Adriana highlights problems with the current methods for managing or minimizing waiting times, such as fixed appointment times that are not always practical or flexible.
+
+- **How?** She experiences difficulty with the rigidity of appointment systems, which may not accommodate her schedule and often lead to wasted time.
+
+- **Why?** The inflexibility in managing appointments or shifts results in inefficiency, where users have to wait excessively or risk missing their appointment if they leave.
+
+- **Who?** This challenge affects users who need more flexibility and better time management solutions in both public and private service environments.
+
+
+
+**3. Potential Benefits of Mobile Solutions**
+
+ - **What?** Adriana suggests that mobile solutions could significantly improve her queuing experience by providing timely updates and notifications.
+
+- **How?** She envisions a system where she could be alerted when it’s her turn, reducing the time spent physically waiting and allowing her to manage her time more effectively.
+
+- **Why?** The potential for saving time and increasing convenience through such a mobile solution is appealing, as it addresses the frustration and inefficiency of current waiting systems.
+
+- **Who?** This benefit would extend to anyone who experiences long wait times and could use technology to streamline and enhance their service experience.
+
+**4. Perceived Value of Efficient Queue Management**
+
+- **What?** Adriana believes that effective queue management, potentially through mobile applications, could benefit both businesses and customers by saving time and reducing frustration.
+
+- **How?** She sees value in reducing the time spent waiting and believes that businesses would benefit from happier customers and improved efficiency.
+
+- **Why?** The core motivation is to enhance the overall experience for both parties by minimizing the negative impact of waiting times and improving customer satisfaction.
+
+- **Who?** This insight is relevant to businesses across various sectors, including healthcare, banking, and retail, where managing customer flow and reducing wait times is crucial.
+
 
