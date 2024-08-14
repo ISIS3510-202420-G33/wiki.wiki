@@ -84,6 +84,9 @@ _Author: Daniel Villar_
 
 https://github.com/user-attachments/assets/65283529-95ac-4296-b44c-2510448b6545
 
+#### Transcription full interview
+
+[Transcription.pdf](https://github.com/user-attachments/files/16607150/Transcription.pdf)
 
 ## Interview Summary
 
