@@ -85,11 +85,11 @@ _Author:  Santiago Najar_
 
 ### 3. Determining Key Features
 **Question: What features would you consider essential for an app that facilitates the exchange or donation of used clothing?**
-Objective: To pinpoint the must-have functionalities that could drive user adoption and satisfaction.
+- Objective: To pinpoint the must-have functionalities that could drive user adoption and satisfaction.
 
 ### 4. Evaluating Usability Expectations
 **Question: How important is ease of use in an app for you, especially in an app dealing with clothing exchange or donations?**
--Objective: To determine the importance of user interface and user experience in the adoption of the app.
+- Objective: To determine the importance of user interface and user experience in the adoption of the app.
 
 ### 5. Comparing Competitors
 **Question: What do you like and dislike about existing platforms that offer similar services?**
