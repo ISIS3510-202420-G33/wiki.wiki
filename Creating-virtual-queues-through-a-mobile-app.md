@@ -90,6 +90,9 @@ https://github.com/user-attachments/assets/65283529-95ac-4296-b44c-2510448b6545
 
 ## Interview Summary
 
+https://github.com/user-attachments/assets/9b39a7ee-1b3f-48dc-9c4c-7a5b5411c0f5
+
+
 ## Insights
 **1. Emotional Impact of Waiting Times**
 
