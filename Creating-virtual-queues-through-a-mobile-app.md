@@ -82,6 +82,9 @@ _Author: Daniel Villar_
 
 ## Full Interview 
 
+https://github.com/user-attachments/assets/65283529-95ac-4296-b44c-2510448b6545
+
+
 ## Interview Summary
 
 ## Insights
