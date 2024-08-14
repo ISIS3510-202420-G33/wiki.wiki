@@ -112,6 +112,14 @@ https://github.com/user-attachments/assets/b4fd4c57-75ac-4ad9-be90-1fc329c729fc
 # Interview 2
 _Author: Dionny S. Cárdenas_
 
+## Full Interview 
+
+https://github.com/user-attachments/assets/a831aba1-f989-4315-85a3-a65a6c250ce3
+
+## Interview Summary
+
+https://github.com/user-attachments/assets/e87eba22-7141-4e69-8075-9fa183e5247e
+
 ## Insights
 
 ## 1. Stress from Limited Parking Availability During Peak Hours
