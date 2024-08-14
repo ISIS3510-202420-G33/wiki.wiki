@@ -51,7 +51,7 @@ _Author: Juan Camilo Neira Campos_
 
 ## Full Interview 
 
-
+https://github.com/user-attachments/assets/0a4303bf-23c3-41d7-924d-7f7d6c485092
 
 ## Interview Summary
 
