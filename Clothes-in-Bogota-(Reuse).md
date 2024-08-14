@@ -137,8 +137,26 @@ https://github.com/user-attachments/assets/b437182a-43b2-418d-b520-ad0e6bc33844
 
 ## Insights
 
-### 1. Not a big Problem
-From what i perceived there was not a real problem in the user. She already knewed how to donate or sell second-hand clothing
+### 1. Not a Significant Problem
+What? The user does not perceive a significant problem with donating or selling second-hand clothing.
+How? She already knows how to effectively donate or sell through established channels and prefers specific foundations for donations.
+Why? This suggests that the market may already be saturated with solutions, or the user is satisfied with existing options.
+Who? This insight is relevant to users who are already familiar with and trust existing methods for second-hand clothing transactions.
 
 ### 2. Trust
-Trust is critical for this transactions. The user preferred real stores for her to see the quality and the state of the cloth.This is specially important due to the fact that is used-clothing.
+What? Trust is critical for transactions involving second-hand clothing.
+How? The user prefers to visit real stores to assess the quality and condition of the clothing in person.
+Why? This is especially important because the clothing is used, and the user wants to ensure the quality before purchasing or donating.
+Who? This applies to users who are cautious about the quality and authenticity of second-hand items and prefer physical verification.
+
+### 3. Simplicity and Usability
+What? Simplicity and usability are essential features for any platform dealing with second-hand clothing.
+How? The user emphasized the need for intuitive steps and an easy-to-use interface.
+Why? A complicated process could deter users from using the platform, leading to a poor user experience.
+Who? This insight is crucial for developers and designers who are creating platforms or apps to facilitate second-hand clothing transactions.
+
+###4. High Commissions as a Barrier
+What? High commissions on existing platforms are a significant deterrent for users.
+How? The user expressed dissatisfaction with the high commissions relative to the value provided by these platforms.
+Why? Excessive commissions reduce the attractiveness of using such platforms for selling second-hand clothing.
+Who? This insight is relevant to both users who are selling on these platforms and the platform developers who need to reconsider their pricing strategies.
