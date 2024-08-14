@@ -75,29 +75,29 @@ _Author:  Santiago Najar_
 
 ## Interview Structure
 
-### 1. Understanding Market Demand
-**Question: Have you ever purchased or donated second-hand clothing? If so, through what means?**
-- Objective: To find the familiarity and comfort level of potential users with the concept of second-hand clothing, which helps in understanding the existing market demand.
+### 1. Identificación del Problema de Demanda
+*Pregunta: ¿Has tenido dificultades para encontrar una manera conveniente de comprar o donar ropa de segunda mano? Si es así, ¿cuáles han sido los principales obstáculos?*
+- Objetivo: Identificar las barreras actuales que enfrentan los usuarios en el mercado de ropa de segunda mano, lo que ayuda a comprender la demanda insatisfecha.
 
-### 2. Assessing User Interest
-**Question: Would you be interested in using an app that connects people for the purpose of exchanging or donating used clothing? Why or why not?**
-- Objective: To identify the level of interest and potential engagement among target users with the app’s core concept.
+### 2. Evaluación del Problema de Interés del Usuario
+*Pregunta: ¿Qué problemas experimentas al intentar intercambiar o donar ropa usada?*
+- Objetivo: Identificar las frustraciones o desafíos específicos que los usuarios enfrentan actualmente, lo que podría impulsar la necesidad de una nueva solución.
 
-### 3. Determining Key Features
-**Question: What features would you consider essential for an app that facilitates the exchange or donation of used clothing?**
-- Objective: To pinpoint the must-have functionalities that could drive user adoption and satisfaction.
+### 3. Determinación de Funcionalidades Críticas para Resolver Problemas
+*Pregunta: ¿Qué características crees que resolverían mejor los problemas que has encontrado al intentar intercambiar o donar ropa usada?*
+- Objetivo: Identificar las funcionalidades que son clave para superar los obstáculos actuales y mejorar la experiencia del usuario.
 
-### 4. Evaluating Usability Expectations
-**Question: How important is ease of use in an app for you, especially in an app dealing with clothing exchange or donations?**
-- Objective: To determine the importance of user interface and user experience in the adoption of the app.
+### 4. Evaluación de Expectativas de Usabilidad para la Solución
+*Pregunta: ¿Qué tan frustrante ha sido para ti usar plataformas o métodos actuales para intercambiar o donar ropa, y cómo podría una nueva solución hacer esto más fácil?*
+- Objetivo: Evaluar la importancia de la facilidad de uso como una solución al problema de la frustración en el intercambio o donación de ropa.
 
-### 5. Comparing Competitors
-**Question: What do you like and dislike about existing platforms that offer similar services?**
-- Objective: To identify strengths and weaknesses of current market competitors, which can inform the development of unique value propositions.
+### 5. Comparación de Competidores para Abordar Problemas
+*Pregunta: ¿Qué problemas has encontrado en las plataformas actuales que ofrecen servicios similares?*
+- Objetivo: Identificar las debilidades en las soluciones actuales, lo que podría guiar el desarrollo de una solución más efectiva.
 
-### 6. Commitment to Sustainability
-**Question: How important is it for you that an app shows a clear and active commitment to sustainability?**
--Objective: To understand the potential impact of the app’s sustainability credentials on user perception and choice, which can guide marketing and branding strategies.
+### 6. Compromiso con la Sostenibilidad como Solución
+*Pregunta: ¿Qué tan relevante es para ti que una aplicación resuelva el problema de sostenibilidad relacionado con la moda, mostrando un compromiso claro y activo con la reducción del desperdicio?*
+- Objetivo: Comprender cómo el enfoque en la sostenibilidad podría resolver problemas específicos de percepción y elección del usuario, guiando estrategias de marketing y desarrollo de producto.
 
 ## Full Interview 
 
