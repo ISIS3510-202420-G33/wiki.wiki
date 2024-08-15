@@ -14,3 +14,8 @@
 
 ![JourneyMap](https://github.com/user-attachments/assets/99d81d1b-b36a-41d8-a9ac-0c12de8f956d)
 
+# Brainstorming Process
+
+![brainstorming](https://github.com/user-attachments/assets/704b2ffa-48dc-4f23-8a50-e95c4bf76e80)
+
+
