@@ -18,4 +18,6 @@
 
 ![brainstorming](https://github.com/user-attachments/assets/704b2ffa-48dc-4f23-8a50-e95c4bf76e80)
 
+https://miro.com/app/board/uXjVKp_b19Q=/?share_link_id=682404612620
+
 
