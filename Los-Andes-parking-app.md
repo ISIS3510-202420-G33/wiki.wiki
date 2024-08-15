@@ -124,42 +124,43 @@ https://github.com/user-attachments/assets/e87eba22-7141-4e69-8075-9fa183e5247e
 
 ## 1. Stress from Limited Parking Availability During Peak Hours
 
-**What?** 
+**What?** Mateo owns a vehicle, but it bothers him to have problems finding parking near the university. The university's parking spaces are usually not enough, so he faces difficulties during times when there are a lot of people.
 
-**How?** 
+**How?** For Mateo, it always ends up being a waste of time because he has to search for a spot among the different parking lots of the buildings, sometimes even having to park far from the university.
 
-**Why?** 
+**Why?** Mateo can't always be punctual or arrive on time, so this wasted time trying to find a nearby parking spot in good condition is a problem that affects his performance throughout the day.
 
-**Who?** 
+**Who?** The problem doesn't just affect Mateo; it also impacts hundreds of students, faculty, and visitors to the university who own their own vehicles.
 
 ## 2. Financial Concerns Regarding Parking Costs
 
-**What?** 
+**What?** Mateo also mentioned issues with the high costs of parking, explaining that if he wants more affordable options, he risks parking in places with less security or farther away from the university.
 
-**How?** 
+**How?** This makes it difficult for Mateo to have comfortable mobility with his vehicle, as it also involves high parking costs and the risk that his vehicle could be involved in something due to the lack of security in other options.
 
-**Why?** 
+**Why?** Not having statistics that allow Mateo to know where and when to park puts him in an uncomfortable position, forcing him to seek other transportation options to minimize costs and time.
 
-**Who?** 
+**Who?** This problem mainly affects students like Mateo, who have a limited amount of money to access these services continuously.
 
 ## 3. The Need for a User-Friendly Parking Solution
 
-**What?** 
+**What?** Mateo mentioned that he has never seen an app of that kind. He explained that the ability to see available spaces, reserve them, or similar services usually happens through word of mouth, meaning that it involves directly communicating with people who work at the parking facility and getting notifications from them.
 
-**How?** 
+**How?** Mateo was excited about a solution for this problem. However, he also mentioned that due to the nature of the application, he would like it to be easy to use and updated in real time, as time windows without updates could perpetuate the same problem.
 
-**Why?** 
+**Why?** Mateo believes that the app will be used by everyone, including people who don’t usually park but might find it necessary at some point. Therefore, it should be simple for everyone to use and consume as little time as possible.
 
-**Who?** 
+**Who?** The main users would continue to be students, university professors, staff, and visitors coming to the facilities.
 
 ## 4. Privacy Concerns with Sharing Vehicle Information
 
-**What?** 
+**What?** Mateo mentioned that he doesn’t have extensive knowledge of security but believes the app should have adequate measures to ensure that sensitive information is not leaked 
 
-**How?** 
-**Why?** 
+**How?** Mateo wouldn’t want personal information or the location where his vehicle is parked to be accessible to everyone on the app.
 
-**Who?** 
+**Why?** Mateo is someone who tries to protect his information because he does not want his personal data to be used for malicious purposes.
+
+**Who?** This issue not only concerns Mateo but also all the app users who want to keep their sensitive information secure; it is a right that everyone should have.
 
 
 
