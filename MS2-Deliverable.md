@@ -20,4 +20,12 @@
 
 https://miro.com/app/board/uXjVKp_b19Q=/?share_link_id=682404612620
 
+# Procedure
+
+In our brainstorming session, we began with the "diverge" phase, where each participant contributed their ideas individually. During this phase, our goal was to generate as many creative and diverse ideas as possible about how to enhance the way people engage with art. We encouraged everyone to think freely and explore various possibilities, leading to a wide range of suggestions, from accessibility improvements to interactive elements for a mobile app.
+
+After gathering all these ideas, we moved into the "converge" phase. In this stage, we collectively categorized and prioritized the ideas based on their feasibility and potential impact. We worked together to organize the ideas into categories that reflected their implementation timeline, ranging from short-term achievable features to longer-term, more aspirational goals.
+
+Finally, we visualized our categorization by sorting the ideas into different categories, showing which could realistically be implemented in the near future and which would require more time and resources. Our short-term goals included features like narration for visually impaired users and allowing users to save and view information about artworks and artists in the app. For the long-term, we considered more complex functionalities, such as guided tours using the phone’s GPS and integrating advanced technologies like NFC readers to provide information about art pieces. This structured approach allows us to start with foundational features and progressively incorporate more advanced ones as our project evolves.
+
 
