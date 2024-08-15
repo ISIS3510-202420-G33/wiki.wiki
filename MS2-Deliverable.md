@@ -9,3 +9,8 @@
 ## Journey Map 1
 
 ![Journey Map](https://github.com/user-attachments/assets/8cd61354-4173-4fc8-aca0-7674ee9fe3e8)
+
+## Journey Map 2
+
+![JourneyMap](https://github.com/user-attachments/assets/99d81d1b-b36a-41d8-a9ac-0c12de8f956d)
+
