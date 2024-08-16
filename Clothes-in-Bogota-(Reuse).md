@@ -32,39 +32,37 @@ _Author: Sebastian Guerrero_
 **2. Knowledge on the problem**
 
 - Are you familiar with the fast fashion model and how it can afect the environment?
-  - Purpose: 
+  - Purpose: To see the level of knowlege that the interviewee has on the problem in hand
 
 - Are you familiar with sustainable fashion trends? What do you think about the idea?
-  - Purpose: 
+  - Purpose: To see the level of knowlege that the interviewee has on alternatives to the problem 
 
 **3. Previous experience**
 
 - Have you ever used a marketplace app to buy or sell used goods? 
-  - Purpose: 
+  - Purpose: To inquire about possible competitiors or exiting platforms that exist to solve the problem
 
 - Have you ever bought, sold or donated second hand clothes? 
-  - Purpose: 
+  - Purpose: To understand the experience with existing platforms specific to the problem.
 
 **4. App functionality**
 
 - Would you use an app that connects people to exchange, buy, sell or even donate second hand clothes? 
-  - Purpose: 
+  - Purpose: To see if the idea is valuable for the target audience
 
 - What are the three top functionalities that you would like to see in this app?
-  - Purpose: 
+  - Purpose: To understan the main functionalities that the user is looking for that cant be ovelooked
 
-**5. App Use Flow**
 
-- Describe how would you like the process of posting an clothing item for sale in the app.
-  - Purpose: 
-
-**6. Privacy and Sharing Preferences**
+**5. Privacy and Sharing Preferences**
 
 - What are your main concerns regarding privacy when selling or buying second hand clothes?
   -Purpose: To gauge privacy concerns and preferences in the context of online schedule sharing.
 
-**7. Conclusion and Next Steps**
+**6. Conclusion and Next Steps**
 
+- Is there anything else you'd like to share about your experiences or needs regarding an app for buying and selling second hand clothing?
+  - Purpose: To ensure that all relevant topics have been discussed
 
 ## Full Interview 
 
