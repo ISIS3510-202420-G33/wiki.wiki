@@ -70,6 +70,15 @@ https://github.com/user-attachments/assets/16a36a50-60c3-4bf4-9ac7-9afd139667ec
 
 ## Insights
 
+1. Problematic acknowlegment
+
+
+
+2. Existing Alternatives
+
+3. Top desired functionality
+
+4. Security Concerns
 
 
 # Interview 2
