@@ -66,7 +66,11 @@ _Author: Sebastian Guerrero_
 
 ## Full Interview 
 
+https://github.com/user-attachments/assets/719b6e80-be47-4adf-885f-a84de45fe39e
+
 ## Interview Summary
+
+https://github.com/user-attachments/assets/16a36a50-60c3-4bf4-9ac7-9afd139667ec
 
 ## Insights
 
