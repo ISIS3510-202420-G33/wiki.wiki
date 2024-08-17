@@ -7,61 +7,57 @@ This issue could be solved by connecting people who want to get rid of clothes w
 # Interview 1
 _Author: Sebastian Guerrero_
 
-
-
-
-
 ## Interview Structure
 
 **0. Introduction**
 
 - Could you please confirm your understanding and agreement for this interview to be recorded for analysis and research purposes?
-  - Purpose: To ensure informed consent and legal compliance for recording the intervew and its intent.
+  - Purpose: To ensure informed consent and legal compliance for recording the interview and its intent.
 
 **1. User behavior**
 
 - How often do you visit a store or mall with the intentions of looking at or buying clothes?
   - Purpose: To gauge the interviewee relevance and representation of the target audience
 
-- When you buy a new peice of clothing how many times do you use it in average before disposing or never using it again?
+- When you buy a new piece of clothing how many times do you use it on average before disposing or never using it again?
   - Purpose: To understand the interviewee habits and its consumer trends
 
 - Do you think that you use every single piece of clothing that you own? Would you sell or gift it?
-  - Purpose: To understand if the interviewee is likely to want to sell or despose of old clothes that they dont use.
+  - Purpose: To understand if the interviewee is likely to want to sell or dispose of old clothes that they don’t use.
 
 **2. Knowledge on the problem**
 
-- Are you familiar with the fast fashion model and how it can afect the environment?
-  - Purpose: To see the level of knowlege that the interviewee has on the problem in hand
+- Are you familiar with the fast fashion model and how it can affect the environment?
+  - Purpose: To see the level of knowledge that the interviewee has on the problem in hand
 
 - Are you familiar with sustainable fashion trends? What do you think about the idea?
-  - Purpose: To see the level of knowlege that the interviewee has on alternatives to the problem 
+  - Purpose: To see the level of knowledge that the interviewee has on alternatives to the problem 
 
 **3. Previous experience**
 
 - Have you ever used a marketplace app to buy or sell used goods? 
-  - Purpose: To inquire about possible competitiors or exiting platforms that exist to solve the problem
+  - Purpose: To inquire about possible competitors or exiting platforms that exist to solve the problem
 
-- Have you ever bought, sold or donated second hand clothes? 
+- Have you ever bought, sold or donated secondhand clothes? 
   - Purpose: To understand the experience with existing platforms specific to the problem.
 
 **4. App functionality**
 
-- Would you use an app that connects people to exchange, buy, sell or even donate second hand clothes? 
+- Would you use an app that connects people to exchange, buy, sell or even donate secondhand clothes? 
   - Purpose: To see if the idea is valuable for the target audience
 
 - What are the three top functionalities that you would like to see in this app?
-  - Purpose: To understan the main functionalities that the user is looking for that cant be ovelooked
+  - Purpose: To understand the main functionalities that the user is looking for that can’t be overlooked
 
 
 **5. Privacy and Sharing Preferences**
 
-- What are your main concerns regarding privacy when selling or buying second hand clothes?
-  -Purpose: To gauge privacy concerns and preferences in the context of online schedule sharing.
+- What are your main concerns regarding privacy when selling or buying secondhand clothes?
+  - Purpose: To gauge privacy concerns and preferences in the context of online schedule sharing.
 
 **6. Conclusion and Next Steps**
 
-- Is there anything else you'd like to share about your experiences or needs regarding an app for buying and selling second hand clothing?
+- Is there anything else you'd like to share about your experiences or needs regarding an app for buying and selling secondhand clothing?
   - Purpose: To ensure that all relevant topics have been discussed
 
 ## Full Interview 
@@ -73,6 +69,8 @@ https://github.com/user-attachments/assets/719b6e80-be47-4adf-885f-a84de45fe39e
 https://github.com/user-attachments/assets/16a36a50-60c3-4bf4-9ac7-9afd139667ec
 
 ## Insights
+
+
 
 # Interview 2
 _Author:  Santiago Najar_
