@@ -70,15 +70,33 @@ https://github.com/user-attachments/assets/16a36a50-60c3-4bf4-9ac7-9afd139667ec
 
 ## Insights
 
-1. Problematic acknowlegment
+1. Problematic acknowledgement
 
-
+- What? The interviewee understands the problem with fast fashion
+- How? They can explain in detail the problem with fast fashion and going into their degree they can explain it to detail
+- Why? The interviewee has had classes were this is a topic of discussion and extensive research has been done
+- Who? Every person that buys from fast fashion stores falls into the problematic
 
 2. Existing Alternatives
 
+- What? The interviewee has heard but never used app alternatives, it has however used Instagram pages with the same objective
+- How? While she has used the Instagram pages, she has concerns in topics as payment and security
+- Why? She thinks that the use of these platforms can assume a risk when doing the exchange between money and the product, usually the platform is only there to connect the two individuals interested in an exchange
+- Who? The interviewee and the platforms that she has used
+
 3. Top desired functionality
 
+- What? The interviewee suggests that the platform oversees payment and the shipping of the clothing items 
+- How? Expresses desire for a much more hassle-free experience without having to invest too much time or money 
+- Why? She wants to minimize the amount of talking with other people and arranging for shipping, payment or even negotiation.
+- Who? Any of the platform’s users
+
 4. Security Concerns
+
+- What? The interviewee expresses concerns regarding their information
+- How? Shows hesitation on if she will use the app if it entails giving information and talking directly to other users
+- Why? They don’t really want their name or information to be public for anyone to see
+- Who? The users, in particular the interviewee
 
 
 # Interview 2
