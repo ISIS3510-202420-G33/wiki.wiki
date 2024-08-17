@@ -29,3 +29,9 @@ After gathering all these ideas, we moved into the "converge" phase. In this sta
 Finally, we visualized our categorization by sorting the ideas into different categories, showing which could realistically be implemented in the near future and which would require more time and resources. Our short-term goals included features like narration for visually impaired users and allowing users to save and view information about artworks and artists in the app. For the long-term, we considered more complex functionalities, such as guided tours using the phone’s GPS and integrating advanced technologies like NFC readers to provide information about art pieces. This structured approach allows us to start with foundational features and progressively incorporate more advanced ones as our project evolves.
 
 
+# Prototype video
+
+
+https://github.com/user-attachments/assets/38f85132-f8ea-431c-86fc-71b0b3bfc7fe
+
+
