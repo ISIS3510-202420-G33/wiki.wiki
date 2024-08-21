@@ -34,6 +34,7 @@ _Prospective user: Gabriela Vargas_
 ## Persona 1
 
 _Author: Daniel Villar_
+
 _Prospective user: Tomás Perez, Univeristy student interested in art_
 ![Persona-Moviles drawio](https://github.com/user-attachments/assets/389a008b-a375-407b-a358-23d789e0fd3b)
 
