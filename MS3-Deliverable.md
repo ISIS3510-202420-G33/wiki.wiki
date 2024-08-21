@@ -1,4 +1,13 @@
 # Branstorming process
+To initiate our brainstorming session, we began by considering smart features that could enhance the app experience for users visiting museums. We then developed five empathy maps that captured various user perspectives. From these, we identified and focused on three key personas: one interested in art, one who isn’t, and one with a visual impairment but with a keen interest in art.
+
+With these personas, we gained a clearer understanding of the diverse needs and challenges faced by different users in a museum context. During the brainstorming phase, we applied a divergence-convergence pattern. In the divergence phase, we encouraged a wide range of ideas, focusing on accessible, user-friendly features tailored to each persona. This open-ended exploration allowed us to creatively explore solutions while keeping in mind the smart functionalities that could cater to the needs and expectations of all our users.
+
+## Evidence
+
+### Smart features
+![image](https://github.com/user-attachments/assets/95732273-3de2-4925-a586-1114ab44efde)
+
 
 # Decision process
 
@@ -20,3 +29,19 @@ _Prospective user: Gabriela Vargas_
 
 ![empathymap](https://github.com/user-attachments/assets/fdb68df8-6ef1-4080-bbd4-562678a340cd)
 
+
+# Personas
+## Persona 1
+
+_Author: Daniel Villar_
+_Prospective user: Tomás Perez, Univeristy student interested in art_
+![Persona-Moviles drawio](https://github.com/user-attachments/assets/389a008b-a375-407b-a358-23d789e0fd3b)
+
+
+# Description of the Solution
+
+The solution for enhancing the museum experience and addressing diverse user needs lies in **NombreApp**, a cutting-edge mobile application designed for museum visitors who seek a more personalized and immersive interaction with art. This app provides real-time information on artworks, offering detailed descriptions, audio narrations, and even tailored recommendations based on user preferences. **NombreApp** allows users to easily convert text descriptions of artworks into audio, enabling a more inclusive experience for individuals with visual impairments or those who prefer auditory learning.
+
+In addition to core features, **NombreApp** offers smart functionalities like personalized artwork suggestions based on likes and previous visits, creating a curated experience that evolves with the user's taste. Visitors can "like" their favorite pieces, saving them for later exploration, and receive notifications about similar artworks or exhibitions that may pique their interest.
+
+Privacy and user data security are central to **NombreApp**’s design, with advanced controls ensuring that users can safely engage with the app without concerns over personal data misuse. By delivering an intelligent, user-focused solution, **NombreApp** not only enhances the art experience for seasoned art lovers but also bridges the gap for those unfamiliar or less interested in art, ensuring a rich, accessible, and interactive museum visit for all.
