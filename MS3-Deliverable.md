@@ -17,7 +17,7 @@ _Please note that the following pictures are not intended for reading; they are 
 
 ![class2](https://github.com/user-attachments/assets/1c7b2258-9915-4ee7-806b-907460aacd4d)
 
-**Brainstorming: Smart features**
+**Evidence of Smart features**
 
 ![image](https://github.com/user-attachments/assets/95732273-3de2-4925-a586-1114ab44efde)
 
