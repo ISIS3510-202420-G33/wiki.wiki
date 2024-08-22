@@ -29,6 +29,13 @@ _Prospective user: Gabriela Vargas_
 
 ![empathymap](https://github.com/user-attachments/assets/fdb68df8-6ef1-4080-bbd4-562678a340cd)
 
+## Empathy map 3
+
+_Author: Dionny Santiago Cárdenas Salazar_
+
+_Prospective user: Emily (Art lover)_
+
+![Untitled](https://github.com/user-attachments/assets/59162937-0604-461c-b35b-0665adc79ebc)
 
 # Personas
 ## Persona 1
