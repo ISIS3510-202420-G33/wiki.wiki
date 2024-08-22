@@ -7,9 +7,13 @@ With these personas, we gained a clearer understanding of the diverse needs and 
 
 **Evidence of Empathy Map:**
 
+_Please note that the following pictures are not intended for reading; they are simply evidence of the brainstorming process from the classroom. High-quality versions of the Empathy Maps and User Personas are available further down this page._
+
 ![class](https://github.com/user-attachments/assets/eea5b37a-0a98-43f9-aba4-45aada97770f)
 
 **Evidence of User Persona:**
+
+_Please note that the following pictures are not intended for reading; they are simply evidence of the brainstorming process from the classroom. High-quality versions of the Empathy Maps and User Personas are available further down this page._
 
 ![class2](https://github.com/user-attachments/assets/1c7b2258-9915-4ee7-806b-907460aacd4d)
 
