@@ -19,10 +19,16 @@ With these personas, we gained a clearer understanding of the diverse needs and 
 
 # Decision process
 
-Entering the convergence phase, we thoroughly evaluated and improved our ideas. We classified them by feasibility, desirability, and how well they matched the user needs we identified through both our Empathy Maps and the User Personas we created. These personas gave us clearer insights into which features would most benefit our various user types. Therefore, our app will have the be based on the principles of artwork interaction, accessibility features, and user engagement. The most important features that came from this process were:
+Entering the convergence phase, we thoroughly evaluated and refined our ideas by classifying them based on three key criteria: feasibility, desirability, and their alignment with the user needs we identified through both Empathy Maps and User Personas. The creation of these personas allowed us to gain deeper insights into the specific features that would most benefit our diverse user groups, helping us tailor the app’s functionality to meet real user demands.
+
+To make informed decisions during this process, we employed both divergent and convergent strategies. Initially, during the divergence phase, we brainstormed a wide array of potential features, ensuring we considered a broad spectrum of possibilities without limiting our creativity. This phase was crucial for exploring various avenues and understanding all possible solutions that could enhance the user experience.
+
+Once we had a comprehensive list of ideas, we moved into the convergence phase, where we systematically evaluated each idea against our established criteria. This phase was more focused and selective, aiming to narrow down our options to the most impactful and viable features. We considered factors such as technical feasibility, the desirability of the feature from a user perspective, and how well each idea aligned with the needs expressed in our Empathy Maps and User Personas.
+
+Through this rigorous selection process, we identified three core principles that would guide the development of our app: artwork interaction, accessibility features, and user engagement. The most important features that emerged from this process were:
 
 * After scanning, the app displays a narrator and text of the main points of the painting
-* Narration of Artwork Descriptions for Visually Impaired Users
+* Narration of artwork descriptions for visually impaired users
 * Create a forum where people can give their opinion about a specific piece and discuss.
 * The user opens the app and it activates the camera to scan the qr
 * Leave feedback about the museum that could be used to improve the experience
