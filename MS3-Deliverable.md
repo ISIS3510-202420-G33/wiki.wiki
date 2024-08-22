@@ -38,6 +38,14 @@ _Author: Daniel Villar_
 _Prospective user: Tomás Perez, Univeristy student interested in art_
 ![Persona-Moviles drawio](https://github.com/user-attachments/assets/389a008b-a375-407b-a358-23d789e0fd3b)
 
+## Persona 2
+
+_Author: Santiago Vargas_
+
+_Prospective user: Mark Vargas, University student without much interest or knowledge in art_
+
+![Persona drawio](https://github.com/user-attachments/assets/13193ce2-16e1-42e6-8787-1d2d157e2ce5)
+
 
 # Description of the Solution
 
