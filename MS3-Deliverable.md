@@ -19,7 +19,8 @@ _Please note that the following pictures are not intended for reading; they are 
 
 **Evidence of Smart features**
 
-![image](https://github.com/user-attachments/assets/95732273-3de2-4925-a586-1114ab44efde)
+![Lluvia de ideas](https://github.com/user-attachments/assets/1bff4e3a-4ddf-4934-8b54-cb97510e5ab2)
+https://miro.com/app/board/uXjVKp_b19Q=/?share_link_id=153269103436
 
 # Decision process
 
@@ -31,11 +32,12 @@ Once we had a comprehensive list of ideas, we moved into the convergence phase, 
 
 Through this rigorous selection process, we identified three core principles that would guide the development of our app: artwork interaction, accessibility features, and user engagement. The most important features that emerged from this process were:
 
-* After scanning, the app displays a narrator and text of the main points of the painting
-* Narration of artwork descriptions for visually impaired users
+* After scanning, the app displays a narrator and text of the main points of the painting.
+* Narration of artwork descriptions for visually impaired users.
+* Users can ask about any artwork, artist, or style through voice command.
 * Create a forum where people can give their opinion about a specific piece and discuss.
-* The user opens the app and it activates the camera to scan the qr
-* Leave feedback about the museum that could be used to improve the experience
+* The user opens the app and it activates the camera to scan the qr.
+* Leave feedback about the museum that could be used to improve the experience.
 
 # Empathy maps 
 
