@@ -19,7 +19,13 @@ With these personas, we gained a clearer understanding of the diverse needs and 
 
 # Decision process
 
-Entering the convergence phase, we thoroughly evaluated and improved our ideas. We classified them by feasibility, desirability, and how well they matched the user needs we identified through both our Empathy Maps and the User Personas we created. These personas gave us clearer insights into which features would most benefit our various user types.
+Entering the convergence phase, we thoroughly evaluated and improved our ideas. We classified them by feasibility, desirability, and how well they matched the user needs we identified through both our Empathy Maps and the User Personas we created. These personas gave us clearer insights into which features would most benefit our various user types. The most important features that came from this process were:
+
+* After scanning, the app displays a narrator and text of the main points of the painting
+* Narration of Artwork Descriptions for Visually Impaired Users
+* Create a forum where people can give their opinion about a specific piece and discuss.
+* The user opens the app and it activates the camera to scan the qr
+* Leave feedback about the museum that could be used to improve the experience
 
 # Empathy maps 
 
