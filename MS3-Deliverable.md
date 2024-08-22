@@ -13,11 +13,13 @@ With these personas, we gained a clearer understanding of the diverse needs and 
 
 ![class2](https://github.com/user-attachments/assets/1c7b2258-9915-4ee7-806b-907460aacd4d)
 
-### Smart features
+**Smart features**
+
 ![image](https://github.com/user-attachments/assets/95732273-3de2-4925-a586-1114ab44efde)
 
-
 # Decision process
+
+Entering the convergence phase, we thoroughly evaluated and improved our ideas. We classified them by feasibility, desirability, and how well they matched the user needs we identified through both our Empathy Maps and the User Personas we created. These personas gave us clearer insights into which features would most benefit our various user types.
 
 # Empathy maps 
 
