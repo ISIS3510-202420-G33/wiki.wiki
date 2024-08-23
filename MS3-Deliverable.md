@@ -57,7 +57,7 @@ _Prospective user: Gabriela Vargas_
 
 _Prospective user: Emily (Art lover)_
 
-![Untitled](https://github.com/user-attachments/assets/59162937-0604-461c-b35b-0665adc79ebc)
+![EMap](https://github.com/user-attachments/assets/7a81895c-006a-4811-b71a-2396625add74)
 
 # Personas
 ## Persona 1
