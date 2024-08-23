@@ -7,7 +7,7 @@ During the brainstorming phase, we applied a divergence-convergence pattern and 
 
 **Evidence of Brainstorming**
 
-![Lluvia de ideas](https://github.com/user-attachments/assets/83d57b66-3d22-4736-b12f-8a596d0c8b39)
+![Lluvia de ideas (1)](https://github.com/user-attachments/assets/ca884d95-9d45-4f57-a2f5-e64463b15941)
 
 **Evidence of Empathy Map:**
 
