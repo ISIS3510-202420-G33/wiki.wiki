@@ -78,6 +78,12 @@ _Prospective user: Mark Vargas, University student without much interest or know
 
 ![Persona drawio](https://github.com/user-attachments/assets/13193ce2-16e1-42e6-8787-1d2d157e2ce5)
 
+## Persona 3
+
+_Prospective user: Isabel Rossi, Elder female that has a visual impairment_
+
+![Untitled Diagram](https://github.com/user-attachments/assets/0be91fad-65c3-4fbc-b7c2-ac9c2db3dce7)
+
 
 # Description of the Solution
 
