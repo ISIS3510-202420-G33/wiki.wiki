@@ -5,6 +5,10 @@ During the brainstorming phase, we applied a divergence-convergence pattern and 
 
 ## Evidence
 
+**Evidence of Brainstorming**
+
+![Lluvia de ideas](https://github.com/user-attachments/assets/83d57b66-3d22-4736-b12f-8a596d0c8b39)
+
 **Evidence of Empathy Map:**
 
 _Please note that the following pictures are not intended for reading; they are simply evidence of the brainstorming process from the classroom. High-quality versions of the Empathy Maps and User Personas are available further down this page._
@@ -16,11 +20,6 @@ _Please note that the following pictures are not intended for reading; they are 
 _Please note that the following pictures are not intended for reading; they are simply evidence of the brainstorming process from the classroom. High-quality versions of the Empathy Maps and User Personas are available further down this page._
 
 ![class2](https://github.com/user-attachments/assets/1c7b2258-9915-4ee7-806b-907460aacd4d)
-
-**Evidence of Smart features**
-
-![Lluvia de ideas](https://github.com/user-attachments/assets/83d57b66-3d22-4736-b12f-8a596d0c8b39)
-
 
 # Decision process
 
