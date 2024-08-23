@@ -84,7 +84,8 @@ _Prospective user: Tomás Perez, Univeristy student interested in art_
 
 _Prospective user: Mark Vargas, University student without much interest or knowledge in art_
 
-![Persona drawio](https://github.com/user-attachments/assets/13193ce2-16e1-42e6-8787-1d2d157e2ce5)
+![PersonMap drawio](https://github.com/user-attachments/assets/1adb4085-ae49-4581-8dcc-f962df410882)
+
 
 ## Persona 3
 
