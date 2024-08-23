@@ -59,6 +59,13 @@ _Prospective user: Emily (Art lover)_
 
 ![EMap](https://github.com/user-attachments/assets/7a81895c-006a-4811-b71a-2396625add74)
 
+## Empathy map 4
+
+_Prospective user: Francisco Vargas (Engineering studen not that interested in art)_
+
+![Untitled_2024-08-23_14-04-06](https://github.com/user-attachments/assets/a6996af6-99d4-44ef-bb07-6fe029b462ea)
+
+
 # Personas
 ## Persona 1
 
