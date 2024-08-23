@@ -19,8 +19,8 @@ _Please note that the following pictures are not intended for reading; they are 
 
 **Evidence of Smart features**
 
-![Lluvia de ideas](https://github.com/user-attachments/assets/1bff4e3a-4ddf-4934-8b54-cb97510e5ab2)
-https://miro.com/app/board/uXjVKp_b19Q=/?share_link_id=153269103436
+![Lluvia de ideas](https://github.com/user-attachments/assets/83d57b66-3d22-4736-b12f-8a596d0c8b39)
+
 
 # Decision process
 
@@ -43,23 +43,17 @@ Through this rigorous selection process, we identified three core principles tha
 
 ## Empathy map 1
 
-_Author: Juan Camilo Neira Campos_
-
 _Prospective user: Daniel Perez (Visual Impairment)_
 
 ![Empathy map](https://github.com/user-attachments/assets/b912bd00-1102-4774-92b7-22239aa5ae29)
 
 ## Empathy map 2
 
-_Author: David Santiago Vargas Prada_
-
 _Prospective user: Gabriela Vargas_
 
 ![empathymap](https://github.com/user-attachments/assets/fdb68df8-6ef1-4080-bbd4-562678a340cd)
 
 ## Empathy map 3
-
-_Author: Dionny Santiago Cárdenas Salazar_
 
 _Prospective user: Emily (Art lover)_
 
@@ -68,14 +62,10 @@ _Prospective user: Emily (Art lover)_
 # Personas
 ## Persona 1
 
-_Author: Daniel Villar_
-
 _Prospective user: Tomás Perez, Univeristy student interested in art_
 ![Persona-Moviles drawio](https://github.com/user-attachments/assets/389a008b-a375-407b-a358-23d789e0fd3b)
 
 ## Persona 2
-
-_Author: Santiago Vargas_
 
 _Prospective user: Mark Vargas, University student without much interest or knowledge in art_
 
