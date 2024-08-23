@@ -66,9 +66,10 @@ _Prospective user: Francisco Vargas (Engineering studen not that interested in a
 ![Untitled_2024-08-23_14-04-06](https://github.com/user-attachments/assets/a6996af6-99d4-44ef-bb07-6fe029b462ea)
 
 ## Empathy map 5
-_Prospective user: Francisco Vargas (Art enthuast)_
+_Prospective user: Santiago Vargas (Art enthuast)_
 
-[Untitled mural_2024-08-21_00-02-24 (1).pdf](https://github.com/user-attachments/files/16731056/Untitled.mural_2024-08-21_00-02-24.1.pdf)
+![Untitled mural_2024-08-21_00-02-24 (1)_page-0001](https://github.com/user-attachments/assets/f6a18bec-72da-4d1f-abd9-f416154a8d0b)
+
 
 
 # Personas
