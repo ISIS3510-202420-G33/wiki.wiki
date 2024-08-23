@@ -9,6 +9,8 @@ During the brainstorming phase, we applied a divergence-convergence pattern and 
 
 ![Lluvia de ideas (1)](https://github.com/user-attachments/assets/ca884d95-9d45-4f57-a2f5-e64463b15941)
 
+https://miro.com/app/board/uXjVKp_b19Q=/?share_link_id=342576210757
+
 **Evidence of Empathy Map:**
 
 _Please note that the following pictures are not intended for reading; they are simply evidence of artifacts that helped us during the brainstorming process. High-quality versions of the Empathy Maps and User Personas are available further down this page._
