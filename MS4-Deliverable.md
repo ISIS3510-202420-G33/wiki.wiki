@@ -76,21 +76,23 @@ Question: How can we enhance the app's accessibility features to ensure that vis
 Context: This question is centered on optimizing the user experience for visually impaired users, ensuring that the app’s design and functionality cater to their specific needs. By focusing on features like audio descriptions, voice navigation, and high-contrast modes, the goal is to create an inclusive platform where all users, regardless of their visual ability, can fully engage with and enjoy the art. Enhancing these features will not only improve satisfaction among visually impaired users but also demonstrate the app’s commitment to accessibility and inclusivity
 
 ## Type 3
+### 3.1
 Question: Should we introduce an offline mode that allows users to access saved artwork information and audio guides when visiting museums with limited connectivity?
 
 Context: This question explores the potential value of an offline mode for users who may face connectivity issues while inside museums. By analyzing demand and feasibility for this feature, the app could improve the user experience for visitors who rely on stable access to information, even when Wi-Fi or mobile data is unavailable. Implementing this feature would enhance engagement and ensure a continuous user experience in less connected environments.
 
+### 3.2
+Question: How frequently are users engaging with the audio guide feature that includes artwork descriptions, and what percentage of the audio guide do they typically listen to?
+
+Context: This question helps determine the actual usage and effectiveness of the audio guide feature. By analyzing how often users engage with the audio guide and the percentage of the guide they listen to, the business can assess whether the content is compelling and engaging enough to keep users listening. If a significant portion of users only listen to a small percentage, it might indicate a need for content revision or improvements in how the feature is presented to users. Understanding this can guide decisions on enhancing the audio guide to better meet user needs and improve overall satisfaction with the app.
+
 
 ## Type 4
-### 4.1
 Question: How can museum administrators leverage data collected from user interactions within the app to enhance exhibit curation, improve accessibility, and tailor in-museum experiences to better align with visitor preferences and behaviors?
 
 Context: This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior—such as which exhibits are most interacted with, what accessibility features are most used, and visitor feedback—museums can optimize their exhibits and services to better meet the needs and interests of their visitors.
 
-### 4.2
-Question: How frequently are users engaging with the audio guide feature that includes artwork descriptions, and what percentage of the audio guide do they typically listen to?
 
-Context: This question helps determine the actual usage and effectiveness of the audio guide feature. By analyzing how often users engage with the audio guide and the percentage of the guide they listen to, the business can assess whether the content is compelling and engaging enough to keep users listening. If a significant portion of users only listen to a small percentage, it might indicate a need for content revision or improvements in how the feature is presented to users. Understanding this can guide decisions on enhancing the audio guide to better meet user needs and improve overall satisfaction with the app.
 
 
 
