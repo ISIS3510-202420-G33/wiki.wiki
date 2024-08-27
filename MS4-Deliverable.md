@@ -1,4 +1,5 @@
 # Problem Description
+The problem addressed by ArtLens is the limited and passive nature of traditional museum experiences, which often fail to engage diverse audiences and accommodate individual needs. Many visitors struggle to access detailed information about artworks in a way that suits their preferences, and individuals with visual impairments or auditory learning styles face additional barriers. The lack of personalized recommendations and interactive engagement options can also reduce visitor interest, making it harder for museums to create meaningful connections with their audience. This calls for an innovative solution that enhances inclusivity, personalization, and accessibility in art interactions.
 
 # Proposed Solution
 
