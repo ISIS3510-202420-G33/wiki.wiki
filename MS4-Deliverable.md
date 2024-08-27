@@ -25,6 +25,22 @@ Alternatives: Users currently search for information through search engines, vis
 
 Solution: The app centralizes all relevant information about artworks, providing advanced search features and expert-curated content in a single, easy-to-use platform.
 
+## PAS 3
+Problem: Museum visitors often struggle with limited access to personalized art recommendations, resulting in a less engaging and tailored experience during their visits.
+
+Alternatives: Visitors currently rely on static placards, general museum guides, or limited personal research, which provide minimal customization and fail to adapt to individual preferences or prior interests.
+
+Solution: ArtLens offers personalized recommendations based on user preferences, past visits, and favorite pieces, creating a dynamic and evolving art experience that aligns with each visitor’s unique tastes.
+
+
+## PAS 4
+Problem: People with limited time at museums find it difficult to explore artworks efficiently and may miss out on key pieces of interest during their visit.
+
+Alternatives: Visitors either follow standard museum routes, rely on time-consuming paper maps, or attempt to plan their visit on their own, often resulting in missed opportunities to engage with important artworks.
+
+Solution: ArtLens provides real-time navigation and curated routes that guide users to important or personally relevant artworks, helping them make the most of their visit even with limited time.
+
+
 # Context Canvas
 
 # Business Questions
