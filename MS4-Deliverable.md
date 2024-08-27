@@ -2,6 +2,7 @@
 The problem addressed by ArtLens is the limited and passive nature of traditional museum experiences, which often fail to engage diverse audiences and accommodate individual needs. Many visitors struggle to access detailed information about artworks in a way that suits their preferences, and individuals with visual impairments or auditory learning styles face additional barriers. The lack of personalized recommendations and interactive engagement options can also reduce visitor interest, making it harder for museums to create meaningful connections with their audience. This calls for an innovative solution that enhances inclusivity, personalization, and accessibility in art interactions.
 
 # Proposed Solution
+ArtLens will be a mobile application designed to transform the museum experience for visitors. Through the app, users will have access to interesting and easy-to-understand explanations of each artwork on display, allowing for greater comprehension and appreciation of the art, regardless of their prior knowledge. Additionally, ArtLens will offer interactive experiences, such as the ability to scan QR codes for instant information about the pieces and the use of audio guides that provide detailed descriptions—ideal for individuals with visual impairments or those who prefer auditory content. These features will not only enhance accessibility but also personalize and enrich each visitor’s experience, fostering a deeper connection with the art.
 
 # Analytics persona
 
