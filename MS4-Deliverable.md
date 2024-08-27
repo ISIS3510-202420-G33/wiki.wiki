@@ -5,7 +5,7 @@ The problem addressed by ArtLens is the limited and passive nature of traditiona
 
 # Analytics persona
 
-![Diagrama sin título drawio](https://github.com/user-attachments/assets/25510aca-4382-4d21-9577-0c0941b63f08)
+![Diagrama sin título drawio (1)](https://github.com/user-attachments/assets/86ddfedd-408d-4939-84a7-51a94533e2d6)
 
 # Problems-Alternative-Solutions
 
