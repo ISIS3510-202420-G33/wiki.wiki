@@ -40,6 +40,16 @@ Alternatives: Visitors either follow standard museum routes, rely on time-consum
 
 Solution: ArtLens provides real-time navigation and curated routes that guide users to important or personally relevant artworks, helping them make the most of their visit even with limited time.
 
+## PAS 5
+
+Problem: Visitors frequently encounter artworks without visible labels or information, making it challenging to identify the piece and learn more about it.
+
+Alternatives: When this happens, visitors might ask museum staff or use Google Lens to try to identify the artwork, often with inconsistent results.
+
+Solution: ArtInsight offers a quick solution by allowing users to scan a QR code provided by the museum. The app instantly identifies the artwork and provides detailed information, eliminating the need for guesswork and enhancing the visitor’s experience.
+
+## PAS 6
+
 
 # Context Canvas
 
