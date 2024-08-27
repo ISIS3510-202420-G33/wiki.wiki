@@ -6,7 +6,7 @@
 
 # Problems-Alternative-Solutions
 
-## PAS 1: Enhancing Accessibility for Visually Impaired Users
+## PAS 1
 
 Problem: Visually impaired users struggle to fully engage with art in museums and online platforms due to a lack of accessible features like audio descriptions and voice navigation.
 
@@ -14,7 +14,7 @@ Alternatives: Currently, these users rely on museum-provided audio guides, scree
 
 Solution: The app offers a comprehensive suite of accessibility features, including high-quality audio descriptions, voice-activated commands, and customizable text settings, allowing users to explore art independently.
 
-## PAS 2: Centralizing Art Information for Easy Access
+## PAS 2
 
 Problem: Art enthusiasts face difficulties finding reliable, detailed information about artworks, often needing to consult multiple sources.
 
