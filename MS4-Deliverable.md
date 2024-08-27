@@ -42,13 +42,20 @@ Solution: ArtLens provides real-time navigation and curated routes that guide us
 
 ## PAS 5
 
-Problem: Visitors frequently encounter artworks without visible labels or information, making it challenging to identify the piece and learn more about it.
+**Problem:** Visitors frequently encounter artworks without visible labels or information, making it challenging to identify the piece and learn more about it.
 
-Alternatives: When this happens, visitors might ask museum staff or use Google Lens to try to identify the artwork, often with inconsistent results.
+**Alternatives:** When this happens, visitors might ask museum staff or use Google Lens to try to identify the artwork, often with inconsistent results.
 
-Solution: ArtInsight offers a quick solution by allowing users to scan a QR code provided by the museum. The app instantly identifies the artwork and provides detailed information, eliminating the need for guesswork and enhancing the visitor’s experience.
+**Solution:** ArtLens offers a quick solution by allowing users to scan a QR code provided by the museum. The app instantly identifies the artwork and provides detailed information, eliminating the need for guesswork and enhancing the visitor’s experience.
 
 ## PAS 6
+
+Problem: Art enthusiasts and casual visitors alike often lack a dedicated space to share their thoughts, interpretations, and insights about artworks, making it difficult to engage in meaningful discussions or learn from others.
+
+Alternatives: Currently, users might turn to general social media platforms or art blogs to discuss artworks, but these spaces are often cluttered, lack focus on specific pieces, and can lead to fragmented or shallow conversations.
+
+Solution: ArtLens offers a dedicated forum where users can discuss specific artworks, artists, and art styles. This feature not only fosters a community of art lovers but also provides an accessible space for those with less knowledge about art to engage with and learn from the insights and interpretations shared by others. The forum encourages participation from all users, helping to demystify art and make it more approachable for everyone, regardless of their level of expertise.
+
 
 
 # Context Canvas
