@@ -82,9 +82,16 @@ Context: This question explores the potential value of an offline mode for users
 
 
 ## Type 4
-
+### 4.1
 Question: How can museum administrators leverage data collected from user interactions within the app to enhance exhibit curation, improve accessibility, and tailor in-museum experiences to better align with visitor preferences and behaviors?
 
 Context: This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior—such as which exhibits are most interacted with, what accessibility features are most used, and visitor feedback—museums can optimize their exhibits and services to better meet the needs and interests of their visitors.
+
+### 4.2
+Question: How frequently are users engaging with the audio guide feature that includes artwork descriptions, and what percentage of the audio guide do they typically listen to?
+
+Context: This question helps determine the actual usage and effectiveness of the audio guide feature. By analyzing how often users engage with the audio guide and the percentage of the guide they listen to, the business can assess whether the content is compelling and engaging enough to keep users listening. If a significant portion of users only listen to a small percentage, it might indicate a need for content revision or improvements in how the feature is presented to users. Understanding this can guide decisions on enhancing the audio guide to better meet user needs and improve overall satisfaction with the app.
+
+
 
 # VD Map
