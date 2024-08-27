@@ -10,7 +10,9 @@
 
 # Business Questions
 
-### Type 4
+## Type 4
+
+---
 
 Question: What insights can we gain from analyzing user interaction data, specifically regarding the most frequently accessed artworks, preferred accessibility features, and user retention, to drive future content development and feature enhancements?
 
