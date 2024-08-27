@@ -45,11 +45,24 @@ Solution: ArtLens provides real-time navigation and curated routes that guide us
 
 # Business Questions
 
+
+## Type 1
+Question: How frequently do users experience crashes or slow performance when accessing the real-time audio descriptions of artworks, and does this vary across different devices and operating systems?
+
+Context: This question centers on the app's core functionality of providing real-time audio descriptions, which is crucial for enhancing accessibility. By analyzing telemetry data related to performance issues during audio playback, the business can prioritize fixes that ensure smoother and more consistent experiences for all users, regardless of device or platform. Improving this core feature will significantly impact user satisfaction, particularly for visually impaired users or those who prefer auditory content.
+
+
 ## Type 2
 
 Question: How can we enhance the app's accessibility features to ensure that visually impaired users have an equally enriching experience as sighted users?
 
 Context: This question is centered on optimizing the user experience for visually impaired users, ensuring that the app’s design and functionality cater to their specific needs. By focusing on features like audio descriptions, voice navigation, and high-contrast modes, the goal is to create an inclusive platform where all users, regardless of their visual ability, can fully engage with and enjoy the art. Enhancing these features will not only improve satisfaction among visually impaired users but also demonstrate the app’s commitment to accessibility and inclusivity
+
+## Type 3
+Question: Should we introduce an offline mode that allows users to access saved artwork information and audio guides when visiting museums with limited connectivity?
+
+Context: This question explores the potential value of an offline mode for users who may face connectivity issues while inside museums. By analyzing demand and feasibility for this feature, the app could improve the user experience for visitors who rely on stable access to information, even when Wi-Fi or mobile data is unavailable. Implementing this feature would enhance engagement and ensure a continuous user experience in less connected environments.
+
 
 ## Type 4
 
