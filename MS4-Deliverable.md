@@ -95,9 +95,16 @@ Solution: The app provides detailed explanations for artworks, including potenti
 
 
 ## Type 1
+
+### 1.1
 Question: How frequently do users experience crashes or slow performance when accessing the real-time audio descriptions of artworks, and does this vary across different devices and operating systems?
 
 Context: This question centers on the app's core functionality of providing real-time audio descriptions, which is crucial for enhancing accessibility. By analyzing telemetry data related to performance issues during audio playback, the business can prioritize fixes that ensure smoother and more consistent experiences for all users, regardless of device or platform. Improving this core feature will significantly impact user satisfaction, particularly for visually impaired users or those who prefer auditory content.
+
+### 1.2
+Question: What is the speed of QR code scanning across all the users?
+
+Context: This question focuses on the core functionality of the app—QR code scanning. By analyzing data on scan success rates and times, it is possible to identify areas where scanning is less reliable. Understanding these variations allows the team to make necessary adjustments, such as improving lighting in certain areas or optimizing the app’s scanning algorithm for low-light conditions. Ensuring consistent QR code scanning performance is crucial for maintaining a smooth and satisfying user experience.
 
 
 ## Type 2
@@ -122,6 +129,10 @@ Question: How effective is the current QR code functionality in helping users id
 
 Context: This question aims to assess the effectiveness of the QR code feature in providing users with quick and easy access to information about artworks. By analyzing user feedback, engagement rates, and any reported issues with scanning QR codes, the business can determine if this feature is meeting user needs or if a more seamless technology like NFC would offer a better user experience. The decision to retain, replace, or complement the QR code feature with NFC could significantly impact the ease of use and overall satisfaction with the app.
 
+### 3.4 
+Question: What are the most popular routes users follow within the museum based on the sequences of QR codes scanned, and how can we use this information to improve signage and visitor flow?
+
+Context: This question focuses on analyzing the sequences of QR code scans to identify patterns in the paths users take within the museum. By determining the most common routes, the museum can improve signage, adjust exhibit layouts, or introduce suggested routes that optimize visitor flow. This analysis could also reveal opportunities to highlight certain artworks that receive less attention, better distributing visitor traffic and enhancing the overall museum experience.
 
 
 ## Type 4
