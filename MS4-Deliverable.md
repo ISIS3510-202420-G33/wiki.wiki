@@ -83,6 +83,11 @@ Solution: The app facilitates connections between visitors who have already expl
 
 ## PAS 10
 
+Problem: Individuals who are new to art often struggle to understand what they see and may miss details that more experienced art enthusiasts would notice due to their background or familiarity with art. Starting out in the art world without guidance can be overwhelming and challenging.
+
+Alternatives: Newcomers might search for information on their own, but this approach may result in information that is either not specific, unclear, or overwhelming due to its volume.
+
+Solution: The app provides detailed explanations for artworks, including potential interpretations and specifics about the type of painting or artwork. It also offers historical and contextual summaries to help users better understand and appreciate the art, making the learning process more accessible and less daunting for beginners.
 
 # Context Canvas
 
