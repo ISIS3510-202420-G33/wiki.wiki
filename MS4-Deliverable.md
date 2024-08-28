@@ -57,6 +57,21 @@ Alternatives: Currently, users might turn to general social media platforms or a
 
 Solution: ArtLens offers a dedicated forum where users can discuss specific artworks, artists, and art styles. This feature not only fosters a community of art lovers but also provides an accessible space for those with less knowledge about art to engage with and learn from the insights and interpretations shared by others. The forum encourages participation from all users, helping to demystify art and make it more approachable for everyone, regardless of their level of expertise.
 
+## PAS 7
+
+Problem: Visitors with language barriers struggle to fully appreciate and understand artworks, as most museum information is presented in a single language, limiting accessibility for non-native speakers.
+
+Alternatives: Currently, these visitors might use translation apps, which can be time-consuming and often result in inaccurate translations, or rely on limited multilingual guides that may not cover all exhibits.
+
+Solution: The app offers instant, high-quality translations of all artwork information through QR code scans, supporting multiple languages and allowing users to engage with the exhibits in their preferred language without any hassle.
+
+## PAS 8
+
+Problem: Families visiting museums with children often find it challenging to keep young ones engaged, as traditional museum experiences may not cater to a younger audience’s interests and attention spans.
+
+Alternatives: Parents may resort to creating their own activities or trying to explain the exhibits in a simplified manner, which can be both time-consuming and may not fully capture the educational value of the artworks.
+
+Solution: The app provides interactive, child-friendly content triggered by QR codes, including games, quizzes, and stories related to the artworks. This feature not only keeps children entertained but also enhances their learning experience in an engaging and age-appropriate way.
 
 
 # Context Canvas
