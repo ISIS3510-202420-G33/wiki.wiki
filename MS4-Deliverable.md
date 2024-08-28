@@ -73,6 +73,16 @@ Alternatives: Parents may resort to creating their own activities or trying to e
 
 Solution: The app provides interactive, child-friendly content triggered by QR codes, including games, quizzes, and stories related to the artworks. This feature not only keeps children entertained but also enhances their learning experience in an engaging and age-appropriate way.
 
+## PAS 9
+
+Problem: Some museum visitors may have a personal interest in art that is not shared by others, making it difficult for introverted individuals or those less familiar with art to connect with like-minded people or find common ground.
+
+Alternatives: Visitors might attempt to engage in conversations with strangers or seek out informal groups, which can be awkward and may not always lead to meaningful connections or mutual interests.
+
+Solution: The app facilitates connections between visitors who have already explored the museum by offering features such as forums, profile posts, the ability to add artworks or museums as favorites, and leave reviews. These tools help introverted or less familiar visitors find and interact with like-minded individuals who share their art interests, creating opportunities for meaningful connections and shared experiences.
+
+## PAS 10
+
 
 # Context Canvas
 
