@@ -108,10 +108,15 @@ Context: This question focuses on the core functionality of the app—QR code sc
 
 
 ## Type 2
+### 2.1
+Question: What other artworks or exhibitions might interest the user based on his/her previous searches and interactions?
 
-Question: How can we enhance the app's accessibility features to ensure that visually impaired users have an equally enriching experience as sighted users?
+Context: This question allows the app to provide personalized recommendations for other artworks or exhibitions that align with the user’s preferences. By analyzing the user’s past searches, viewed artworks, and interactions within the app, the analytical engine can suggest similar or related pieces that the user might enjoy, enhancing their overall experience.
 
-Context: This question is centered on optimizing the user experience for visually impaired users, ensuring that the app’s design and functionality cater to their specific needs. By focusing on features like audio descriptions, voice navigation, and high-contrast modes, the goal is to create an inclusive platform where all users, regardless of their visual ability, can fully engage with and enjoy the art. Enhancing these features will not only improve satisfaction among visually impaired users but also demonstrate the app’s commitment to accessibility and inclusivity
+### 2.2
+Which museums have exhibits that match the user's favorite artists or styles?
+
+Context: This question is designed to help users discover new museums or exhibitions that feature artists or styles they have previously shown interest in. The app can analyze the user’s favorite artists, preferred art styles, and past museum visits to recommend museums that currently have relevant exhibits, thereby encouraging the user to explore new places and deepening their engagement with the art community.
 
 ## Type 3
 ### 3.1
