@@ -118,6 +118,17 @@ Question: Which museums have exhibits that match the user's favorite artists or 
 
 Context: This question is designed to help users discover new museums or exhibitions that feature artists or styles they have previously shown interest in. The app can analyze the user’s favorite artists, preferred art styles, and past museum visits to recommend museums that currently have relevant exhibits, thereby encouraging the user to explore new places and deepening their engagement with the art community.
 
+### 2.3
+Question: What are the saved/liked artworks by the user?
+
+Context: This question is intended to target one of the core functionalities of proposed solution, the ability to save the users favourite art pieces (by manually saving them) and then having a list of its saved or liked artworks that they can browse.
+
+### 2.4
+Question: What museums are close to the user?
+
+Context:
+
+
 ## Type 3
 ### 3.1
 Question: Should we introduce an offline mode that allows users to access saved artwork information and audio guides when visiting museums with limited connectivity?
@@ -145,7 +156,10 @@ Question: How can museum administrators leverage data collected from user intera
 
 Context: This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior—such as which exhibits are most interacted with, what accessibility features are most used, and visitor feedback—museums can optimize their exhibits and services to better meet the needs and interests of their visitors.
 
+## Type 5
+Question:
 
+Context:
 
 
 
