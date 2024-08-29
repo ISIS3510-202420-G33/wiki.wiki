@@ -91,13 +91,19 @@ Solution: The app provides detailed explanations for artworks, including potenti
 
 ## PAS 11
 
-Problem: 
+Problem: Museums often struggle to engage local communities, leading to a disconnect between the museums and the people that are nearby. This results in lower attendance and lack of cultural integration.
 
-Alternatives:
+Alternatives: Museums may attempt community outreach through local events, newsletters, or collaborations, but these efforts can be sporadic and may not reach or resonate with the entire community.
 
-Solution: 
+Solution: ArtLens includes a community engagement feature that highlights locally relevant artworks, events, and exhibitions. The app can send notifications about upcoming community-centric activities and even provide a platform for local artists to showcase their work, helping to foster a stronger connection between the museum and the surrounding community.
 
 ## PAS 12
+
+Problem: Visitors often leave museums without a way to revisit their experience in a detailed way, making it difficult to retain the emotional connection they felt with the artworks.
+
+Alternatives: Currently, visitors might take photos, write notes, or purchase souvenirs, but these methods don’t fully capture the depth of their experience or allow for easy sharing.
+
+Solution: ArtLens offers a save or like feature that allows users to save and organize their favorite artworks, along with personal notes, reflections, and photos taken during their visit.
 
 # Context Canvas
 
