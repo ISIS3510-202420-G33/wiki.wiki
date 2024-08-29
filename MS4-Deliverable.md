@@ -89,6 +89,16 @@ Alternatives: Newcomers might search for information on their own, but this appr
 
 Solution: The app provides detailed explanations for artworks, including potential interpretations and specifics about the type of painting or artwork. It also offers historical and contextual summaries to help users better understand and appreciate the art, making the learning process more accessible and less daunting for beginners.
 
+## PAS 11
+
+Problem: 
+
+Alternatives:
+
+Solution: 
+
+## PAS 12
+
 # Context Canvas
 
 # Business Questions
