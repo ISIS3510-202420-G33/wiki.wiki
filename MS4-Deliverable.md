@@ -124,57 +124,47 @@ ArtLens will be a mobile application designed to transform the museum experience
 **Context:** This question allows the app to provide personalized recommendations for other artworks or exhibitions that align with the user’s preferences. By analyzing the user’s past searches, viewed artworks, and interactions within the app, the analytical engine can suggest similar or related pieces that the user might enjoy, enhancing their overall experience.
 
 ### 2.2
-**Question:** Which museums have exhibits that match the user's favorite artists or styles?
-
-**Context:** This question is designed to help users discover new museums or exhibitions that feature artists or styles they have previously shown interest in. The app can analyze the user’s favorite artists, preferred art styles, and past museum visits to recommend museums that currently have relevant exhibits, thereby encouraging the user to explore new places and deepening their engagement with the art community.
-
-### 2.3
 **Question:** What are the saved/liked artworks by the user?
 
 **Context:** This question is intended to target one of the core functionalities of proposed solution, the ability to save the users favorite art pieces (by manually saving them) and then having a list of its saved or liked artworks that they can browse, this allows them to save their preferences, look back to previous visits.
 
-### 2.4
+### 2.3
 **Question:** What museums are close to the user?
 
 **Context:** This question is designed to directly improve the user experience when visiting museums, giving them relevant information with their location in mind, they can browse through the close museums and make an informed decision on what museums they want to visit that are close to them.
 
-### 2.5
-**Question:** What artwork is associated to the specific QR code that the user is scanning?
+### 2.4
+**Question:** What is the detailed information of the artwork that is associated to the specific QR code that the user is scanning?
 
 **Context:** This question is designed to answer one of the core functionalities in the proposed app that gives a good user experience, giving the information of the artwork that the user is interested in. 
 
 
 ## Type 3
 ### 3.1
-**Question:** Should we introduce an offline mode that allows users to access saved artwork information and audio guides when visiting museums with limited connectivity?
+**Question:** What percentage of total users have participated in the forum at least once in the past month?
 
-**Context:** This question explores the potential value of an offline mode for users who may face connectivity issues while inside museums. By analyzing demand and feasibility for this feature, the app could improve the user experience for visitors who rely on stable access to information, even when Wi-Fi or mobile data is unavailable. Implementing this feature would enhance engagement and ensure a continuous user experience in less connected environments.
+**Context:** 
 
 ### 3.2
-**Question:** How frequently are users engaging with the audio guide feature that includes artwork descriptions, and what percentage of the audio guide do they typically listen to?
+**Question:** What is the distribution of the percentage of audio descriptions listened to after being played in the last month?
 
-**Context:** This question helps determine the actual usage and effectiveness of the audio guide feature. By analyzing how often users engage with the audio guide and the percentage of the guide they listen to, the business can assess whether the content is compelling and engaging enough to keep users listening. If a significant portion of users only listen to a small percentage, it might indicate a need for content revision or improvements in how the feature is presented to users. Understanding this can guide decisions on enhancing the audio guide to better meet user needs and improve overall satisfaction with the app.
+**Context:** This question helps determine the actual usage and effectiveness of the audio guide feature. By analyzing how often users engage with the audio guide, the business can assess whether the content is compelling and engaging enough to keep users listening. If a significant portion of users only listen to a small percentage, it might indicate a need for content revision or improvements in how the feature is presented to users. Understanding this can guide decisions on enhancing the audio guide to better meet user needs and improve overall satisfaction with the app.
 
 ### 3.3
-**Question:** How effective is the current QR code functionality in helping users identify and learn more about artworks, and should we explore alternative technologies like NFC to improve this process?
+**Question:** Which three core functionalities are being used, on average, the most in the last month?
 
-**Context:** This question aims to assess the effectiveness of the QR code feature in providing users with quick and easy access to information about artworks. By analyzing user feedback, engagement rates, and any reported issues with scanning QR codes, the business can determine if this feature is meeting user needs or if a more seamless technology like NFC would offer a better user experience. The decision to retain, replace, or complement the QR code feature with NFC could significantly impact the ease of use and overall satisfaction with the app.
-
-### 3.4 
-**Question:** What are the most popular routes users follow within the museum based on the sequences of QR codes scanned, and how can we use this information to improve signage and visitor flow?
-
-**Context:** This question focuses on analyzing the sequences of QR code scans to identify patterns in the paths users take within the museum. By determining the most common routes, the museum can improve signage, adjust exhibit layouts, or introduce suggested routes that optimize visitor flow. This analysis could also reveal opportunities to highlight certain artworks that receive less attention, better distributing visitor traffic and enhancing the overall museum experience.
+**Context:** This question helps identify what are the top funtionalities being used, giving the developers an idea on what features they should center and develop more. This analysis can provide insights into user preferences and behaviors, helping to understand which features are most valuable to users. This information could guide future development efforts, such as enhancing popular features, ensuring they remain robust, and possibly expanding their capabilities based on their high usage.
 
 
 ## Type 4
-**Question:** How can museum administrators leverage data collected from user interactions within the app to enhance exhibit curation, improve accessibility, and tailor in-museum experiences to better align with visitor preferences and behaviors?
+**Question:** What is the most saved/liked artwork in a museum in the last month?
 
-**Context:** This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior—such as which exhibits are most interacted with, what accessibility features are most used, and visitor feedback—museums can optimize their exhibits and services to better meet the needs and interests of their visitors.
+**Context:** This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior—such as which exhibits are most interacted with, visitor feedback—museums can optimize their exhibits and services to better meet the needs and interests of their visitors.
 
 ## Type *
 **Question:** What are the most visited museums in the app? (Type 2/4)
 
-**Context:**
+**Context:** By analyzing user interaction data, such as the number of visits to museum pages, the app can determine which museums are of greatest interest to its user base. This information is valuable for both improving user experience and making data-driven decisions about app features. For example, the app could use this data to highlight popular museums, create personalized recommendations, or even form partnerships with these museums to enhance content and user engagement. In addition, museums could use this data to characterize its attendance and undertand its visitors behavior.
 
 
 # VD Map
