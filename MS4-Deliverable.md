@@ -93,7 +93,6 @@ Solution: The app provides detailed explanations for artworks, including potenti
 
 # Business Questions
 
-
 ## Type 1
 
 ### 1.1
@@ -121,12 +120,12 @@ Context: This question is designed to help users discover new museums or exhibit
 ### 2.3
 Question: What are the saved/liked artworks by the user?
 
-Context: This question is intended to target one of the core functionalities of proposed solution, the ability to save the users favourite art pieces (by manually saving them) and then having a list of its saved or liked artworks that they can browse, this allows them to save their preferences, look back to previous visits.
+Context: This question is intended to target one of the core functionalities of proposed solution, the ability to save the users favorite art pieces (by manually saving them) and then having a list of its saved or liked artworks that they can browse, this allows them to save their preferences, look back to previous visits.
 
 ### 2.4
 Question: What museums are close to the user?
 
-Context: This question is designed to directly improve the user experience when visiting museums, giving them relevant information with their location in mind, they can browse through the close museums and make a informed desition on what museums they want to visit that are close to them.
+Context: This question is designed to directly improve the user experience when visiting museums, giving them relevant information with their location in mind, they can browse through the close museums and make an informed decision on what museums they want to visit that are close to them.
 
 ### 2.5
 Question: What artwork is associated to the specific QR code that the user is scanning?
@@ -167,5 +166,5 @@ Question: What are the most visited museums in the app? (Type 2/4)
 Context:
 
 
-
 # VD Map
+
