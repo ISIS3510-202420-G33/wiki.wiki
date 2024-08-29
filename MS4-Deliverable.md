@@ -121,12 +121,17 @@ Context: This question is designed to help users discover new museums or exhibit
 ### 2.3
 Question: What are the saved/liked artworks by the user?
 
-Context: This question is intended to target one of the core functionalities of proposed solution, the ability to save the users favourite art pieces (by manually saving them) and then having a list of its saved or liked artworks that they can browse.
+Context: This question is intended to target one of the core functionalities of proposed solution, the ability to save the users favourite art pieces (by manually saving them) and then having a list of its saved or liked artworks that they can browse, this allows them to save their preferences, look back to previous visits.
 
 ### 2.4
 Question: What museums are close to the user?
 
-Context:
+Context: This question is designed to directly improve the user experience when visiting museums, giving them relevant information with their location in mind, they can browse through the close museums and make a informed desition on what museums they want to visit that are close to them.
+
+### 2.5
+Question: What artwork is associated to the specific QR code that the user is scanning?
+
+Context: This question is designed to answer one of the core functionalities in the proposed app that gives a good user experience, giving the information of the artwork that the user is interested in. 
 
 
 ## Type 3
@@ -156,8 +161,8 @@ Question: How can museum administrators leverage data collected from user intera
 
 Context: This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior—such as which exhibits are most interacted with, what accessibility features are most used, and visitor feedback—museums can optimize their exhibits and services to better meet the needs and interests of their visitors.
 
-## Type 5
-Question:
+## Type *
+Question: What are the most visited museums in the app? (Type 2/4)
 
 Context:
 
