@@ -114,7 +114,7 @@ Question: What other artworks or exhibitions might interest the user based on hi
 Context: This question allows the app to provide personalized recommendations for other artworks or exhibitions that align with the user’s preferences. By analyzing the user’s past searches, viewed artworks, and interactions within the app, the analytical engine can suggest similar or related pieces that the user might enjoy, enhancing their overall experience.
 
 ### 2.2
-Which museums have exhibits that match the user's favorite artists or styles?
+Question: Which museums have exhibits that match the user's favorite artists or styles?
 
 Context: This question is designed to help users discover new museums or exhibitions that feature artists or styles they have previously shown interest in. The app can analyze the user’s favorite artists, preferred art styles, and past museum visits to recommend museums that currently have relevant exhibits, thereby encouraging the user to explore new places and deepening their engagement with the art community.
 
