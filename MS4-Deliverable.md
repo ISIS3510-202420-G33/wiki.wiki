@@ -43,7 +43,7 @@ ArtLens will be a mobile application designed to transform the museum experience
 
 ## PAS 5
 
-**Problem:** Visitors frequently encounter artworks without visible labels or information, making it challenging to identify the piece and learn more about it.
+**Problem:** Visitors often struggle to identify artworks when labels or information are not readily visible, leaving them unsure of what they are viewing.
 
 **Alternatives:** When this happens, visitors might ask museum staff or use Google Lens to try to identify the artwork, often with inconsistent results.
 
