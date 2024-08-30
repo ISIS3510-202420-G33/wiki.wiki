@@ -159,7 +159,7 @@ ArtLens will be a mobile application designed to transform the museum experience
 ## Type 4
 **Question:** What is the most saved/liked artwork in a museum in the last month?
 
-**Context:** This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with. Museums can optimize their exhibits and services to better meet the needs and interests of their visitors. Creating souvenirs for specific atrwoks.
+**Context:** This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with, museums can optimize their exhibits and services to better meet the needs and interests of their visitors and can create souvenirs for specific atrwoks.
 
 ## Type *
 **Question:** What are the most visited museums in the app? (Type 2/4)
