@@ -22,7 +22,7 @@ https://drive.google.com/file/d/1SHAv0R6J9P-6i04DxVXus_rFp0vvXfFE/view?usp=shari
 
 ## PAS 2
 
-**Problem:** Art enthusiasts face difficulties finding reliable, detailed information about artworks, often needing to consult multiple sources.
+**Problem:** Art specialist (like art students, art experts, artists) face difficulties finding reliable, detailed and advanced information about artworks, often needing to consult multiple sources.
 
 **Alternatives:** Users currently search for information through search engines, visit various websites, or use general platforms like Wikipedia, resulting in fragmented and inconsistent information.
 
@@ -89,7 +89,7 @@ https://drive.google.com/file/d/1SHAv0R6J9P-6i04DxVXus_rFp0vvXfFE/view?usp=shari
 
 **Alternatives:** Newcomers might search for information on their own, but this approach may result in information that is either not specific, unclear, or overwhelming due to its volume.
 
-**Solution:** The app provides basic explanations for artworks, including potential interpretations and specifics about the type of painting or artwork. It also offers historical and contextual summaries to help users better understand and appreciate the art, making the learning process more accessible and less daunting for beginners.
+**Solution:** The app provides basic explanations for artworks, specifics about the type of painting or artwork. It also offers historical and contextual summaries to help users better understand and appreciate the art, making the learning process more accessible and less daunting for beginners.
 
 ## PAS 11
 
