@@ -141,7 +141,7 @@ ArtLens will be a mobile application designed to transform the museum experience
 
 ## Type 3
 ### 3.1
-**Question:** What is the proportion of users who actively engage in the forum compared to those who simply open the forum feature, and how does this engagement index change every month?
+**Question:** What is the proportion of users who actively engage in the forum compared to those who simply open the forum feature, and how does this engagement index change over time?
 
 **Context:** This question aims to measure the effectiveness of the forum feature in the app by calculating the ratio of users who participate (e.g., comment, or like) compared to those who only view or open the forum without engaging. This "engagement index" provides valuable insights into how compelling and interactive the forum is for users. By tracking this index over time, the app can identify trends in user engagement, determine whether changes or improvements to the forum are having the desired effect, and make data-driven decisions to enhance user participation. This question is crucial for understanding user behavior and optimizing the forum's role in the app’s overall ecosystem.
 
@@ -164,7 +164,7 @@ ArtLens will be a mobile application designed to transform the museum experience
 ## Type *
 **Question:** What are the most visited museums in the app? (Type 2/4)
 
-**Context:** By analyzing user interaction data, such as the number of visits to museum pages, the app can determine which museums are of greatest interest to its user base. This information is valuable for both improving user experience and making data-driven decisions about app features. For example, the app could use this data to highlight popular museums, create personalized recommendations, or even form partnerships with these museums to enhance content and user engagement. In addition, museums could use this data to characterize its attendance and undertand its visitors behavior.
+**Context:** By analyzing user interaction data, such as the number of visits to museum pages, the app can determine which museums are of greatest interest to its user base. This information is valuable for both improving user experience and making data-driven decisions about app features. For example, the app could use this data to highlight popular museums, create personalized recommendations, or even form partnerships with these museums to enhance content and user engagement. In addition, in terms of user experience, they can see what artworks are worth visiting in a museum and optimize their visit.
 
 
 # VD Map
