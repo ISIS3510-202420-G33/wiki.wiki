@@ -111,6 +111,8 @@ https://drive.google.com/file/d/1SHAv0R6J9P-6i04DxVXus_rFp0vvXfFE/view?usp=shari
 
 ![ContextCanvas drawio (2)](https://github.com/user-attachments/assets/d014b9c0-c12c-4f7d-8eb3-69d4b18d952c)
 
+https://drive.google.com/file/d/1p7pdreAcodPpzyvv7z03szh0mbDip_PX/view?usp=sharing
+
 # Business Questions
 
 ## Type 1
