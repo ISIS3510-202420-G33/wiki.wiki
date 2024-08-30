@@ -77,11 +77,11 @@ https://drive.google.com/file/d/1SHAv0R6J9P-6i04DxVXus_rFp0vvXfFE/view?usp=shari
 
 ## PAS 9
 
-**Problem:** Some museum visitors may have a personal interest in art that is not shared by others, making it difficult for introverted individuals or those less familiar with art to connect with like-minded people or find common ground.
+**Problem:** Museum visitors often rely on memory or notes to track their favorite artworks and museums, which can be ineffective and incomplete.
 
-**Alternatives:** Visitors might attempt to engage in conversations with strangers or seek out informal groups, which can be awkward and may not always lead to meaningful connections or mutual interests.
+**Alternatives:** Visitors might try to remember or manually write down their favorites, leading to potential errors or forgotten details.
 
-**Solution:** The app facilitates connections between visitors who have already explored the museum by offering features such as forums, profile posts, the ability to add artworks or museums as favorites, and leave reviews. These tools help introverted or less familiar visitors find and interact with like-minded individuals who share their art interests, creating opportunities for meaningful connections and shared experiences.
+**Solution:** The app allows visitors to digitally save and organize their favorite artworks, visited museums, and personal details in their profile, making it easier to keep a comprehensive and accurate record of their experiences.
 
 ## PAS 10
 
