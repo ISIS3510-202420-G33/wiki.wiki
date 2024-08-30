@@ -141,9 +141,9 @@ ArtLens will be a mobile application designed to transform the museum experience
 
 ## Type 3
 ### 3.1
-**Question:** What percentage of total users have participated in the forum at least once in the past month?
+**Question:** What is the proportion of users who actively engage in the forum compared to those who simply open the forum feature, and how does this engagement index change every month?
 
-**Context:** 
+**Context:** This question aims to measure the effectiveness of the forum feature in the app by calculating the ratio of users who participate (e.g., comment, or like) compared to those who only view or open the forum without engaging. This "engagement index" provides valuable insights into how compelling and interactive the forum is for users. By tracking this index over time, the app can identify trends in user engagement, determine whether changes or improvements to the forum are having the desired effect, and make data-driven decisions to enhance user participation. This question is crucial for understanding user behavior and optimizing the forum's role in the app’s overall ecosystem.
 
 ### 3.2
 **Question:** What is the distribution of the percentage of audio descriptions listened to after being played in the last month?
@@ -159,7 +159,7 @@ ArtLens will be a mobile application designed to transform the museum experience
 ## Type 4
 **Question:** What is the most saved/liked artwork in a museum in the last month?
 
-**Context:** This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior—such as which exhibits are most interacted with, visitor feedback—museums can optimize their exhibits and services to better meet the needs and interests of their visitors.
+**Context:** This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with. Museums can optimize their exhibits and services to better meet the needs and interests of their visitors. Creating souvenirs for specific atrwoks.
 
 ## Type *
 **Question:** What are the most visited museums in the app? (Type 2/4)
