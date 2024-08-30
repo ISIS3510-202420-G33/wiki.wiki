@@ -8,6 +8,8 @@ ArtLens will be a mobile application designed to transform the museum experience
 
 ![Diagrama sin título drawio (1)](https://github.com/user-attachments/assets/86ddfedd-408d-4939-84a7-51a94533e2d6)
 
+https://drive.google.com/file/d/1SHAv0R6J9P-6i04DxVXus_rFp0vvXfFE/view?usp=sharing
+
 # Problems-Alternative-Solutions
 
 ## PAS 1
