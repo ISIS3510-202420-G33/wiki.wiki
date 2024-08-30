@@ -26,7 +26,7 @@ https://drive.google.com/file/d/1SHAv0R6J9P-6i04DxVXus_rFp0vvXfFE/view?usp=shari
 
 **Alternatives:** Users currently search for information through search engines, visit various websites, or use general platforms like Wikipedia, resulting in fragmented and inconsistent information.
 
-**Solution:** The app provides advanced search features and expert-curated content in a single, easy-to-use feature.
+**Solution:** The app provides advanced information and expert-curated content in a single, easy-to-use feature.
 
 ## PAS 3
 **Problem:** Museum visitors often struggle with limited access to personalized art recommendations, resulting in a less engaging and tailored experience during their visits.
