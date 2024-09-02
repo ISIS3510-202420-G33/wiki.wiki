@@ -6,3 +6,4 @@
 - [MS2 Deliverable](https://github.com/ISIS3510-202420-G33/wiki/wiki/MS2-Deliverable)
 - [MS3 Deliverable](https://github.com/ISIS3510-202420-G33/wiki/wiki/MS3-Deliverable)
 - [MS4 Deliverable](https://github.com/ISIS3510-202420-G33/wiki/wiki/MS4-Deliverable)
+- [Sprint 1 Deliverable](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable)
