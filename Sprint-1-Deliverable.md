@@ -2,6 +2,15 @@
 
 - [Detailed Description](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#detailed-description)
   - [Selected Problem](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#selected-problem)
+  - [Proposed Solution](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#proposed-solution)
+  - [Revenue Model](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#revenue-model)
+  - [Value Proposal](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#value-proposal)
+
+- [PAS Structure](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#pas-structure)
+ 
+- [Context Canvas](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#context-canvas)
+
+- [Personas](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#personas)
 
 # Detailed Description
 
