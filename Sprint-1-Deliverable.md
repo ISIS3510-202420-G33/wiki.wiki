@@ -1,3 +1,8 @@
+# Table of Contents
+
+- [Detailed Description](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#detailed-description)
+  - [Selected Problem](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#selected-problem)
+
 # Detailed Description
 
 ## Selected Problem
