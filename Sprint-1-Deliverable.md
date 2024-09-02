@@ -1,10 +1,12 @@
-# Selected Problem
+# Detailed Description
 
-# Solution
+## Selected Problem
 
-# Revenue Model
+## Proposed Solution
 
-# Value Proposal
+## Revenue Model
+
+## Value Proposal
 
 # PAS Structure
 
