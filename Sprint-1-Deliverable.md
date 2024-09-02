@@ -32,6 +32,12 @@ _Prospective user: Isabel Rossi, Elder female that has a visual impairment_
 
 ![Untitled Diagram](https://github.com/user-attachments/assets/0be91fad-65c3-4fbc-b7c2-ac9c2db3dce7)
 
+# Analytics persona
+
+![Diagrama sin título drawio (1)](https://github.com/user-attachments/assets/86ddfedd-408d-4939-84a7-51a94533e2d6)
+
+
+
 # Empathy Maps
 
 ## Empathy map 1
