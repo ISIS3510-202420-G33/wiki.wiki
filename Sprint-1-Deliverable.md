@@ -446,7 +446,9 @@ Given his desire to visit a nearby museum but uncertainty about which one is clo
 - Create one Persona - Tomás Perez
 - Helped in the creation of one Analytic Persona
 - Deliver 2 business questions - Type 1 and Type 3
-- Provide and update VD Map
+- Review of the VD Map
+- Deliver the Revenue Model
+- Deliver the Value Proposal
 - Create 2 Functional Scenarios
 - Create 2 Quality Scenarios
 - Ethics video section on societal and environmental impact
