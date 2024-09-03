@@ -326,12 +326,12 @@ Given their passion for art, an amateur art enthusiast wishes to share and discu
 | System reaction        | The ArtLens app is equipped with a specialized audio guide feature designed for users with visual impairments. This feature provides rich, descriptive audio content that interprets visual elements of the artwork, offering an immersive experience. The app automatically activates accessibility modes, such as larger touch targets and voice navigation, when it detects assistive technologies. Additionally, the app allows users to personalize their audio experience by adjusting the narration speed, language, and content depth, ensuring that all users, regardless of their visual abilities, can fully appreciate the art.|
 
 ## QS 2
-| Scenario name          | |
+| Scenario name          | Adaptability of ArtLens Interface to Different Screen Sizes|
 | ---------------------- | ------------- |
-| Quality attributes     | |
-| App status and context | |
-| Changes in the context | |
-| System reaction        | |
+| Quality attributes     | Responsiveness, Usability|
+| App status and context |The app is currently open in one of its views, displaying various artworks and related information to the user. |
+| Changes in the context | The user is accessing the app on devices with different screen sizes or changes the display size within the same device.|
+| System reaction        | The ArtLens app dynamically adjusts to the available screen size, ensuring that all content, including artworks and their accompanying information, remains beautifully presented and well-distributed. The layout adapts seamlessly without compromising the visual quality or disrupting the arrangement of elements, providing a consistent and aesthetically pleasing experience across all devices.|
 
 ## QS 3
 | Scenario name          | |
