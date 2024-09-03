@@ -456,7 +456,7 @@ Given his desire to visit a nearby museum but uncertainty about which one is clo
 
 ## Sebastián Guerrero
 
-## Juan Camilo Neira
+## Juan Camilo Neira Campos
 
 ## Dionny Santiago Cardenas
 
