@@ -316,7 +316,94 @@ https://drive.google.com/file/d/1-qQkm2EStW5Tz7Q86_7UPwVBvOZviXGM/view?usp=shari
 # Quality Scenarios
 
 ## QS 1
+| Scenario name          | |
+| ---------------------- | ------------- |
+| Quality attributes     | |
+| App status and context | |
+| Changes in the context | |
+| System reaction        | |
 
+## QS 2
+| Scenario name          | |
+| ---------------------- | ------------- |
+| Quality attributes     | |
+| App status and context | |
+| Changes in the context | |
+| System reaction        | |
+
+## QS 3
+| Scenario name          | |
+| ---------------------- | ------------- |
+| Quality attributes     | |
+| App status and context | |
+| Changes in the context | |
+| System reaction        | |
+
+## QS 4
+| Scenario name          | |
+| ---------------------- | ------------- |
+| Quality attributes     | |
+| App status and context | |
+| Changes in the context | |
+| System reaction        | |
+
+## QS 5
+| Scenario name          | |
+| ---------------------- | ------------- |
+| Quality attributes     | |
+| App status and context | |
+| Changes in the context | |
+| System reaction        | |
+
+## QS 6
+| Scenario name          | |
+| ---------------------- | ------------- |
+| Quality attributes     | |
+| App status and context | |
+| Changes in the context | |
+| System reaction        | |
+
+## QS 7
+| Scenario name          | |
+| ---------------------- | ------------- |
+| Quality attributes     | |
+| App status and context | |
+| Changes in the context | |
+| System reaction        | |
+
+## QS 8
+| Scenario name          | |
+| ---------------------- | ------------- |
+| Quality attributes     | |
+| App status and context | |
+| Changes in the context | |
+| System reaction        | |
+
+## QS 9
+| Scenario name          | |
+| ---------------------- | ------------- |
+| Quality attributes     | |
+| App status and context | |
+| Changes in the context | |
+| System reaction        | |
+
+## QS 10
+| Scenario name          | |
+| ---------------------- | ------------- |
+| Quality attributes     | |
+| App status and context | |
+| Changes in the context | |
+| System reaction        | |
+
+## QS 11
+| Scenario name          | |
+| ---------------------- | ------------- |
+| Quality attributes     | |
+| App status and context | |
+| Changes in the context | |
+| System reaction        | |
+
+## QS 12
 | Scenario name          | |
 | ---------------------- | ------------- |
 | Quality attributes     | |
