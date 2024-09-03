@@ -458,6 +458,20 @@ Given her frequent visits to different museums, an art enthusiast wants to keep 
 ## Sebastián Guerrero
 
 ## Juan Camilo Neira Campos
+- Design the interview structure of the art app
+- Conduct the interview related to the art app
+- Prepare a summary of the interview related to the art app
+- Explanation and evidence of the brainstorming process
+- Develop Empathy map of Prospective User - Daniel Perez
+- Create 2 Problems-Alternatives-Solutions (PAS)
+- Help creating one Persona
+- Creat the Analytic Persona
+- Deliver 5 business questions
+- Review of the VD Map
+- Create 2 Functional Scenarios
+- Create 2 Quality Scenarios
+- Ethics video section on societal and environmental impact
+- Repository management (Wiki) and issue tracking
 
 ## Dionny Santiago Cardenas
 
