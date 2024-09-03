@@ -348,20 +348,20 @@ Given his desire to visit a nearby museum but uncertainty about which one is clo
 | System reaction        | The ArtLens app dynamically adjusts to the available screen size, ensuring that all content, including artworks and their accompanying information, remains beautifully presented and well-distributed. The layout adapts seamlessly without compromising the visual quality or disrupting the arrangement of elements, providing a consistent and aesthetically pleasing experience across all devices.|
 
 ## QS 3
-| Scenario name          | |
+| Scenario name          | Performance of ArtLens During Low Battery Conditions |
 | ---------------------- | ------------- |
-| Quality attributes     | |
-| App status and context | |
-| Changes in the context | |
-| System reaction        | |
+| Quality attributes     | Performance, Usability, Resilience |
+| App status and context | The user is exploring a museum with the ArtLens app open. The app is providing real-time information about artworks and interactive features like QR code scanning and personalized recommendations. |
+| Changes in the context | The user’s phone battery is running critically low, and the app needs to continue functioning efficiently without crashing or causing excessive battery drain. |
+| System reaction        | The ArtLens app detects the low battery condition and automatically switches to a power-saving mode, reducing background activity and limiting non-essential features. It prioritizes essential functions such as basic artwork information and audio guides while disabling energy-intensive features like high-resolution images and background updates. The app notifies the user of the battery status and provides options to save their progress or reduce battery consumption further. |
 
 ## QS 4
-| Scenario name          | |
+| Scenario name          | Scalability of ArtLens During High User Traffic|
 | ---------------------- | ------------- |
-| Quality attributes     | |
-| App status and context | |
-| Changes in the context | |
-| System reaction        | |
+| Quality attributes     | Scalability, Performance, Availability |
+| App status and context | The ArtLens app is actively used by multiple visitors at a major museum event with a significant increase in traffic. Users are simultaneously scanning QR codes, accessing artwork details, and receiving personalized recommendations. |
+| Changes in the context | The server is experiencing a high volume of requests due to the increased number of active users. There is a potential risk of delayed responses or server overload. |
+| System reaction        | The ArtLens app implements load balancing to distribute incoming traffic efficiently across multiple servers. It uses caching strategies to minimize server load by storing frequently accessed data locally. The app also provides users with informative messages in case of temporary delays, ensuring they understand the situation and receive fallback content if necessary. The backend infrastructure is designed to scale dynamically to handle varying loads, maintaining a stable user experience even during peak times. |
 
 ## QS 5
 | Scenario name          | |
