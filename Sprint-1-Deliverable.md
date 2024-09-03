@@ -290,6 +290,7 @@ https://drive.google.com/file/d/1-qQkm2EStW5Tz7Q86_7UPwVBvOZviXGM/view?usp=shari
 # Functional Scenarios
 
 ## FS 1
+Given a partial visual impairment, an art enthusiast wishes to understand the deeper context and details of an artwork in front of them. They need a clear and detailed description of the piece, so they can fully appreciate and engage with the art despite their visual limitations (Using the audio guide feature in the ArtLens app).
 
 ## FS 2
 
