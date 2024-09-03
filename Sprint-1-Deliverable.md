@@ -218,14 +218,14 @@ _Prospective user: Santiago Vargas (Art enthuast)_
 ## Type 1
 
 ### 1.1
-**Question:** How frequently, in the last two months, do users experience crashes or slow performance when accessing the real-time audio descriptions of artworks, and does this vary across different devices and operating systems?
+**Question:** How frequently, in the last two months, do users experience crashes or slow performance when accessing the real-time audio descriptions of artworks?
 
 **Context:** This question centers on the app's core functionality of providing real-time audio descriptions, which is crucial for enhancing accessibility. By analyzing telemetry data related to performance issues during audio playback, the business can prioritize fixes that ensure smoother and more consistent experiences for all users, regardless of device or platform. Improving this core feature will significantly impact user satisfaction, particularly for visually impaired users or those who prefer auditory content.
 
 ### 1.2
-**Question:**
+**Question:** How does the load time of the artwork details page affect user engagement?
 
-**Context:**
+**Context:** This question leverages app telemetry to specifically examine the load time of the artwork details page. By analyzing how variations in load time impact user engagement—such as whether users stay on the page, interact with the content, or quickly exit—the development team can prioritize performance improvements. Optimizing this critical part of the app ensures that users have a seamless experience when accessing detailed information about artworks, which is key to maintaining engagement and satisfaction.
 
 ## Type 2
 ### 2.1
@@ -256,9 +256,9 @@ _Prospective user: Santiago Vargas (Art enthuast)_
 **Context:** This question aims to measure the effectiveness of the forum feature in the app by calculating the ratio of users who participate (e.g., comment, or like) compared to those who only view or open the forum without engaging. This "engagement index" provides valuable insights into how compelling and interactive the forum is for users. By tracking this index over time, the app can identify trends in user engagement, determine whether changes or improvements to the forum are having the desired effect, and make data-driven decisions to enhance user participation. This question is crucial for understanding user behavior and optimizing the forum's role in the app’s overall ecosystem.
 
 ### 3.2
-**Question:** What is the distribution of the percentage of audio descriptions listened to after being played in the last month?
+**Question:** How often do users complete the full audio description for a piece of art versus skipping or stopping early?
 
-**Context:** This question helps determine the actual usage and effectiveness of the audio guide feature. By analyzing how often users engage with the audio guide, the business can assess whether the content is compelling and engaging enough to keep users listening. If a significant portion of users only listen to a small percentage, it might indicate a need for content revision or improvements in how the feature is presented to users. Understanding this can guide decisions on enhancing the audio guide to better meet user needs and improve overall satisfaction with the app.
+**Context:** This question focuses on understanding user engagement with the audio description feature, a critical aspect of the app's functionality, especially for visually impaired users. By analyzing how often users listen to the entire audio description versus abandoning it midway, the app can identify potential issues in content quality, length, or relevance. This data will help in refining the audio content to better match user expectations, thus enhancing the overall user experience and ensuring the app effectively serves its core audience.
 
 ### 3.3
 **Question:** Which three core functionalities are being used, on average, the most in the last month?
@@ -266,10 +266,9 @@ _Prospective user: Santiago Vargas (Art enthuast)_
 **Context:** This question helps identify what are the top funtionalities being used, giving the developers an idea on what features they should center and develop more. This analysis can provide insights into user preferences and behaviors, helping to understand which features are most valuable to users. This information could guide future development efforts, such as enhancing popular features, ensuring they remain robust, and possibly expanding their capabilities based on their high usage.
 
 ### 3.4
-**Question:**
+**Question:** What is the average time users spend engaging with an art piece after receiving a recommendation from the app?
 
-**Context:**
-
+**Context:** This question is designed to assess the effectiveness of the app's recommendation engine. By analyzing how much time users spend interacting with an artwork after it has been recommended, the app can gauge the accuracy and relevance of its recommendations. This insight can drive improvements in the recommendation algorithms, ensuring that suggested artworks are genuinely engaging and aligned with user interests, ultimately increasing user satisfaction and retention.
 
 ## Type 4
 
@@ -279,9 +278,9 @@ _Prospective user: Santiago Vargas (Art enthuast)_
 **Context:** This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with, museums can optimize their exhibits and services to better meet the needs and interests of their visitors and can create souvenirs for specific atrwoks.
 
 ### 4.2
-**Question:**
+**Question:** Which exhibits have seen the highest increase in visitor engagement after being promoted through the app in the last quarter?
 
-**Context:**
+**Context:** This question helps museum administrators understand the impact of the app's promotional features. By analyzing which exhibits have seen significant increases in engagement (e.g., visits, likes, comments) after being featured or promoted through the app, museums can identify successful promotional strategies. This data can inform future marketing efforts, helping museums to boost visitor numbers to specific exhibits and maximize the impact of their promotional activities.
 
 ## Type * 
 
@@ -291,9 +290,9 @@ _Prospective user: Santiago Vargas (Art enthuast)_
 **Context:** This question is Type 2 because it aligns with the natural curiosity of users. Users often wonder which museums are popular and what makes them worth visiting. By providing insights into the most visited museums, the app can offer personalized recommendations, suggest trending exhibits, and optimize the user’s visit by highlighting must-see artworks. This directly improves the user experience by making the app more informative and engaging. This question is also Type 4 because the data generated from it can be used for broader decision-making. For instance, the town hall or relevant authorities could use these insights to promote less-visited museums, thus balancing visitor distribution and ensuring that all cultural sites receive adequate attention. Additionally, by recognizing which museums are most successful, they can continue to support these institutions and use them as models for improving others. The app can leverage this data to forge partnerships, enhance content, and ultimately drive more meaningful engagement with the city’s cultural offerings.
 
 ### *.2
-**Question:**
+**Question:** How does user engagement with the app’s recommended artworks influence the decision-making process for curating future museum exhibits?
 
-**Context:**
+**Context:** This question examines how the level of user interaction with artworks recommended by the app (Type 3) can provide valuable insights for museum administrators when planning and curating future exhibits (Type 4). By analyzing which recommended artworks garner the most attention and engagement, museums can make informed decisions about which pieces to feature more prominently, potentially increasing visitor interest and satisfaction in both the app and the physical museum space.
 
 # VD Map
 
