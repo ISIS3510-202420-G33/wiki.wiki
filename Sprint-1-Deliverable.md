@@ -289,4 +289,37 @@ https://drive.google.com/file/d/1-qQkm2EStW5Tz7Q86_7UPwVBvOZviXGM/view?usp=shari
 
 # Functional Scenarios
 
+## FS 1
+
+## FS 2
+
+## FS 3
+
+## FS 4
+
+## FS 5
+
+## FS 6
+
+## FS 7
+
+## FS 8
+
+## FS 9
+
+## FS 10
+
+## FS 11
+
+## FS 12
+
 # Quality Scenarios
+
+## QS 1
+
+| Scenario name          | |
+| ---------------------- | ------------- |
+| Quality attributes     | |
+| App status and context | |
+| Changes in the context | |
+| System reaction        | |
