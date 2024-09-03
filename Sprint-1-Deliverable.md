@@ -365,20 +365,20 @@ Given her frequent visits to different museums, an art enthusiast wants to keep 
 | System reaction        | The ArtLens app implements load balancing to distribute incoming traffic efficiently across multiple servers. It uses caching strategies to minimize server load by storing frequently accessed data locally. The app also provides users with informative messages in case of temporary delays, ensuring they understand the situation and receive fallback content if necessary. The backend infrastructure is designed to scale dynamically to handle varying loads, maintaining a stable user experience even during peak times. |
 
 ## QS 5
-| Scenario name          | |
+| Scenario name          | Data Privacy and Security for User-Generated Content in ArtLens |
 | ---------------------- | ------------- |
-| Quality attributes     | |
-| App status and context | |
-| Changes in the context | |
-| System reaction        | |
+| Quality attributes     | Security, Privacy, Compliance |
+| App status and context | The user is engaging with the ArtLens app by saving favorite artworks, leaving comments, and participating in discussions about various pieces. |
+| Changes in the context | The user decides to review and manage their personal data and privacy settings, including the control over who can see their saved artworks and comments. There is also a need to ensure compliance with data protection regulations such as GDPR. |
+| System reaction        | The ArtLens app provides a secure environment for user-generated content, with options for users to control the visibility of their data. The app includes features for reviewing, updating, or deleting personal information and content shared within the app. It also ensures that all data is encrypted both in transit and at rest, and it regularly updates its privacy policies to comply with international regulations like GDPR. Users are notified of any changes to privacy policies and are required to give explicit consent for data sharing practices, ensuring that their privacy is protected at all times. |
 
 ## QS 6
-| Scenario name          | |
+| Scenario name          | Offline Functionality for ArtLens During Museum Visits |
 | ---------------------- | ------------- |
-| Quality attributes     | |
-| App status and context | |
-| Changes in the context | |
-| System reaction        | |
+| Quality attributes     | Availability, Usability, Resilience |
+| App status and context | The user is visiting a museum with limited or no internet connectivity. They are using the ArtLens app to explore the exhibits and learn more about the artworks on display. |
+| Changes in the context | The app detects that the user has lost internet connectivity while exploring the museum. |
+| System reaction        | The ArtLens app automatically switches to offline mode, allowing the user to continue accessing pre-downloaded content such as artwork details, audio guides, and personalized recommendations. The app also provides a notification that it is operating in offline mode, and any new data or interactions (e.g., saving new artworks or leaving comments) will be synced once the device reconnects to the internet. This ensures that the user's experience is uninterrupted and that they can still engage with the museum content even without a live connection. |
 
 ## QS 7
 | Scenario name          | |
