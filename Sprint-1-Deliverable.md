@@ -308,6 +308,7 @@ Given a partial visual impairment, an art enthusiast wishes to understand the de
 Given their passion for art, an amateur art enthusiast wishes to share and discuss their opinions on various artworks with others. They need a platform where they can express their views and engage in meaningful conversations, so they can explore different perspectives and deepen their appreciation of art (Using the forum feature in the ArtLens app).
 
 ## FS 3
+Given her interest in art but difficulty finding pieces that match her style, a frequent museum-goer wants to explore artworks that resonate with her tastes. She needs personalized recommendations to enhance her visit and discover new pieces efficiently (Using the "Recommend More Like This" feature in the ArtLens app).
 
 ## FS 4
 
