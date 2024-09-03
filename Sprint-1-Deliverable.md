@@ -5,12 +5,25 @@
   - [Proposed Solution](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#proposed-solution)
   - [Revenue Model](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#revenue-model)
   - [Value Proposal](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#value-proposal)
-
 - [PAS Structure](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#pas-structure)
- 
 - [Context Canvas](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#context-canvas)
-
 - [Personas](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#personas)
+  -[Persona 1](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#persona-1)
+  -[Persona 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#persona-2)
+  -[Persona 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#persona-3)
+  -[Analytics Persona](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#analytics-persona)
+- [Empathy Maps](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#empathy-maps)
+- [Business Questions](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#business-questions)
+  - [Type 1](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#type-1)  
+  - [Type 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#type-2)  
+  - [Type 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#type-3)  
+  - [Type 4](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#type-4) 
+  - [Type *](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#type-)  
+- [VD Map](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#vd-map)
+- [Functional Scenarios](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#functional-scenarios)
+- [Quality Scenarios](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#quality-scenarios)
+ 
+
 
 # Detailed Description
 
@@ -142,7 +155,7 @@ _Prospective user: Isabel Rossi, Elder female that has a visual impairment_
 
 ![Untitled Diagram](https://github.com/user-attachments/assets/0be91fad-65c3-4fbc-b7c2-ac9c2db3dce7)
 
-# Analytics persona
+## Analytics persona
 
 ![Diagrama sin título drawio (1)](https://github.com/user-attachments/assets/86ddfedd-408d-4939-84a7-51a94533e2d6)
 
