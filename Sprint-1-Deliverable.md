@@ -439,7 +439,6 @@ Given his desire to visit a nearby museum but uncertainty about which one is clo
 
 ## Juan Camilo Neira
 
-## Dionny
+## Dionny Santiago Cardenas
 
-## Santiago
-
+## Santiago Yesser
