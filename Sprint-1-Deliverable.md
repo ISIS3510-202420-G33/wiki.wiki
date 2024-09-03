@@ -293,6 +293,7 @@ https://drive.google.com/file/d/1-qQkm2EStW5Tz7Q86_7UPwVBvOZviXGM/view?usp=shari
 Given a partial visual impairment, an art enthusiast wishes to understand the deeper context and details of an artwork in front of them. They need a clear and detailed description of the piece, so they can fully appreciate and engage with the art despite their visual limitations (Using the audio guide feature in the ArtLens app).
 
 ## FS 2
+Given their passion for art, an amateur art enthusiast wishes to share and discuss their opinions on various artworks with others. They need a platform where they can express their views and engage in meaningful conversations, so they can explore different perspectives and deepen their appreciation of art (Using the forum feature in the ArtLens app).
 
 ## FS 3
 
