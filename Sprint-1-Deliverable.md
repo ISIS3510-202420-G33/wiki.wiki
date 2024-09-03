@@ -37,10 +37,22 @@ ArtLens will be a mobile application designed to transform the museum experience
 
 ## Revenue Model
 
-- ads 
-- Cobrar a los museos 
+The ArtLens revenue model can be based on three main strategies:
+
+- Freemium Model with In-App Purchases: ArtLens will be free to download, offering essential features such as QR code scanning, general information, and audio guides. Users can opt for a premium version, which unlocks advanced features like personalized recommendations, offline access, or exclusive virtual tours. This premium version can be purchased through a one-time fee or subscription. Users can also pay to remove ads for an uninterrupted experience.
+
+- Partnerships and Sponsorships with Museums: ArtLens will collaborate with museums to offer exclusive content, promotions, and virtual tours. Museums can pay for deeper visitor engagement analytics or to feature their collections more prominently in the app. Sponsorship opportunities include custom interactive experiences or branded virtual exhibitions, generating income through these partnerships.
+
+- In-App Advertisements: ArtLens will include advertisements in certain areas of the app, such as during loading screens or in non-intrusive banners. These ads will target relevant audiences, such as art supplies, event promotions, or museum-related services. Users can choose to remove these ads through a paid upgrade to the premium version.
+
 
 ## Value Proposal
+
+ArtLens enhances the traditional museum experience by offering a highly personalized and accessible way to engage with art. The app makes art more inclusive for diverse audiences, particularly those with visual impairments or auditory learning preferences. Through interactive features like QR code scanning and audio descriptions, users can experience art on their own terms—whether through reading, listening, or exploring personalized recommendations.
+
+This deeper level of engagement helps foster a stronger connection between the visitor and the artwork, increasing enjoyment and learning. ArtLens also empowers museums by providing detailed visitor insights and creating new ways to attract and retain a diverse audience, offering a more modern, inclusive museum experience.
+
+
 
 # PAS Structure
 
