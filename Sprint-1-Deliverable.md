@@ -311,6 +311,7 @@ Given their passion for art, an amateur art enthusiast wishes to share and discu
 Given her interest in art but difficulty finding pieces that match her style, a frequent museum-goer wants to explore artworks that resonate with her tastes. She needs personalized recommendations to enhance her visit and discover new pieces efficiently (Using the "Recommend More Like This" feature in the ArtLens app).
 
 ## FS 4
+Given his desire to visit a nearby museum but uncertainty about which one is closest, a museum-goer wants to find the nearest museum quickly. He needs location-based information to efficiently plan his visit (Using the museum locator feature in the ArtLens app).
 
 ## FS 5
 
