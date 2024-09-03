@@ -313,8 +313,10 @@ Given her interest in art but difficulty finding pieces that match her style, a 
 Given his desire to visit a nearby museum but uncertainty about which one is closest, a museum-goer wants to find the nearest museum quickly. He needs location-based information to efficiently plan his visit (Using the museum locator feature in the ArtLens app).
 
 ## FS 5
+Given their limited time during a museum visit, a busy professional wants to ensure they don’t miss any key artworks in the exhibit. They need a curated list of must-see pieces based on popularity and expert recommendations to optimize their visit and make the most of their time (Using the "Must-See Highlights" feature in the ArtLens app).
 
 ## FS 6
+Given her frequent visits to different museums, an art enthusiast wants to keep track of all the artworks she has seen and revisit her favorites later. She needs a feature that allows her to save and organize artworks in a personal collection, so she can easily access and enjoy them even after her visit (Using the "Save to My Collection" feature in the ArtLens app).
 
 ## FS 7
 
