@@ -318,12 +318,12 @@ Given their passion for art, an amateur art enthusiast wishes to share and discu
 # Quality Scenarios
 
 ## QS 1
-| Scenario name          | |
+| Scenario name          | Enhanced Audio Guide Accessibility for Users with Visual Impairments in ArtLens|
 | ---------------------- | ------------- |
-| Quality attributes     | |
-| App status and context | |
-| Changes in the context | |
-| System reaction        | |
+| Quality attributes     |Accessibility, Usability |
+| App status and context | The user has low vision and is using the ArtLens app to engage with an artwork during their museum visit. They want to access detailed information and contextual background about the artwork without relying on visual cues.|
+| Changes in the context | The user utilizes a screen reader or assistive technology and depends on audio guidance due to their visual impairment.|
+| System reaction        | The ArtLens app is equipped with a specialized audio guide feature designed for users with visual impairments. This feature provides rich, descriptive audio content that interprets visual elements of the artwork, offering an immersive experience. The app automatically activates accessibility modes, such as larger touch targets and voice navigation, when it detects assistive technologies. Additionally, the app allows users to personalize their audio experience by adjusting the narration speed, language, and content depth, ensuring that all users, regardless of their visual abilities, can fully appreciate the art.|
 
 ## QS 2
 | Scenario name          | |
