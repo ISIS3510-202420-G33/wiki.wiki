@@ -426,3 +426,20 @@ Given his desire to visit a nearby museum but uncertainty about which one is clo
 | App status and context | |
 | Changes in the context | |
 | System reaction        | |
+
+# Ethics Video
+
+# Sprint 1 Contributions
+
+## David Santiago Vargas Prada
+
+## Daniel Villar González
+
+## Sebastián Guerrero
+
+## Juan Camilo Neira
+
+## Dionny
+
+## Santiago
+
