@@ -201,6 +201,10 @@ _Prospective user: Santiago Vargas (Art enthuast)_
 
 **Context:** This question centers on the app's core functionality of providing real-time audio descriptions, which is crucial for enhancing accessibility. By analyzing telemetry data related to performance issues during audio playback, the business can prioritize fixes that ensure smoother and more consistent experiences for all users, regardless of device or platform. Improving this core feature will significantly impact user satisfaction, particularly for visually impaired users or those who prefer auditory content.
 
+### 1.2
+**Question:**
+
+**Context:**
 
 ## Type 2
 ### 2.1
@@ -240,17 +244,35 @@ _Prospective user: Santiago Vargas (Art enthuast)_
 
 **Context:** This question helps identify what are the top funtionalities being used, giving the developers an idea on what features they should center and develop more. This analysis can provide insights into user preferences and behaviors, helping to understand which features are most valuable to users. This information could guide future development efforts, such as enhancing popular features, ensuring they remain robust, and possibly expanding their capabilities based on their high usage.
 
+### 3.4
+**Question:**
+
+**Context:**
+
 
 ## Type 4
+
+### 4.1
 **Question:** What is the most saved/liked artwork in a museum in the last month?
 
 **Context:** This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with, museums can optimize their exhibits and services to better meet the needs and interests of their visitors and can create souvenirs for specific atrwoks.
 
-## Type *
+### 4.2
+**Question:**
+
+**Context:**
+
+## Type * 
+
+### *.1
 **Question:** What are the most visited museums in the app? (Type 2/4)
 
 **Context:** This question is Type 2 because it aligns with the natural curiosity of users. Users often wonder which museums are popular and what makes them worth visiting. By providing insights into the most visited museums, the app can offer personalized recommendations, suggest trending exhibits, and optimize the user’s visit by highlighting must-see artworks. This directly improves the user experience by making the app more informative and engaging. This question is also Type 4 because the data generated from it can be used for broader decision-making. For instance, the town hall or relevant authorities could use these insights to promote less-visited museums, thus balancing visitor distribution and ensuring that all cultural sites receive adequate attention. Additionally, by recognizing which museums are most successful, they can continue to support these institutions and use them as models for improving others. The app can leverage this data to forge partnerships, enhance content, and ultimately drive more meaningful engagement with the city’s cultural offerings.
 
+### *.2
+**Question:**
+
+**Context:**
 
 # VD Map
 
