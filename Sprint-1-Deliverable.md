@@ -441,8 +441,9 @@ Given his desire to visit a nearby museum but uncertainty about which one is clo
 - Develop the description of the problem
 - Explanation and evidence of the brainstorming process
 - Develop the description of the solution of the problem
-- Develop Empathy map of Prospective User - Steven Solano
+- Develop Empathy map of Prospective User - Francisco Perez
 - Create 2 Problems-Alternatives-Solutions (PAS)
+- Create one Persona
 - Helped in the creation of one Analytic Persona
 - Deliver 2 business questions - Type 1 and Type 3
 - Provide and update VD Map
