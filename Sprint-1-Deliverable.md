@@ -434,6 +434,22 @@ Given his desire to visit a nearby museum but uncertainty about which one is clo
 ## David Santiago Vargas Prada
 
 ## Daniel Villar González
+- Design the interview structure of the queue problem interview
+- Conduct the interview related to the queue problem
+- Prepare a summary of the interview related to the queue problem
+- Find 4 insights of the queue problem interview
+- Develop the description of the problem
+- Explanation and evidence of the brainstorming process
+- Develop the description of the solution of the problem
+- Develop Empathy map of Prospective User - Steven Solano
+- Create 2 Problems-Alternatives-Solutions (PAS)
+- Helped in the creation of one Analytic Persona
+- Deliver 2 business questions - Type 1 and Type 3
+- Provide and update VD Map
+- Create 2 Functional Scenarios
+- Create 2 Quality Scenarios
+- Ethics video section on societal and environmental impact
+- Repository management (Wiki) and issue tracking
 
 ## Sebastián Guerrero
 
