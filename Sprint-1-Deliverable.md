@@ -319,8 +319,10 @@ Given their limited time during a museum visit, a busy professional wants to ens
 Given her frequent visits to different museums, an art enthusiast wants to keep track of all the artworks she has seen and revisit her favorites later. She needs a feature that allows her to save and organize artworks in a personal collection, so she can easily access and enjoy them even after her visit (Using the "Save to My Collection" feature in the ArtLens app).
 
 ## FS 7
+Given their limited understandig of local languages while traveling, an international tourist that loves art wishes to access museum information in their native language to fully understand the context and significance of the artworks. (Using the select languge feature in the ArtLens app)
 
 ## FS 8
+Given his general lack of interest in art but a desire to learn something to share his moms passion, the casual museum-goer wants a quick and easy access to information without committing to leanghty tours or extensive reading and reaserch to find what he is looking for. (Using the scan qr code feature in the ArtLens app)
 
 ## FS 9
 
