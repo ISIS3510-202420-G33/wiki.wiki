@@ -433,6 +433,23 @@ Given her frequent visits to different museums, an art enthusiast wants to keep 
 # Sprint 1 Contributions
 
 ## David Santiago Vargas Prada
+- Design the interview structure of the  parking problem interview
+- Conduct the interview related to the parking problem
+- Prepare a summary of the interview related to the parking problem
+- Find 4 insights of the queue parking interview
+- Develop the description of the problem
+- Explanation and evidence of the brainstorming process
+- Develop the description of the solution of the problem
+- Develop Empathy map of Prospective User - Francisco Vargas
+- Create 2 Problems-Alternatives-Solutions (PAS)
+- Create one Persona - Tomás Perez
+- Helped in the creation of one Analytic Persona
+- Deliver 2 business questions - Type 1 and Type 3
+- Review of the VD Map
+- Create 2 Functional Scenarios
+- Create 2 Quality Scenarios
+- Ethics video section on privacy rights
+- Repository management (Wiki) and issue tracking
 
 ## Daniel Villar González
 - Design the interview structure of the queue problem interview
