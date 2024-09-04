@@ -326,8 +326,12 @@ Given their limited understandig of local languages while traveling, an internat
 Given his general lack of interest in art but a desire to learn something to share his moms passion, the casual museum-goer wants a quick and easy access to information without committing to leanghty tours or extensive reading and reaserch to find what he is looking for. (Using the scan qr code feature in the ArtLens app)
 
 ## FS 9
+Given that an international tourist is visiting a museum without stable internet access, they want to continue enjoying the experience fully. They need a way to access descriptions and details of the artworks, even without an internet connection.
+Solution: The ArtLens app allows users to pre-download information about artworks, so they can continue accessing it without needing a network connection.
 
 ## FS 10
+Given that a visitor wants to organize their museum visit based on limited time, they need a feature that guides them through an optimized route covering the most important works according to their interests.
+Solution: The ArtLens app enables users to customize and optimize their visit based on a set time, highlighting the most important artworks aligned with their preferences.
 
 ## FS 11
 
@@ -400,20 +404,20 @@ Given his general lack of interest in art but a desire to learn something to sha
 | System reaction        | The ArtLens app utilizes cloud synchronization to ensure that user data is consistently updated across all devices. When changes are made on one device, the app automatically syncs the updated data with the cloud, which then propagates to all other devices linked to the user's account.|
 
 ## QS 9
-| Scenario name          | |
+| Scenario name          | ArtLens Performance on Low-End Devices|
 | ---------------------- | ------------- |
-| Quality attributes     | |
-| App status and context | |
-| Changes in the context | |
-| System reaction        | |
+| Quality attributes     | Performance, Usability.|
+| App status and context | The user is using a low-end device to explore the museum|
+| Changes in the context | Access detailed information about the artworks|
+| System reaction        | The ArtLens app automatically adjusts image quality and data loading to ensure users on lower-capacity devices can access information smoothly without compromising device performance|
 
 ## QS 10
-| Scenario name          | |
+| Scenario name          | Protection of User Privacy and Personal Data in Discussion Communities|
 | ---------------------- | ------------- |
-| Quality attributes     | |
-| App status and context | |
-| Changes in the context | |
-| System reaction        | |
+| Quality attributes     | Security, Privacy, Compliance|
+| App status and context | The user is actively participating in discussions within the ArtLens community|
+| Changes in the context | Sharing opinions and comments on various artworks|
+| System reaction        | ArtLens protects user privacy by encrypting personal data and providing clear options for users to control what information they want to share publicly in discussions. The app also ensures compliance with international data protection regulations like HABEAS DATA in Colombia.|
 
 ## QS 11
 | Scenario name          | |
@@ -512,3 +516,17 @@ Given his general lack of interest in art but a desire to learn something to sha
 ## Dionny Santiago Cardenas
 
 ## Santiago Yesser
+- Design the interview structure of the art app
+- Conduct the interview related to the art app
+- Prepare a summary of the interview related to the art app
+- Explanation and evidence of the brainstorming process
+- Develop Empathy map of Prospective User 
+- Create 2 Problems-Alternatives-Solutions (PAS)
+- Help creating one Persona
+- Creat the Analytic Persona
+- Deliver 1 business questions
+- Review of the VD Map and correct it afterwards
+- Create 2 Functional Scenarios
+- Create 2 Quality Scenarios
+- Ethics video section in edition and the middle reflection.
+- Repository management (Wiki) 
