@@ -383,20 +383,20 @@ Given his general lack of interest in art but a desire to learn something to sha
 | System reaction        | The ArtLens app automatically switches to offline mode, allowing the user to continue accessing pre-downloaded content such as artwork details, audio guides, and personalized recommendations. The app also provides a notification that it is operating in offline mode, and any new data or interactions (e.g., saving new artworks or leaving comments) will be synced once the device reconnects to the internet. This ensures that the user's experience is uninterrupted and that they can still engage with the museum content even without a live connection. |
 
 ## QS 7
-| Scenario name          | |
+| Scenario name          | Optimizing Visual Display for Low Light Environments |
 | ---------------------- | ------------- |
-| Quality attributes     | |
-| App status and context | |
-| Changes in the context | |
-| System reaction        | |
+| Quality attributes     | Accessibility, Usability, Responsiveness |
+| App status and context | The user is exploring a dimly lit exhibit within the museum and using the ArtLens app to view information about the artworks.|
+| Changes in the context | The ambient light level is low, which could make it difficult for the user to read text or view images clearly on their device’s screen.|
+| System reaction        | The ArtLens app detects the low ambient light through the device’s light sensor and automatically switches to a "Dark Mode" or "Night Mode" to reduce eye strain. The app adjusts contrast, text size, and brightness settings to enhance readability in low-light conditions. It also offers the user an option to manually tweak these settings for optimal comfort. This ensures that the app remains usable and accessible, even in less-than-ideal lighting conditions.|
 
 ## QS 8
-| Scenario name          | |
+| Scenario name          | Synchronizing User Data Across Devices |
 | ---------------------- | ------------- |
-| Quality attributes     | |
-| App status and context | |
-| Changes in the context | |
-| System reaction        | |
+| Quality attributes     | Usability, Performance, Availability|
+| App status and context | The user has been using the ArtLens app on multiple devices, such as a smartphone and a tablet, and wants to ensure that their personal collections, saved artworks, and preferences are consistent across all devices.|
+| Changes in the context | The user makes changes on one device, such as saving new artworks or adjusting preferences, and expects these changes to be reflected on all other devices. |
+| System reaction        | The ArtLens app utilizes cloud synchronization to ensure that user data is consistently updated across all devices. When changes are made on one device, the app automatically syncs the updated data with the cloud, which then propagates to all other devices linked to the user's account.|
 
 ## QS 9
 | Scenario name          | |
