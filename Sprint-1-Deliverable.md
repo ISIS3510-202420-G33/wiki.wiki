@@ -440,11 +440,11 @@ Given her frequent visits to different museums, an art enthusiast wants to keep 
 - Develop the description of the problem
 - Explanation and evidence of the brainstorming process
 - Develop the description of the solution of the problem
-- Develop Empathy map of Prospective User - Francisco Vargas
+- Develop Empathy map of Prospective User - Gabriela Vargas
 - Create 2 Problems-Alternatives-Solutions (PAS)
 - Create one Persona - Tomás Perez
 - Helped in the creation of one Analytic Persona
-- Deliver 2 business questions - Type 1 and Type 3
+- Deliver 2 business questions - Type 3
 - Review of the VD Map
 - Create 2 Functional Scenarios
 - Create 2 Quality Scenarios
