@@ -475,6 +475,22 @@ Given his general lack of interest in art but a desire to learn something to sha
 - Repository management (Wiki) and issue tracking
 
 ## Sebastián Guerrero
+- Design the interview structure of the used clothes problem interview
+- Conduct the interview related to the used clothes problem
+- Prepare a summary of the interview related to the used clothes problem
+- Find 4 insights of the used clothes problem interview
+- Explanation and evidence of the brainstorming process
+- Develop, acting and editing the prototype video
+- Develop Empathy map of Prospective User - Francisco Vargas
+- Create 2 Problems-Alternatives-Solutions (PAS)
+- Create one Persona - Isabel Rossi
+- Helped in the creation of one Analytic Persona
+- Deliver 2 business questions
+- Develop of the VD Map
+- Create 2 Functional Scenarios
+- Create 2 Quality Scenarios
+- Ethics video section on societal and environmental impact
+- Repository management (Wiki) and issue tracking
 
 ## Juan Camilo Neira Campos
 - Design the interview structure of the art app
