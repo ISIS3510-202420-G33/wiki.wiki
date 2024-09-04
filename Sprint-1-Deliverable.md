@@ -22,7 +22,8 @@
 - [VD Map](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#vd-map)
 - [Functional Scenarios](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#functional-scenarios)
 - [Quality Scenarios](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#quality-scenarios)
- 
+- [Ethics Videos]()
+- [Contributions]()
 
 
 # Detailed Description
@@ -33,7 +34,7 @@ The problem addressed by ArtLens is the limited and passive nature of traditiona
 
 ## Proposed Solution
 
-ArtLens will be a mobile application designed to transform the museum experience for visitors. Through the app, users will have access to interesting and easy-to-understand explanations of each artwork on display, allowing for greater comprehension and appreciation of the art, regardless of their prior knowledge. Additionally, ArtLens will offer interactive experiences, such as the ability to scan QR codes for instant information about the pieces and the use of audio guides that provide detailed descriptions—ideal for individuals with visual impairments or those who prefer auditory content. These features will not only enhance accessibility but also personalize and enrich each visitor’s experience, fostering a deeper connection with the art.
+ArtLens will be a mobile application designed to transform the museum experience for visitors. Through the app, users will have access to interesting and easy-to-understand explanations of each artwork on display, allowing for greater comprehension and appreciation of the art, regardless of their prior knowledge. Additionally, ArtLens will offer interactive experiences, such as the ability to scan QR codes for instant information about the pieces, the use of audio guides that provide detailed descriptions—ideal for individuals with visual impairments or those who prefer auditory content and a forum to share ideas with the community. These features will not only enhance accessibility by providing information and insights but also personalize and enrich each visitor’s experience by connecting people with art, fostering a deeper connection with the art.
 
 ## Revenue Model
 
@@ -223,9 +224,9 @@ _Prospective user: Santiago Vargas (Art enthuast)_
 **Context:** This question centers on the app's core functionality of providing real-time audio descriptions, which is crucial for enhancing accessibility. By analyzing telemetry data related to performance issues during audio playback, the business can prioritize fixes that ensure smoother and more consistent experiences for all users, regardless of device or platform. Improving this core feature will significantly impact user satisfaction, particularly for visually impaired users or those who prefer auditory content.
 
 ### 1.2
-**Question:** How does the load time of the artwork details page affect user engagement?
+**Question:** What is the distribution of load time of the artwork details in the last month?
 
-**Context:** This question leverages app telemetry to specifically examine the load time of the artwork details page. By analyzing how variations in load time impact user engagement—such as whether users stay on the page, interact with the content, or quickly exit—the development team can prioritize performance improvements. Optimizing this critical part of the app ensures that users have a seamless experience when accessing detailed information about artworks, which is key to maintaining engagement and satisfaction.
+**Context:** This question aims to analyze the distribution of load times for the artwork details page in the last month, providing insights into the app’s performance. Understanding load times is crucial because slow response times can frustrate users and reduce engagement with the app. By examining the variation in load times, the development team can identify bottlenecks, such as network issues or device-related factors, and prioritize optimizations. Improving load times for such a key feature ensures a smoother, more satisfying user experience, helping to maintain user engagement and app reliability.
 
 ## Type 2
 ### 2.1
@@ -278,7 +279,7 @@ _Prospective user: Santiago Vargas (Art enthuast)_
 **Context:** This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with, museums can optimize their exhibits and services to better meet the needs and interests of their visitors and can create souvenirs for specific atrwoks.
 
 ### 4.2
-**Question:** Which exhibits have seen the highest increase in visitor engagement after being promoted through the app in the last quarter?
+**Question:** Which exhibits have seen the highest increase in visitor engagement after being promoted through the app in the last quarter in the last month?
 
 **Context:** This question helps museum administrators understand the impact of the app's promotional features. By analyzing which exhibits have seen significant increases in engagement (e.g., visits, likes, comments) after being featured or promoted through the app, museums can identify successful promotional strategies. This data can inform future marketing efforts, helping museums to boost visitor numbers to specific exhibits and maximize the impact of their promotional activities.
 
@@ -290,7 +291,7 @@ _Prospective user: Santiago Vargas (Art enthuast)_
 **Context:** This question is Type 2 because it aligns with the natural curiosity of users. Users often wonder which museums are popular and what makes them worth visiting. By providing insights into the most visited museums, the app can offer personalized recommendations, suggest trending exhibits, and optimize the user’s visit by highlighting must-see artworks. This directly improves the user experience by making the app more informative and engaging. This question is also Type 4 because the data generated from it can be used for broader decision-making. For instance, the town hall or relevant authorities could use these insights to promote less-visited museums, thus balancing visitor distribution and ensuring that all cultural sites receive adequate attention. Additionally, by recognizing which museums are most successful, they can continue to support these institutions and use them as models for improving others. The app can leverage this data to forge partnerships, enhance content, and ultimately drive more meaningful engagement with the city’s cultural offerings.
 
 ### *.2
-**Question:** How does user engagement with the app’s recommended artworks influence the decision-making process for curating future museum exhibits?
+**Question:** How does user engagement with the app’s recommended artworks influence the decision-making process for curating future museum exhibits? (Type 3/4)
 
 **Context:** This question examines how the level of user interaction with artworks recommended by the app (Type 3) can provide valuable insights for museum administrators when planning and curating future exhibits (Type 4). By understanding which artworks resonate most with users in the digital space, museums can strategically curate physical exhibits that are more likely to attract and engage visitors, aligning digital engagement with real-world experiences. This approach not only enhances the relevance of museum exhibits but also strengthens the connection between the app and the physical museum environment, driving higher overall visitor satisfaction.
 
