@@ -23,7 +23,7 @@
 - [Functional Scenarios](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#functional-scenarios)
 - [Quality Scenarios](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#quality-scenarios)
 - [Ethics Videos](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#ethics-video)
-- [Contributions]()
+- [Contributions](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-1-Deliverable#sprint-1-contributions)
 
 
 # Detailed Description
