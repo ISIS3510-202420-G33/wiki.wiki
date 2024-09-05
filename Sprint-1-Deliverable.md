@@ -435,12 +435,12 @@ The ArtLens app includes a Speech-to-Text feature that automatically transcribes
 | System reaction        |The ArtLens app dynamically switches to the chosen language without requiring the user to restart or lose any previously viewed content. The content, including text, audio guides, and labels, is instantly updated to reflect the new language, ensuring seamless language transitions. |
 
 ## QS 12
-| Scenario name          | |
+| Scenario name          | Dynamic Feature Access and Clarity Based on Subscription Plan|
 | ---------------------- | ------------- |
-| Quality attributes     | |
-| App status and context | |
-| Changes in the context | |
-| System reaction        | |
+| Quality attributes     | Usability, Transparency |
+| App status and context | The user has subscribed to a specific plan (e.g., Free, Premium) in the ArtLens app and expects the available features to change according to their plan.|
+| Changes in the context | The user switches subscription plans or is considering upgrading their current plan to access more features. They expect the app to immediately reflect these changes without any confusion.|
+| System reaction        | The ArtLens app dynamically adjusts its user interface based on the subscription plan, enabling or disabling features in real-time. Users on higher-tier plans see additional functionalities (e.g., premium audio guides, personalized recommendations, or offline mode), while those on lower tiers are informed of which features are locked. At all times, the app provides clear visual cues to indicate which features are accessible and offers transparent information about the costs and benefits of upgrading. |
 
 # Ethics Video
 
