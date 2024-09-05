@@ -427,12 +427,12 @@ The ArtLens app includes a Speech-to-Text feature that automatically transcribes
 | System reaction        | ArtLens protects user privacy by encrypting personal data and providing clear options for users to control what information they want to share publicly in discussions. The app also ensures compliance with international data protection regulations like HABEAS DATA in Colombia.|
 
 ## QS 11
-| Scenario name          | |
+| Scenario name          |Dynamic Language Adaptation for Multilingual Users |
 | ---------------------- | ------------- |
-| Quality attributes     | |
-| App status and context | |
-| Changes in the context | |
-| System reaction        | |
+| Quality attributes     | Accessibility, Usability|
+| App status and context | The user is switching between different languages while using the ArtLens app to understand the context of various artworks.|
+| Changes in the context | The user selects a new language mid-session to better comprehend the exhibit.|
+| System reaction        |The ArtLens app dynamically switches to the chosen language without requiring the user to restart or lose any previously viewed content. The content, including text, audio guides, and labels, is instantly updated to reflect the new language, ensuring seamless language transitions. |
 
 ## QS 12
 | Scenario name          | |
