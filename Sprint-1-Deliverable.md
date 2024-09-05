@@ -335,7 +335,14 @@ Solution: The ArtLens app enables users to customize and optimize their visit ba
 
 ## FS 11
 
+Given that a museum visitor may have varying levels of experience with art, they want to receive information tailored to their existing knowledge. The visitor needs content that matches their understanding—whether they are a novice or an expert—so they can engage with the artwork in a meaningful way without feeling overwhelmed or under-informed.
+Solution: The ArtLens app allows users to select their art knowledge level during registration (e.g., "Art Enthusiast" or "New to Art"). 
+
 ## FS 12
+
+Given that a museum visitor may be new to the app or, due to certain conditions, cannot access the audio guides provided by the application (e.g., hearing impairments or lack of access to headphones), they need an alternative way to access the same information. The visitor requires transcriptions of the audio content so they can still engage with the museum’s offerings, even if text descriptions are not provided.
+Solution:
+The ArtLens app includes a Speech-to-Text feature that automatically transcribes audio guides into readable text. This allows visitors to access the information provided by the museum, even when only audio guides are available.
 
 # Quality Scenarios
 
