@@ -440,7 +440,7 @@ Solution: The ArtLens app enables users to customize and optimize their visit ba
 # Sprint 1 Contributions
 
 ## David Santiago Vargas Prada
-- Design the interview structure of the  parking problem interview
+- Design the interview structure of the parking problem interview
 - Conduct the interview related to the parking problem
 - Prepare a summary of the interview related to the parking problem
 - Find 4 insights of the queue parking interview
@@ -514,6 +514,21 @@ Solution: The ArtLens app enables users to customize and optimize their visit ba
 - Repository management (Wiki) and issue tracking
 
 ## Dionny Santiago Cardenas
+
+- Design the interview structure of the parking problem interview
+- Conduct the interview related to the parking problem
+- Prepare a summary of the interview related to the parking problem
+- Find 4 insights of the queue parking interview
+- Explanation and evidence of the brainstorming process
+- Develop Empathy map of Prospective User - Emily (Art lover, shy person)
+- Create 2 Problems-Alternatives-Solutions (PAS)
+- Create one Persona - Mark Vargas
+- Assisted in completing the final Context Canvas
+- Create 2 Functional Scenarios
+- Create 2 Quality Scenarios
+- Ethics video section on transparent subscription model
+- Review of the VD Map and correct it afterwards
+- Repository management (Wiki)
 
 ## Santiago Yesser
 - Design the interview structure of the art app
