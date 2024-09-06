@@ -444,6 +444,11 @@ The ArtLens app includes a Speech-to-Text feature that automatically transcribes
 
 # Ethics Video
 
+_Video source: https://youtu.be/gU-5yA0Hn6I_
+
+[![Video Thumbnail](https://img.youtube.com/vi/gU-5yA0Hn6I/1.jpg)](https://youtu.be/gU-5yA0Hn6I)
+
+
 # Sprint 1 Contributions
 
 ## David Santiago Vargas Prada
