@@ -154,8 +154,8 @@ This deeper level of engagement helps foster a stronger connection between the v
 
 
 # Context Canvas
-![ContextCanvas drawio (3)](https://github.com/user-attachments/assets/f5022cb3-a319-43e7-a2ce-2de5f5837163)
-https://drive.google.com/file/d/1p7pdreAcodPpzyvv7z03szh0mbDip_PX/view?usp=sharing
+
+![ContextCanvas drawio](https://github.com/user-attachments/assets/2ed0f41e-0101-42de-ad30-8a7a9b006172)
 
 # Personas
 
