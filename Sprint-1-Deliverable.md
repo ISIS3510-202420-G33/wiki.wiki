@@ -179,9 +179,7 @@ _Prospective user: Isabel Rossi, Elder female that has a visual impairment_
 
 ## Analytics persona
 
-![Diagrama sin título drawio (1)](https://github.com/user-attachments/assets/86ddfedd-408d-4939-84a7-51a94533e2d6)
-
-
+![Analytic Persona drawio (1)](https://github.com/user-attachments/assets/6a74a9de-5a57-4c33-b751-7dab9c1b26ff)
 
 # Empathy Maps
 
