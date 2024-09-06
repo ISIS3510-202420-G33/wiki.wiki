@@ -291,11 +291,13 @@ _Prospective user: Santiago Vargas (Art enthuast)_
 **Context:** This question is Type 2 because it aligns with the natural curiosity of users. Users often wonder which museums are popular and what makes them worth visiting. By providing insights into the most visited museums, the app can offer personalized recommendations, suggest trending exhibits, and optimize the user’s visit by highlighting must-see artworks. This directly improves the user experience by making the app more informative and engaging. This question is also Type 4 because the data generated from it can be used for broader decision-making. For instance, the town hall or relevant authorities could use these insights to promote less-visited museums, thus balancing visitor distribution and ensuring that all cultural sites receive adequate attention. Additionally, by recognizing which museums are most successful, they can continue to support these institutions and use them as models for improving others. The app can leverage this data to forge partnerships, enhance content, and ultimately drive more meaningful engagement with the city’s cultural offerings.
 
 ### *.2
-**Question:** How does user engagement with the app’s recommended artworks influence the decision-making process for curating future museum exhibits? (Type 3/4)
+**Question:** What specific exhibits can the museum curate based on user engagement with the app’s recommended artworks? (Type 3/4)
 
-**Context:** This question examines how the level of user interaction with artworks recommended by the app (Type 3) can provide valuable insights for museum administrators when planning and curating future exhibits (Type 4). By understanding which artworks resonate most with users in the digital space, museums can strategically curate physical exhibits that are more likely to attract and engage visitors, aligning digital engagement with real-world experiences. This approach not only enhances the relevance of museum exhibits but also strengthens the connection between the app and the physical museum environment, driving higher overall visitor satisfaction.
+**Context:** In the context of modern museum curation, leveraging data from digital platforms can greatly enhance the visitor experience and ensure exhibits are more aligned with audience interests. The app in question offers personalized artwork recommendations to users based on their preferences. By analyzing user engagement—such as which recommended styles, movements, or artists they interact with most—museums can gain valuable insights into the types of artworks that resonate with their audience. This information can then be used to guide decisions about future exhibits, ensuring they reflect the public’s evolving tastes and interests.
 
 # VD Map
+
+![VDmapReal drawio](https://github.com/user-attachments/assets/77ce57f2-611b-41ac-8bf1-fc40b0523f8a)
 
 https://drive.google.com/file/d/1-qQkm2EStW5Tz7Q86_7UPwVBvOZviXGM/view?usp=sharing
 
