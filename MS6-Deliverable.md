@@ -35,6 +35,9 @@ Open Sans
 size: 12 (May vary depeding the mobile)
 SemiBold
 
+![image](https://github.com/user-attachments/assets/10cb22c6-5d22-4e85-9cac-1e64d14709b3)
+
+
 ## Icons and Images
 
 ![image](https://github.com/user-attachments/assets/7df0936d-f235-4687-b45b-36983be5a71e)
@@ -56,40 +59,39 @@ https://www.figma.com/design/OTzsOkKlDZdThEXq4aS4tr/Moviles-Artlens?node-id=0-1&
 
 ![image](https://github.com/user-attachments/assets/35f2c858-fef9-45e1-9da6-f8007cd77624)
 
-4. Forum
+### 4. Forum
 
 ![image](https://github.com/user-attachments/assets/6d159023-afb0-4ea4-9d41-39944664bc39)
 
-5. Recommendations
+### 5. Recommendations
 
 ![image](https://github.com/user-attachments/assets/01fdc326-9564-4bd6-95eb-ea03ed4a8b34)
 
-6. Museums
+### 6. Museums
 
 ![image](https://github.com/user-attachments/assets/5ed3e00d-4664-46f5-8153-0123a06fb2e0)
 
-7. Museum Detail
+### 7. Museum Detail
 
 ![image](https://github.com/user-attachments/assets/bcc9c7a8-59d1-4470-a7a5-008d285c3365)
 
-8. Favourites
+### 8. Favourites
 
 ![image](https://github.com/user-attachments/assets/37c18734-c10e-4823-bf94-cd69b8db8f4d)
 
-9. Log In
+### 9. Log In
 
 ![image](https://github.com/user-attachments/assets/c50aec8d-25e0-4453-af07-5f1ae923c677)
 
-
-10. Sign Up
+### 10. Sign Up
 
 ![image](https://github.com/user-attachments/assets/f2ce5e3d-2d93-4049-9bd9-e978802e8c45)
 
-11. Map
+### 11. Map
 
 ![image](https://github.com/user-attachments/assets/db089a25-12cd-4755-bf07-293e7ffaf2b4)
 
-12. 
+### 12. 
 
 
 
