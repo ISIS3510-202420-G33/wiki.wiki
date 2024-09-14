@@ -44,6 +44,55 @@ SemiBold
 
 https://www.figma.com/design/OTzsOkKlDZdThEXq4aS4tr/Moviles-Artlens?node-id=0-1&node-type=canvas&t=E47aEXeNDpAmcliD-0
 
+1. Home Page
+
+![image](https://github.com/user-attachments/assets/830e5d0f-a8dd-4442-bae6-15194bb01474)
+
+2. Scarn QR code
+
+![image](https://github.com/user-attachments/assets/6b53b743-a85e-4e5e-b5c8-695dee22a742)
+
+3. Artwork Detail
+
+![image](https://github.com/user-attachments/assets/35f2c858-fef9-45e1-9da6-f8007cd77624)
+
+4. Forum
+
+![image](https://github.com/user-attachments/assets/6d159023-afb0-4ea4-9d41-39944664bc39)
+
+5. Recommendations
+
+![image](https://github.com/user-attachments/assets/01fdc326-9564-4bd6-95eb-ea03ed4a8b34)
+
+6. Museums
+
+![image](https://github.com/user-attachments/assets/5ed3e00d-4664-46f5-8153-0123a06fb2e0)
+
+7. Museum Detail
+
+![image](https://github.com/user-attachments/assets/bcc9c7a8-59d1-4470-a7a5-008d285c3365)
+
+8. Favourites
+
+![image](https://github.com/user-attachments/assets/37c18734-c10e-4823-bf94-cd69b8db8f4d)
+
+9. Log In
+
+![image](https://github.com/user-attachments/assets/c50aec8d-25e0-4453-af07-5f1ae923c677)
+
+
+10. Sign Up
+
+![image](https://github.com/user-attachments/assets/f2ce5e3d-2d93-4049-9bd9-e978802e8c45)
+
+11. Map
+
+![image](https://github.com/user-attachments/assets/db089a25-12cd-4755-bf07-293e7ffaf2b4)
+
+12. 
+
+
+
 ## Navigational patterns 
 
 Bottom Navigation Menu: Visible at the bottom of each screen, this menu allows the user to switch between key sections of the app, such as Art Work, Museums, Recommendations, and Favorites. This pattern is particularly useful for quick navigation across the app’s main functions.
