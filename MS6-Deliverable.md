@@ -37,14 +37,7 @@ SemiBold
 
 ## Icons and Images
 
-![fire-solid](https://github.com/user-attachments/assets/0b1b44a2-d34b-4e5f-b07b-5d82f97f8d19)
-![user-solid](https://github.com/user-attachments/assets/8ca9256f-12f8-4910-a6c2-96f641f40252)
-![headphones-solid](https://github.com/user-attachments/assets/804dfca6-ec91-48a3-84fa-50d502758da5)
-![house-solid](https://github.com/user-attachments/assets/253ae5d2-a1dc-45be-a7e4-be3cb33aae5a)
-
-![circle-user-solid](https://github.com/user-attachments/assets/db8308a5-6336-4029-8cf1-8a9cd0a82f50)
-![camera-solid](https://github.com/user-attachments/assets/821cb3a0-8d0c-460e-b334-99d271621a59)
-![star-solid](https://github.com/user-attachments/assets/67a37149-3291-43c0-b6c4-ddf7d26c07d7)
+![image](https://github.com/user-attachments/assets/7df0936d-f235-4687-b45b-36983be5a71e)
 
 
 ## UI Prototype
