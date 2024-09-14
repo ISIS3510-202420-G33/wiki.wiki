@@ -44,15 +44,15 @@ SemiBold
 
 https://www.figma.com/design/OTzsOkKlDZdThEXq4aS4tr/Moviles-Artlens?node-id=0-1&node-type=canvas&t=E47aEXeNDpAmcliD-0
 
-1. Home Page
+### 1. Home Page
 
 ![image](https://github.com/user-attachments/assets/830e5d0f-a8dd-4442-bae6-15194bb01474)
 
-2. Scarn QR code
+### 2. Scarn QR code
 
 ![image](https://github.com/user-attachments/assets/6b53b743-a85e-4e5e-b5c8-695dee22a742)
 
-3. Artwork Detail
+### 3. Artwork Detail
 
 ![image](https://github.com/user-attachments/assets/35f2c858-fef9-45e1-9da6-f8007cd77624)
 
