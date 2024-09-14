@@ -91,8 +91,9 @@ https://www.figma.com/design/OTzsOkKlDZdThEXq4aS4tr/Moviles-Artlens?node-id=0-1&
 
 ![image](https://github.com/user-attachments/assets/db089a25-12cd-4755-bf07-293e7ffaf2b4)
 
-### 12. 
+### 12. Artist Detail
 
+![image](https://github.com/user-attachments/assets/70f2b7b7-6fb6-4b34-a0fa-9bc16f434b8d)
 
 
 ## Navigational patterns 
