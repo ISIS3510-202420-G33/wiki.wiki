@@ -23,7 +23,7 @@ The primary focus of ArtLens' Context-Aware System (CAS) is enhancing the museum
 Black and white, going for elegant and serious. The idea is that the audience focus on the art pieces and their buity, so black and white will help to maintain the focus on what is important "THE ART".
 
 White: Background
-Black: Constart
+Black: Contrast
 A0522D: Accent
 
 ![Captura de Pantalla 2024-09-12 a la(s) 9 29 10 p  m](https://github.com/user-attachments/assets/9dcbcf75-b444-4174-8af3-64df9c1a8932)
