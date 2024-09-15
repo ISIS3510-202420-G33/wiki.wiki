@@ -37,6 +37,7 @@ Accent Color (#A0522D):
 1. Role: This earthy, reddish-brown color is used sparingly to highlight key actions or important interactive elements, such as buttons.
 2. Function: The accent color serves to draw user attention to specific calls to action, ensuring that users intuitively know where to click. Its warm tone also adds a touch of friendliness to the otherwise serious black and white palette.
 
+Colour Palette:
 ![Captura de Pantalla 2024-09-12 a la(s) 9 29 10 p  m](https://github.com/user-attachments/assets/9dcbcf75-b444-4174-8af3-64df9c1a8932)
 
 ## Fonts
@@ -53,6 +54,7 @@ Font Size:
 
 The font contributes to a professional and clean look, making sure the app maintains clarity and avoids unnecessary distractions. The font’s various styles ensure that users can quickly identify what is important based on size and weight differentiation.
 
+Font image:
 ![image](https://github.com/user-attachments/assets/10cb22c6-5d22-4e85-9cac-1e64d14709b3)
 
 
@@ -69,6 +71,7 @@ Icons:
 6. Headphone: This icon directs the user to the text to speech functionality that will help people with visual impairment.
 7. Star: The purpose of this icon is to "like" and artwork, which the user can then go back to in the "FAVORITE" section.
 
+Icons image:
 ![image](https://github.com/user-attachments/assets/7df0936d-f235-4687-b45b-36983be5a71e)
 
 ## UI Prototype
