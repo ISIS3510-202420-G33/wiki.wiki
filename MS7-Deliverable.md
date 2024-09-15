@@ -20,27 +20,76 @@ The primary focus of ArtLens' Context-Aware System (CAS) is enhancing the museum
 
 ## Colour Palette
 
-Black and white, going for elegant and serious. The idea is that the audience focus on the art pieces and their buity, so black and white will help to maintain the focus on what is important "THE ART".
+Artlens utilizes a simple yet elegant color palette with a focus on black, white, and a warm accent color (#A0522D). This choice is effective in keeping the design minimal while ensuring readability and emphasis on critical actions.
 
-White: Background
-Black: Contrast
-A0522D: Accent
+Black (#000000):
+
+Role: Used primarily for text and icons, black provides a stark contrast against the white background, ensuring clear readability and easy interaction.
+Function: It adds an element of seriousness and sophistication, maintaining the app’s focus on clarity and professionalism.
+
+White (#FFFFFF):
+
+Role: Serves as the primary background color.
+Function: White keeps the interface clean and minimalistic, which helps reduce distractions, allowing users to focus on content like transactions and balances. The white background contributes to the overall sleek and simple aesthetic of the app.
+
+Accent Color (#A0522D):
+
+Role: This earthy, reddish-brown color is used sparingly to highlight key actions or important interactive elements, such as buttons.
+Function: The accent color serves to draw user attention to specific calls to action, ensuring that users intuitively know where to click. Its warm tone also adds a touch of friendliness to the otherwise serious black and white palette.
 
 ![Captura de Pantalla 2024-09-12 a la(s) 9 29 10 p  m](https://github.com/user-attachments/assets/9dcbcf75-b444-4174-8af3-64df9c1a8932)
 
 ## Fonts
 
-Open Sans 
-size: 12 (May vary depeding the mobile)
-SemiBold
+The app uses the Open Sans font family, which is known for its clarity and versatility. The typeface offers a range of styles from light to extra bold, and it’s readable on various screen sizes.
+
+Font Style:
+
+Open Sans is used in different weights (e.g., SemiBold, Regular, Bold), ensuring flexibility across different text types, from titles to body content.
+The SemiBold variation is used predominantly for important labels or headings, enhancing the readability and visual hierarchy of the interface.
+Font Size:
+
+Size 12: While the default size is small (12pt), it varies depending on the mobile device and the context within the app. Larger font sizes are reserved for more important information like balances, while smaller sizes are used for additional details like transaction records.
+Function:
+
+The font contributes to a professional and clean look, making sure the app maintains clarity and avoids unnecessary distractions. The font’s various styles ensure that users can quickly identify what is important based on size and weight differentiation.
 
 ![image](https://github.com/user-attachments/assets/10cb22c6-5d22-4e85-9cac-1e64d14709b3)
 
 
 ## Icons and Images
 
-![image](https://github.com/user-attachments/assets/7df0936d-f235-4687-b45b-36983be5a71e)
+The app adopts a minimalist approach to icons, ensuring that users can navigate the app without confusion. The icons are bold and easy to recognize, with clear meanings tied to common actions.
 
+Home Icon:
+
+Function: The home icon directs users back to the main screen, giving them a sense of stability and orientation in the app.
+
+Camera Icon:
+
+Function: This icon directs the user to the main functionality which opens the camara to read a QR code and then the respective artwork information is displayed.
+
+Fire Icon:
+
+Function: The fire icon directs users to popular or "hot" items, in this case, recommended artworks that the user might like, based on his / her preferences and behaviour in the app.
+
+User Profile Icon:
+
+Function: Represents user-related actions such as viewing or editing profile details. The simplicity of the icon ensures users can quickly locate their profile settings.
+
+Location Pin Icon:
+
+Function: Used to indicate locations, this icon may link to a map or location-based services.
+
+Headphone Icon:
+
+Function: This icon directs the user to the text to speech functionality that will help people with visual impairment.
+
+Star Icon:
+
+Function: The purpose of this icon is to "like" and artwork, which the user can then go back to in the "FAVORITE" section.
+
+![image](https://github.com/user-attachments/assets/7df0936d-f235-4687-b45b-36983be5a71e)
 
 ## UI Prototype
 
