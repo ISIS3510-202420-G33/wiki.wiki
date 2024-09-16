@@ -99,7 +99,7 @@ https://www.figma.com/design/OTzsOkKlDZdThEXq4aS4tr/Moviles-Artlens?node-id=0-1&
 
 ### 5. Recommendations
 
-![image](https://github.com/user-attachments/assets/4c8c45fd-1724-4344-b11d-9852edbc6a14)
+![image](https://github.com/user-attachments/assets/6a9371f7-fe82-4b00-b0c6-cdf6ae0e4353)
 
 ### 6. Museums
 
