@@ -87,47 +87,47 @@ https://www.figma.com/design/OTzsOkKlDZdThEXq4aS4tr/Moviles-Artlens?node-id=0-1&
 
 ### 2. Scarn QR code
 
-
+![image](https://github.com/user-attachments/assets/d981a997-d00a-40be-85c3-9a9b93cf5a05)
 
 ### 3. Artwork Detail
 
-
+![image](https://github.com/user-attachments/assets/c1cc86a6-2ce4-4e1f-9a65-c3f41034a5ab)
 
 ### 4. Forum
 
-
+![image](https://github.com/user-attachments/assets/12c20cb1-6c91-440c-a523-5ed0670c8d47)
 
 ### 5. Recommendations
 
-
+![image](https://github.com/user-attachments/assets/4c8c45fd-1724-4344-b11d-9852edbc6a14)
 
 ### 6. Museums
 
-
+![image](https://github.com/user-attachments/assets/08a9c675-bfb8-4ab3-a04e-c4bb6a24757d)
 
 ### 7. Museum Detail
 
+![image](https://github.com/user-attachments/assets/b909e272-f44e-4052-9e8d-61b8f8b3b436)
 
+### 8. Favorites
 
-### 8. Favourites
-
-
+![image](https://github.com/user-attachments/assets/ce13012c-a68f-4527-a825-79b5f7a3338a)
 
 ### 9. Log In
 
-
+![image](https://github.com/user-attachments/assets/0d41fe14-2cc4-4f65-b993-93fb4e4755c2)
 
 ### 10. Sign Up
 
-
+![image](https://github.com/user-attachments/assets/9662fb4d-4e04-4948-9e3f-43715cd1ad19)
 
 ### 11. Map
 
-
+![image](https://github.com/user-attachments/assets/043638d2-3983-4fb9-aea8-7d82fb7b5c40)
 
 ### 12. Artist Detail
 
-
+![image](https://github.com/user-attachments/assets/31c1aae4-0e05-42be-90d2-6e6d9e19823f)
 
 
 ## Navigational patterns 
