@@ -83,7 +83,7 @@ https://www.figma.com/design/OTzsOkKlDZdThEXq4aS4tr/Moviles-Artlens?node-id=0-1&
 
 ### 1. Home Page
 
-
+![image](https://github.com/user-attachments/assets/f69a882f-3bde-4384-9f32-1024a3c5503a)
 
 ### 2. Scarn QR code
 
