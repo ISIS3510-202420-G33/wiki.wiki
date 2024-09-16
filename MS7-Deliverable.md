@@ -85,7 +85,7 @@ https://www.figma.com/design/OTzsOkKlDZdThEXq4aS4tr/Moviles-Artlens?node-id=0-1&
 
 ![image](https://github.com/user-attachments/assets/f69a882f-3bde-4384-9f32-1024a3c5503a)
 
-### 2. Scarn QR code
+### 2. Scan QR code
 
 ![image](https://github.com/user-attachments/assets/d981a997-d00a-40be-85c3-9a9b93cf5a05)
 
