@@ -147,6 +147,6 @@ Recommendation Button: From the layout, there seems to be a section for Recommen
 Photo Button to Open the QR: The photo button is likely integrated with a QR code scanner, used to scan artworks for more information. It could be located as a camera icon in the bottom navigation menu or at a prominent place near the artwork display section. This allows users to quickly scan QR codes related to the exhibits for further interaction.
 
 
-## VIDEO
+## Prototype Video
 
 https://youtu.be/jfzd78SQOxs
