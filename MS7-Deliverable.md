@@ -83,7 +83,7 @@ https://www.figma.com/design/OTzsOkKlDZdThEXq4aS4tr/Moviles-Artlens?node-id=0-1&
 
 ### 1. Home Page
 
-![image](https://github.com/user-attachments/assets/b1bc50d4-44e4-4ffb-ad39-dfa7ed7a5b63)
+![image](https://github.com/user-attachments/assets/c10846e2-c37f-46e4-9fad-2c9652f80d29)
 
 ### 2. Scan QR code
 
