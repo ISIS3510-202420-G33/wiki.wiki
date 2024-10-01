@@ -65,7 +65,7 @@ By combining these design patterns, our application achieves a clean, modular, a
 
 We developed a backend using Django and containerized it with Docker to ensure consistency and portability. Once the container was ready, we deployed it on a virtual machine hosted in Google Cloud Platform (GCP). This approach allowed us to leverage the scalability and flexibility of GCP while keeping the deployment process efficient and streamlined through Docker.
 
-## UML
+## Unified Modeling Language (UML)
 
 ![UMLMoviles drawio](https://github.com/user-attachments/assets/f5aa49cb-5a19-4670-b605-d01f754f3732)
 
