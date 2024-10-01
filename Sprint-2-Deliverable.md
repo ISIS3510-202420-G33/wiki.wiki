@@ -9,6 +9,8 @@
 
 ## Kotlin Architecture
 
+[Diagram here]
+
 We employ a multi-tier architecture combined with a set of design patterns and tactics to ensure clean separation of concerns, scalability, and maintainability. Below, we describe the architecture and design patterns that we are using, accompanied by explanations for each one.
 
 ## 1. Multi-tier Architecture
