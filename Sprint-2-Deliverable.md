@@ -63,3 +63,10 @@ By combining these design patterns, our application achieves a clean, modular, a
 
 # List of Implemented Features
 
+Implemented mobile app features:
+o Use of at least one sensor in the phone: Scan a QR code.
+o Answer type 2 questions: What are the saved/liked artworks by the user?
+o Are context aware: What museums are close to the user?
+o Are considered smart features: Text to speech of the artwork interpretation.
+o Allow users authentication: Log in and register a user.
+o Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
