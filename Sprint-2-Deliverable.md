@@ -7,6 +7,8 @@
 
 ![Architectural design (AD) - Página 2](https://github.com/user-attachments/assets/8de089d4-5c9e-48d5-877a-533cf9ddfd1b)
 
+## Kotlin Architecture
+
 We employ a multi-tier architecture combined with a set of design patterns and tactics to ensure clean separation of concerns, scalability, and maintainability. Below, we describe the architecture and design patterns that we are using, accompanied by explanations for each one.
 
 ## 1. Multi-tier Architecture
