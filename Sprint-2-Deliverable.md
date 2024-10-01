@@ -1,4 +1,4 @@
-# Business Questions
+# List of Implemented Business Questions
 
 ## Type 2
 
