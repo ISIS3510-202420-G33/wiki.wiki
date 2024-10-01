@@ -53,9 +53,26 @@ This pattern allows for real-time updates in the UI whenever the underlying data
 
 By combining these design patterns, our application achieves a clean, modular, and scalable structure that is easy to maintain and extend as the system grows.
 
+## Backend
+
+We developed a backend using Django and containerized it with Docker to ensure consistency and portability. Once the container was ready, we deployed it on a virtual machine hosted in Google Cloud Platform (GCP). This approach allowed us to leverage the scalability and flexibility of GCP while keeping the deployment process efficient and streamlined through Docker.
+
 ## UML
 
 ![UMLMoviles drawio](https://github.com/user-attachments/assets/f5aa49cb-5a19-4670-b605-d01f754f3732)
+
+The UML diagram provides a clear representation of the database schema designed for the Django backend using SQLite as the underlying database. This schema focuses on managing entities related to artworks, museums, artists, users, and user interactions in a system that could serve an art-related or cultural heritage application. The diagram illustrates the relationships between these entities and their interactions, which help define the structure and flow of data within the application.
+
+Entity Relationships:
+* Museum: The Museum entity plays a central role in the application as it represents the institutions where artworks are housed. Each museum is associated with multiple artworks, reflecting the real-world scenario where a museum can display numerous pieces of art. The relationship between Museum and Artwork is one-to-many, meaning that one museum can have many associated artworks, but each artwork belongs to a single museum. This relationship allows the system to organize artworks by their location and institution.
+
+* Artist: The Artist entity represents the creators of the artworks in the system. Similar to the relationship between Museum and Artwork, the relationship between Artist and Artwork is one-to-many, meaning an artist can create many artworks, but each artwork is created by a single artist. This helps the system manage the association between each artwork and its creator, enabling the display of all works by a particular artist.
+
+* Artwork: The Artwork entity is at the core of the system, acting as the main object that users interact with. It holds data on individual pieces of art, and it is linked to both the Museum and Artist entities. This structure allows the system to organize each artwork by both its creator and the museum where it is displayed. Additionally, each artwork can receive comments from users, reflecting a many-to-one relationship with the Comment entity, where many users can leave feedback or thoughts on a single piece of art.
+
+* User: The User entity represents individuals who engage with the system. Users can interact with the artworks by viewing and leaving comments on them. The relationship between User and Comment is one-to-many, where one user can leave multiple comments, but each comment is associated with a single user. This allows the system to track user engagement and foster a community around the artwork, encouraging discussions and shared insights.
+
+* Comment: The Comment entity enables interaction between users and artworks. Users can leave comments on artworks, creating a social element within the application. This many-to-one relationship between Comment and Artwork allows multiple users to leave comments on a single artwork, fostering engagement. Additionally, each comment is tied to a specific user, maintaining the link between user contributions and the artworks they engage with.
 
 # List of Implemented Business Questions
 
