@@ -1,9 +1,13 @@
 # Business Questions
 
+## Type 2
+
 2.1
 Question: What other artworks or exhibitions might interest the user based on his/her previous searches and interactions?
 
 Context: This question allows the app to provide personalized recommendations for other artworks or exhibitions that align with the user’s preferences. By analyzing the user’s past searches, viewed artworks, and interactions within the app, the analytical engine can suggest similar or related pieces that the user might enjoy, enhancing their overall experience.
+
+## Type 3
 
 3.1
 Question: What is the proportion of users who actively engage in the forum compared to those who simply open the forum feature, and how does this engagement index change over time?
@@ -19,6 +23,8 @@ Context: This question focuses on understanding user engagement with the audio d
 Question: Which three core functionalities are being used, on average, the most in the last month?
 
 Context: This question helps identify what are the top funtionalities being used, giving the developers an idea on what features they should center and develop more. This analysis can provide insights into user preferences and behaviors, helping to understand which features are most valuable to users. This information could guide future development efforts, such as enhancing popular features, ensuring they remain robust, and possibly expanding their capabilities based on their high usage.
+
+## Type 4
 
 4.1
 Question: What is the most saved/liked artwork in a museum in the last month?
