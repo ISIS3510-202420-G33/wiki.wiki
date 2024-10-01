@@ -1,5 +1,40 @@
 # Business Questions
 
+2.1
+Question: What other artworks or exhibitions might interest the user based on his/her previous searches and interactions?
+
+Context: This question allows the app to provide personalized recommendations for other artworks or exhibitions that align with the user’s preferences. By analyzing the user’s past searches, viewed artworks, and interactions within the app, the analytical engine can suggest similar or related pieces that the user might enjoy, enhancing their overall experience.
+
+3.1
+Question: What is the proportion of users who actively engage in the forum compared to those who simply open the forum feature, and how does this engagement index change over time?
+
+Context: This question aims to measure the effectiveness of the forum feature in the app by calculating the ratio of users who participate (e.g., comment, or like) compared to those who only view or open the forum without engaging. This "engagement index" provides valuable insights into how compelling and interactive the forum is for users. By tracking this index over time, the app can identify trends in user engagement, determine whether changes or improvements to the forum are having the desired effect, and make data-driven decisions to enhance user participation. This question is crucial for understanding user behavior and optimizing the forum's role in the app’s overall ecosystem.
+
+3.2
+Question: How often do users complete the full audio description for a piece of art versus skipping or stopping early?
+
+Context: This question focuses on understanding user engagement with the audio description feature, a critical aspect of the app's functionality, especially for visually impaired users. By analyzing how often users listen to the entire audio description versus abandoning it midway, the app can identify potential issues in content quality, length, or relevance. This data will help in refining the audio content to better match user expectations, thus enhancing the overall user experience and ensuring the app effectively serves its core audience.
+
+3.3
+Question: Which three core functionalities are being used, on average, the most in the last month?
+
+Context: This question helps identify what are the top funtionalities being used, giving the developers an idea on what features they should center and develop more. This analysis can provide insights into user preferences and behaviors, helping to understand which features are most valuable to users. This information could guide future development efforts, such as enhancing popular features, ensuring they remain robust, and possibly expanding their capabilities based on their high usage.
+
+4.1
+Question: What is the most saved/liked artwork in a museum in the last month?
+
+Context: This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with, museums can optimize their exhibits and services to better meet the needs and interests of their visitors and can create souvenirs for specific atrwoks.
+
+# List of Implemented Features
+
+Implemented mobile app features:
+* Use of at least one sensor in the phone: Scan a QR code.
+* Answer type 2 questions: What are the saved/liked artworks by the user?
+* Are context aware: What museums are close to the user?
+* Are considered smart features: Text to speech of the artwork interpretation.
+* Allow users authentication: Log in and register a user.
+* Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
+
 
 # Analytics pipeline
 
@@ -45,8 +80,6 @@ Flutter inherently uses the **Observer pattern**, specifically through state man
 
 This pattern allows for real-time updates in the UI whenever the underlying data changes, ensuring that the user experience is responsive and up to date.
 
----
-
 ## Rationale Behind the Design Choices
 
 - **Multi-tier Architecture**: This architecture separates concerns between the frontend (Flutter) and backend (Django), making the system more modular, scalable, and maintainable.
@@ -57,13 +90,3 @@ This pattern allows for real-time updates in the UI whenever the underlying data
 - **Observer Pattern**: Flutter’s built-in Observer pattern through state management tools like Cubit ensures efficient UI updates in response to changes in the app’s data, enhancing user experience.
 
 By combining these design patterns, our application achieves a clean, modular, and scalable structure that is easy to maintain and extend as the system grows.
-
-# List of Implemented Features
-
-Implemented mobile app features:
-* Use of at least one sensor in the phone: Scan a QR code.
-* Answer type 2 questions: What are the saved/liked artworks by the user?
-* Are context aware: What museums are close to the user?
-* Are considered smart features: Text to speech of the artwork interpretation.
-* Allow users authentication: Log in and register a user.
-* Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
