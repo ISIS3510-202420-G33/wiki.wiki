@@ -201,6 +201,9 @@ Implemented mobile app features:
 
 ### Flutter
 
+https://github.com/user-attachments/assets/075949d7-b453-46df-8c0d-7ae4a5360c71
+
+
 ### Kotlin
 
 ## Are context aware: What museums are close to the user?
@@ -212,6 +215,9 @@ Implemented mobile app features:
 ## Are considered smart features: Text to speech of the artwork interpretation.
 
 ### Flutter
+
+https://github.com/user-attachments/assets/36561a1c-ab32-4aa3-965e-524b060ff1a0
+
 
 ### Kotlin
 
