@@ -249,6 +249,7 @@ https://github.com/user-attachments/assets/a1521a1e-af53-4790-820e-d0540fa7c20d
 - **Daniel Villar**
   - Design and Implementation of UI
   - Architectural Design
+  - Design and implementation of some endpoints in the the backend
   - Design and implementation of Analytics Pipeline
   - Feature Implementation: The functionality that is context aware using the map and getting the three nearest museums from the user (Flutter)
   - Feature Implementation: Implementation of Artwork view and the functionality that answers type 2 questions: What is the detailed information of the artwork that is associated to the specific QR code that the user is scanning? (Flutter)
