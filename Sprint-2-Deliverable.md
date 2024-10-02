@@ -145,6 +145,10 @@ Implemented mobile app features:
 - **Daniel Villar**
   - Design and Implementation of UI
   - Architectural Design
+  - Design and implementation of Analytics Pipeline
+  - Feature Implementation: The functionality that is context aware using the map and getting the three nearest museums from the user (Flutter)
+  - Feature Implementation: Implementation of Artwork view and the functionality that answers type 2 questions: What is the detailed information of the artwork that is associated to the specific QR code that the user is scanning? (Flutter)
+  - Implementation of Business Question 3.1
 
 - **Sebastian Guerrero**
   - Design and Implementation of UI
