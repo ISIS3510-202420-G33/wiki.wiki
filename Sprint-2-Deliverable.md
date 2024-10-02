@@ -3,6 +3,13 @@
 - [List of Implemented Business Questions](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#list-of-implemented-business-questions)
   - [Type 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#type-2)
   - [Type 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#type-3)
+  - [Type 4](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#type-4)
+- [Analytics pipeline](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#analytics-pipeline)
+- [Arquitectural Design](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#architectural-design)
+- [List of Implemented Features](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#list-of-implemented-features)
+- [Ethics Video](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#ethics-video) 
+- [Sprint 2 Contributions](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#sprint-2-contributions)
+
 
 # List of Implemented Business Questions
 Some of the **business questions** were implemented through an **analytics pipeline** connected to **Firebase**, which uses a **Firestore database**. This pipeline communicates with **Looker Studio**, our main visualization tool for all business questions that are not directly visible to the user within the app.
@@ -176,6 +183,8 @@ Implemented mobile app features:
 * Are considered smart features: Text to speech of the artwork interpretation.
 * Allow users authentication: Log in and register a user.
 * Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
+
+# Ethics Video
 
 # Sprint 2 Contributions
 
