@@ -85,6 +85,13 @@ Entity Relationships:
 * Comment: The Comment entity enables interaction between users and artworks. Users can leave comments on artworks, creating a social element within the application. This many-to-one relationship between Comment and Artwork allows multiple users to leave comments on a single artwork, fostering engagement. Additionally, each comment is tied to a specific user, maintaining the link between user contributions and the artworks they engage with.
 
 # List of Implemented Business Questions
+Some of the **business questions** were implemented through an **analytics pipeline** connected to **Firebase**, which uses a **Firestore database**. This pipeline communicates with **Looker Studio**, our main visualization tool for all business questions that are not directly visible to the user within the app.
+
+For a comprehensive view of our analytics, you can explore the following report:
+
+[View Analytics Report in Looker Studio](https://lookerstudio.google.com/reporting/e7933023-63cb-4985-b239-d853eedf02f4)
+
+This setup allows us to gather, process, and visualize critical insights that help drive decision-making and continuous improvement of the app.
 
 ## Type 2
 
