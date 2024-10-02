@@ -37,6 +37,8 @@ Question: What is the proportion of users who actively engage in the forum compa
 Context: This question aims to measure the effectiveness of the forum feature in the app by calculating the ratio of users who participate (e.g., comment, or like) compared to those who only view or open the forum without engaging. This "engagement index" provides valuable insights into how compelling and interactive the forum is for users. By tracking this index over time, the app can identify trends in user engagement, determine whether changes or improvements to the forum are having the desired effect, and make data-driven decisions to enhance user participation. This question is crucial for understanding user behavior and optimizing the forum's role in the app’s overall ecosystem.
 
 ### 3.2
+_Implemented by _
+
 Question: How often do users complete the full audio description for a piece of art versus skipping or stopping early?
 
 Context: This question focuses on understanding user engagement with the audio description feature, a critical aspect of the app's functionality, especially for visually impaired users. By analyzing how often users listen to the entire audio description versus abandoning it midway, the app can identify potential issues in content quality, length, or relevance. This data will help in refining the audio content to better match user expectations, thus enhancing the overall user experience and ensuring the app effectively serves its core audience.
@@ -47,6 +49,8 @@ Context: This question focuses on understanding user engagement with the audio d
 </p>
 
 ### 3.3 
+_Implemented by Sebastian Guerrero_
+
 Question: Which three core functionalities are being used, on average, the most in the last month?
 
 Context: This question helps identify what are the top funtionalities being used, giving the developers an idea on what features they should center and develop more. This analysis can provide insights into user preferences and behaviors, helping to understand which features are most valuable to users. This information could guide future development efforts, such as enhancing popular features, ensuring they remain robust, and possibly expanding their capabilities based on their high usage.
