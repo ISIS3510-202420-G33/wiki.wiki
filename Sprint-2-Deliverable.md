@@ -1,6 +1,6 @@
 # Table of Contents
 
--[List of Implemented Business Questions](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#list-of-implemented-business-questions)
+- [List of Implemented Business Questions](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#list-of-implemented-business-questions)
   - [Type 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#type-2)
   - [Type 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#type-3)
 
