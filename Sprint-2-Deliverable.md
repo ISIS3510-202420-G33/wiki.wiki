@@ -225,6 +225,9 @@ https://github.com/user-attachments/assets/36561a1c-ab32-4aa3-965e-524b060ff1a0
 
 ### Flutter
 
+https://github.com/user-attachments/assets/5ca7867d-6972-4bbd-8a0a-f7b8626b4fa4
+
+
 ### Kotlin
 
 ## Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
