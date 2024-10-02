@@ -1,3 +1,60 @@
+# Table of Contents
+
+-[]()
+
+# List of Implemented Business Questions
+Some of the **business questions** were implemented through an **analytics pipeline** connected to **Firebase**, which uses a **Firestore database**. This pipeline communicates with **Looker Studio**, our main visualization tool for all business questions that are not directly visible to the user within the app.
+
+For a comprehensive view of our analytics, you can explore the following report:
+
+[View Analytics Report in Looker Studio](https://lookerstudio.google.com/reporting/e7933023-63cb-4985-b239-d853eedf02f4)
+
+This setup allows us to gather, process, and visualize critical insights that help drive decision-making and continuous improvement of the app.
+
+## Type 2
+
+### 2.1
+Question: What other artworks or exhibitions might interest the user based on his/her previous searches and interactions?
+
+Context: This question allows the app to provide personalized recommendations for other artworks or exhibitions that align with the user’s preferences. By analyzing the user’s past searches, viewed artworks, and interactions within the app, the analytical engine can suggest similar or related pieces that the user might enjoy, enhancing their overall experience.
+
+This BQ was implemented for both Flutter and Kotlin app.
+
+## Type 3
+
+### 3.1
+Question: What is the proportion of users who actively engage in the forum compared to those who simply open the forum feature, and how does this engagement index change over time?
+
+Context: This question aims to measure the effectiveness of the forum feature in the app by calculating the ratio of users who participate (e.g., comment, or like) compared to those who only view or open the forum without engaging. This "engagement index" provides valuable insights into how compelling and interactive the forum is for users. By tracking this index over time, the app can identify trends in user engagement, determine whether changes or improvements to the forum are having the desired effect, and make data-driven decisions to enhance user participation. This question is crucial for understanding user behavior and optimizing the forum's role in the app’s overall ecosystem.
+
+### 3.2
+Question: How often do users complete the full audio description for a piece of art versus skipping or stopping early?
+
+Context: This question focuses on understanding user engagement with the audio description feature, a critical aspect of the app's functionality, especially for visually impaired users. By analyzing how often users listen to the entire audio description versus abandoning it midway, the app can identify potential issues in content quality, length, or relevance. This data will help in refining the audio content to better match user expectations, thus enhancing the overall user experience and ensuring the app effectively serves its core audience.
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c5ff0683-bf96-4731-a2c8-ae624b7da0f0" alt="BQ32" width="700"/>
+</p>
+
+### 3.3 
+Question: Which three core functionalities are being used, on average, the most in the last month?
+
+Context: This question helps identify what are the top funtionalities being used, giving the developers an idea on what features they should center and develop more. This analysis can provide insights into user preferences and behaviors, helping to understand which features are most valuable to users. This information could guide future development efforts, such as enhancing popular features, ensuring they remain robust, and possibly expanding their capabilities based on their high usage.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5b48cea5-847a-46f6-bc82-6561a317e88e" alt="BQ33" width="700"/>
+</p>
+
+
+## Type 4
+
+### 4.1
+Question: What is the most saved/liked artwork in a museum in the last month?
+
+Context: This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with, museums can optimize their exhibits and services to better meet the needs and interests of their visitors and can create souvenirs for specific atrwoks.
+
+
 # Analytics pipeline
 
 
@@ -104,59 +161,9 @@ Entity Relationships:
 
 * User: The User entity represents individuals who engage with the system. Users can interact with the artworks by viewing and leaving comments on them. The relationship between User and Comment is one-to-many, where one user can leave multiple comments, but each comment is associated with a single user. This allows the system to track user engagement and foster a community around the artwork, encouraging discussions and shared insights.
 
-* Comment: The Comment entity enables interaction between users and artworks. Users can leave comments on artworks, creating a social element within the application. This many-to-one relationship between Comment and Artwork allows multiple users to leave comments on a single artwork, fostering engagement. Additionally, each comment is tied to a specific user, maintaining the link between user contributions and the artworks they engage with.
+* Comment: The Comment entity enables interaction between users and artworks. Users can leave comments on artworks, creating a social element within the application. This many-to-one relationship between Comment and Artwork allows multiple users to leave comments on a single artwork, fostering engagement. Additionally, each comme
+![UMLMoviles drawio](https://github.com/user-attachments/assets/f5aa49cb-5a19-4670-b605-d01f754f3732)nt is tied to a specific user, maintaining the link between user contributions and the artworks they engage with.
 
-# List of Implemented Business Questions
-Some of the **business questions** were implemented through an **analytics pipeline** connected to **Firebase**, which uses a **Firestore database**. This pipeline communicates with **Looker Studio**, our main visualization tool for all business questions that are not directly visible to the user within the app.
-
-For a comprehensive view of our analytics, you can explore the following report:
-
-[View Analytics Report in Looker Studio](https://lookerstudio.google.com/reporting/e7933023-63cb-4985-b239-d853eedf02f4)
-
-This setup allows us to gather, process, and visualize critical insights that help drive decision-making and continuous improvement of the app.
-
-## Type 2
-
-2.1
-Question: What other artworks or exhibitions might interest the user based on his/her previous searches and interactions?
-
-Context: This question allows the app to provide personalized recommendations for other artworks or exhibitions that align with the user’s preferences. By analyzing the user’s past searches, viewed artworks, and interactions within the app, the analytical engine can suggest similar or related pieces that the user might enjoy, enhancing their overall experience.
-
-This BQ was implemented for both Flutter and Kotlin app.
-
-## Type 3
-
-3.1
-Question: What is the proportion of users who actively engage in the forum compared to those who simply open the forum feature, and how does this engagement index change over time?
-
-Context: This question aims to measure the effectiveness of the forum feature in the app by calculating the ratio of users who participate (e.g., comment, or like) compared to those who only view or open the forum without engaging. This "engagement index" provides valuable insights into how compelling and interactive the forum is for users. By tracking this index over time, the app can identify trends in user engagement, determine whether changes or improvements to the forum are having the desired effect, and make data-driven decisions to enhance user participation. This question is crucial for understanding user behavior and optimizing the forum's role in the app’s overall ecosystem.
-
-3.2
-Question: How often do users complete the full audio description for a piece of art versus skipping or stopping early?
-
-Context: This question focuses on understanding user engagement with the audio description feature, a critical aspect of the app's functionality, especially for visually impaired users. By analyzing how often users listen to the entire audio description versus abandoning it midway, the app can identify potential issues in content quality, length, or relevance. This data will help in refining the audio content to better match user expectations, thus enhancing the overall user experience and ensuring the app effectively serves its core audience.
-
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/c5ff0683-bf96-4731-a2c8-ae624b7da0f0" alt="BQ32" width="700"/>
-</p>
-
-3.3
-Question: Which three core functionalities are being used, on average, the most in the last month?
-
-Context: This question helps identify what are the top funtionalities being used, giving the developers an idea on what features they should center and develop more. This analysis can provide insights into user preferences and behaviors, helping to understand which features are most valuable to users. This information could guide future development efforts, such as enhancing popular features, ensuring they remain robust, and possibly expanding their capabilities based on their high usage.
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/5b48cea5-847a-46f6-bc82-6561a317e88e" alt="BQ33" width="700"/>
-</p>
-
-
-## Type 4
-
-4.1
-Question: What is the most saved/liked artwork in a museum in the last month?
-
-Context: This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with, museums can optimize their exhibits and services to better meet the needs and interests of their visitors and can create souvenirs for specific atrwoks.
 
 # List of Implemented Features
 
