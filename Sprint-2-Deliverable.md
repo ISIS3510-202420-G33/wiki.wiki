@@ -88,6 +88,8 @@ We developed a backend using Django and containerized it with Docker to ensure c
 
 ## Unified Modeling Language (UML)
 
+
+
 ![UMLMoviles drawio](https://github.com/user-attachments/assets/f5aa49cb-5a19-4670-b605-d01f754f3732)
 
 The UML diagram provides a clear representation of the database schema designed for the Django backend using SQLite as the underlying database. This schema focuses on managing entities related to artworks, museums, artists, users, and user interactions in a system that could serve an art-related or cultural heritage application. The diagram illustrates the relationships between these entities and their interactions, which help define the structure and flow of data within the application.
