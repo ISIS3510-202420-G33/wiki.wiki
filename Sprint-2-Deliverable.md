@@ -139,3 +139,37 @@ Implemented mobile app features:
 * Are considered smart features: Text to speech of the artwork interpretation.
 * Allow users authentication: Log in and register a user.
 * Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
+
+# Sprint 2 Contributions
+
+- **Daniel Villar**
+  - Design and Implementation of UI
+  - Architectural Design
+
+- **Sebastian Guerrero**
+  - Design and Implementation of UI
+  - Architectural Design
+ 
+- **Juan Camilo Neira**
+  - Design and Implementation of UI
+  - Architectural Design
+
+- **Santiago Vargas**
+  - Design and Implementation of UI 
+  - Architectural Design
+  - Design and implementation of Analytics Pipeline
+  - Feature Implementation:Smart feature Text to speech of the artwork interpretation (Flutter)
+  - Feature Implementation:Login and Sign up authentication (Flutter)
+  - Feature Implementation: What are the saved/liked artworks by the user? (Flutter)
+  - Implementation of Business Question 3.2
+  
+
+
+- **Dionny Cárdenas**
+  - Design and Creation of UI
+  - Architectural Design
+
+- **Santiago Najar**
+  - Design and Creation of UI
+  - Architectural Design
+
