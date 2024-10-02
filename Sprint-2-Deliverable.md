@@ -9,7 +9,9 @@
 
 ## Kotlin Architecture
 
-![kot diagram](https://github.com/user-attachments/assets/5cb1cf81-2381-428c-8bc7-bc099c6f17d2)
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5cb1cf81-2381-428c-8bc7-bc099c6f17d2" alt="kot diagram" width="500"/>
+</p>
 
 ---
 
