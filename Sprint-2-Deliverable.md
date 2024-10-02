@@ -29,6 +29,10 @@ Context: This question allows the app to provide personalized recommendations fo
 
 This BQ was implemented for both Flutter (_Implemented by Juan Camilo Neira Campos_) and Kotlin app.
 
+### Flutter app
+
+https://github.com/user-attachments/assets/8d427232-af2a-4ea4-8701-bedbbd6fd276
+
 ## Type 3
 
 ### 3.1
