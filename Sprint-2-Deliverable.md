@@ -128,14 +128,15 @@ Context: This question aims to measure the effectiveness of the forum feature in
 Question: How often do users complete the full audio description for a piece of art versus skipping or stopping early?
 
 Context: This question focuses on understanding user engagement with the audio description feature, a critical aspect of the app's functionality, especially for visually impaired users. By analyzing how often users listen to the entire audio description versus abandoning it midway, the app can identify potential issues in content quality, length, or relevance. This data will help in refining the audio content to better match user expectations, thus enhancing the overall user experience and ensuring the app effectively serves its core audience.
-![image](https://github.com/user-attachments/assets/a96be3a8-4812-4c9c-8b5d-9f45b38746b6)
+![image](https://github.com/user-attachments/assets/c5ff0683-bf96-4731-a2c8-ae624b7da0f0)
 
 
 3.3
 Question: Which three core functionalities are being used, on average, the most in the last month?
 
 Context: This question helps identify what are the top funtionalities being used, giving the developers an idea on what features they should center and develop more. This analysis can provide insights into user preferences and behaviors, helping to understand which features are most valuable to users. This information could guide future development efforts, such as enhancing popular features, ensuring they remain robust, and possibly expanding their capabilities based on their high usage.
-![image](https://github.com/user-attachments/assets/37eaef7c-7240-4488-b149-5882d431eadd)
+![image](https://github.com/user-attachments/assets/a8997a0a-4597-4c87-8904-9aa6af53bffa)
+
 
 
 ## Type 4
