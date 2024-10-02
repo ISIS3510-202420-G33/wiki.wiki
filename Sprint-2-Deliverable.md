@@ -1,6 +1,8 @@
 # Table of Contents
 
--[]()
+-[List of Implemented Business Questions](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#list-of-implemented-business-questions)
+  - [Type 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#type-2)
+  - [Type 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-2-Deliverable#type-3)
 
 # List of Implemented Business Questions
 Some of the **business questions** were implemented through an **analytics pipeline** connected to **Firebase**, which uses a **Firestore database**. This pipeline communicates with **Looker Studio**, our main visualization tool for all business questions that are not directly visible to the user within the app.
