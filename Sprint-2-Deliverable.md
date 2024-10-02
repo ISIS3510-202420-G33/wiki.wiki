@@ -187,6 +187,18 @@ Implemented mobile app features:
 * Allow users authentication: Log in and register a user.
 * Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
 
+## Use of at least one sensor in the phone: Scan a QR code.
+
+## Answer type 2 questions: What are the saved/liked artworks by the user?
+
+## Are context aware: What museums are close to the user?
+
+## Are considered smart features: Text to speech of the artwork interpretation.
+
+## Allow users authentication: Log in and register a user.
+
+## Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
+
 # Ethics Video
 
 # Sprint 2 Contributions
