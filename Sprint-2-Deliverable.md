@@ -27,7 +27,7 @@ Question: What other artworks or exhibitions might interest the user based on hi
 
 Context: This question allows the app to provide personalized recommendations for other artworks or exhibitions that align with the user’s preferences. By analyzing the user’s past searches, viewed artworks, and interactions within the app, the analytical engine can suggest similar or related pieces that the user might enjoy, enhancing their overall experience.
 
-This BQ was implemented for both Flutter and Kotlin app.
+This BQ was implemented for both Flutter (_Implemented by Juan Camilo Neira Campos) and Kotlin app.
 
 ## Type 3
 
