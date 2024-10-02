@@ -187,9 +187,6 @@ Implemented mobile app features:
 * Allow users authentication: Log in and register a user.
 * Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
 
-### Flutter
-
-### Kotlin
 
 ## Use of at least one sensor in the phone: Scan a QR code.
 
