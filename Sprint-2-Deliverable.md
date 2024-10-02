@@ -256,20 +256,23 @@ https://github.com/user-attachments/assets/a1521a1e-af53-4790-820e-d0540fa7c20d
   - Design and Implementation of UI
   - Architectural Design
  
-- **Juan Camilo Neira**
+- **Juan Camilo Neira Campos**
   - Design and Implementation of UI
   - Architectural Design
+  - Design and implementation of Django backend
+  - Design and implementation of Analytics Pipeline
+  - Feature Implementation: Scan a QR code (Flutter)
+  - Feature Implementation: Get an artist and all his/her artworks (Flutter)
+  - Implementation of Business Question 2.1 in the Flutter app
 
 - **Santiago Vargas**
   - Design and Implementation of UI 
   - Architectural Design
   - Design and implementation of Analytics Pipeline
-  - Feature Implementation:Smart feature Text to speech of the artwork interpretation (Flutter)
-  - Feature Implementation:Login and Sign up authentication (Flutter)
+  - Feature Implementation: Smart feature Text to speech of the artwork interpretation (Flutter)
+  - Feature Implementation: Login and Sign up authentication (Flutter)
   - Feature Implementation: What are the saved/liked artworks by the user? (Flutter)
   - Implementation of Business Question 3.2
-  
-
 
 - **Dionny Cárdenas**
   - Design and Creation of UI
