@@ -5,6 +5,10 @@
 
 ## Flutter Architecture
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8de089d4-5c9e-48d5-877a-533cf9ddfd1b" alt="Architectural design (AD) - Página 2" width="500"/>
+</p>
+
 ![Architectural design (AD) - Página 2](https://github.com/user-attachments/assets/8de089d4-5c9e-48d5-877a-533cf9ddfd1b)
 
 ## Kotlin Architecture
