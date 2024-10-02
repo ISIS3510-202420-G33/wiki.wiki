@@ -135,7 +135,8 @@ Context: This question focuses on understanding user engagement with the audio d
 Question: Which three core functionalities are being used, on average, the most in the last month?
 
 Context: This question helps identify what are the top funtionalities being used, giving the developers an idea on what features they should center and develop more. This analysis can provide insights into user preferences and behaviors, helping to understand which features are most valuable to users. This information could guide future development efforts, such as enhancing popular features, ensuring they remain robust, and possibly expanding their capabilities based on their high usage.
-![image](https://github.com/user-attachments/assets/a8997a0a-4597-4c87-8904-9aa6af53bffa)
+
+![image](https://github.com/user-attachments/assets/5b48cea5-847a-46f6-bc82-6561a317e88e)
 
 
 
