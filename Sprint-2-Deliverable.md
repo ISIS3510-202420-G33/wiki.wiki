@@ -174,8 +174,7 @@ Entity Relationships:
 
 * User: The User entity represents individuals who engage with the system. Users can interact with the artworks by viewing and leaving comments on them. The relationship between User and Comment is one-to-many, where one user can leave multiple comments, but each comment is associated with a single user. This allows the system to track user engagement and foster a community around the artwork, encouraging discussions and shared insights.
 
-* Comment: The Comment entity enables interaction between users and artworks. Users can leave comments on artworks, creating a social element within the application. This many-to-one relationship between Comment and Artwork allows multiple users to leave comments on a single artwork, fostering engagement. Additionally, each comme
-![UMLMoviles drawio](https://github.com/user-attachments/assets/f5aa49cb-5a19-4670-b605-d01f754f3732)nt is tied to a specific user, maintaining the link between user contributions and the artworks they engage with.
+* Comment: The Comment entity enables interaction between users and artworks. Users can leave comments on artworks, creating a social element within the application. This many-to-one relationship between Comment and Artwork allows multiple users to leave comments on a single artwork, fostering engagement. Additionally, each comment is tied to a specific user, maintaining the link between user contributions and the artworks they engage with.
 
 
 # List of Implemented Features
