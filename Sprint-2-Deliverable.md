@@ -9,7 +9,9 @@
 
 ## Kotlin Architecture
 
-[Diagram here]
+![kot diagram](https://github.com/user-attachments/assets/5cb1cf81-2381-428c-8bc7-bc099c6f17d2)
+
+---
 
 We employ a multi-tier architecture combined with a set of design patterns and tactics to ensure clean separation of concerns, scalability, and maintainability. Below, we describe the architecture and design patterns that we are using, accompanied by explanations for each one.
 
