@@ -17,13 +17,13 @@ We employ a multi-tier architecture combined with a set of design patterns and t
 
 ## 1. Multi-tier Architecture
 We adopt a **multi-tier (n-tier) architecture** where the system is divided into distinct layers. In our case, we have two primary tiers:
-- **Mobile (Flutter)**: The client-side of the application where the user interacts with the app.
+- **Mobile**: The client-side of the application where the user interacts with the app.
 - **External Services (Django)**: This layer handles external services such as backend APIs that manage data, authentication, and business logic.
 
 The separation between the mobile app and external services allows for scalability, as changes to the backend can be made independently from the frontend. It also enhances security since the mobile app communicates with Django through clearly defined APIs.
 
 ## 2. Model-View-ViewModel (MVVM)
-Within the Flutter application, we use the **MVVM pattern** to structure the internal layers of the mobile app:
+Within the Flutter and Kotlinn application, we use the **MVVM pattern** to structure the internal layers of the mobile app:
 - **Model**: Contains the business logic and data management. This layer interacts with the external services (Django) through the service adapter and performs data manipulation.
 - **View**: Represents the user interface. It displays data from the ViewModel and handles user interactions.
 - **ViewModel**: Acts as an intermediary between the Model and the View. It retrieves data from the Model and updates the View, ensuring that the UI remains in sync with the underlying business logic and state changes.
@@ -35,33 +35,48 @@ Within the ViewModel, we implement the **Facade pattern** to simplify interactio
 
 By using the **Facade pattern**, we ensure that the View only communicates with the ViewModel, and the ViewModel encapsulates all the logic related to retrieving data, invoking business logic, and calling external services. This keeps the View layer clean and focused on UI-related concerns.
 
+## 3.B Factory Pattern.
+
+**In Kotlin**, ViewModels allow us to pass a facade as a dependency to avoid the ViewModel itself being responsible for instantiating services or managing API communications. This approach follows the separation of concerns principle, ensuring that the ViewModel only handles presentation logic, while API interactions and business logic are managed by the facade.
+
+To achieve this, we use a ViewModelFactory, which is responsible for creating the necessary ViewModels for each Activity and passing them a single instance of the facade. This ensures that there is only one instance of the facade (singleton) for all ViewModels in the application, enabling efficient reuse of services and avoiding duplication of API instances and connections.
+
+Thanks to this structure, the ViewModels don't need to worry about creating or fetching data themselves; they receive LiveData directly from the facade, allowing data changes to automatically flow into the UI.
+
 ## 4. Service Adapter Pattern
 In the Model layer, we implement the **Service Adapter pattern** to manage communication with external services, specifically our Django backend. The adapter centralizes all service requests, making it easier to handle changes to API endpoints or service logic without affecting the rest of the app.
 
 The **Service Adapter** receives all requests from the ViewModel and handles API communication in one place, ensuring that service interaction is abstracted from the rest of the codebase.
+
+* In Kotlin, the ViewModels do not communicate with the services directly; they communicate with the [facade](#3-facade-pattern), which connects to all the services in case multiple ones are needed within a unique ViewModel. Additionally, the facade also enables a singleton pattern (explained in detail in its section), which directly instantiates the APIs and services that handles the communication with the backend.
 
 ## 5. Singleton Pattern
 We apply the **Singleton pattern** for the Service Adapter class to ensure that only one instance of the Service Adapter is created and used throughout the application. This avoids unnecessary reinitialization and ensures that all parts of the app share the same service configuration and state.
 
 Using the **Singleton pattern** reduces memory usage and guarantees a consistent state across the app when interacting with external services.
 
+* In Kotlin, the Singleton pattern is implemented through the FacadeProvider, which centralizes the creation of APIs and services. This ensures that there is a single instance of the facade, shared across all ViewModels, optimizing resource usage and maintaining data consistency. Additionally, the use of `by lazy` ensures that the facade is instantiated only when needed, improving efficiency. The connections made through Retrofit, such as the APIs for artists, artworks, museums, users, and comments, are instantiated only once. This means that instead of creating multiple connections to the same services each time a ViewModel needs to interact with the backend (for example, to retrieve artist data), those connections are reused, enhancing the application's performance.
+
 ## 6. Observer Pattern
 Flutter inherently uses the **Observer pattern**, specifically through state management solutions like **Cubit**. In this pattern:
 - The **Cubit** acts as the subject, publishing state changes whenever the app's data or business logic changes.
 - The **View** acts as the observer, reacting to these state changes and updating the UI accordingly.
 
+In Kotlin, **LiveData** in the ViewModel represents the state or data that changes. This LiveData emits notifications to any registered observer (such as viewModels and activities) when the data changes.
+
 This pattern allows for real-time updates in the UI whenever the underlying data changes, ensuring that the user experience is responsive and up to date.
 
 ## Rationale Behind the Design Choices
 
-- **Multi-tier Architecture**: This architecture separates concerns between the frontend (Flutter) and backend (Django), making the system more modular, scalable, and maintainable.
-- **MVVM**: We chose this pattern because it clearly separates the UI from the business logic, promoting testability and reducing complexity in the UI layer.
+- **Multi-tier Architecture**: This architecture separates concerns between the frontend (Flutter/Kotlin) and backend (Django), making the system more modular, scalable, and maintainable.
+- **MVVM**: We chose this pattern because it clearly separates the UI from the business logic, promoting testability and reducing complexity in the UI layer. In both Kotlin and Flutter, the ViewModel handles the logic and the View observes changes in data, ensuring that the UI reacts dynamically to changes in state.
 - **Facade Pattern**: The Facade pattern provides a simple interface for interacting with multiple services, improving the clarity of the ViewModel and reducing coupling between the View and Model.
-- **Service Adapter Pattern**: This pattern centralizes service communication, reducing redundancy and simplifying maintenance when interacting with external APIs.
-- **Singleton Pattern**: Using a Singleton for the Service Adapter ensures that all service-related operations are consistent across the app and reduces the overhead of creating multiple instances.
-- **Observer Pattern**: Flutter’s built-in Observer pattern through state management tools like Cubit ensures efficient UI updates in response to changes in the app’s data, enhancing user experience.
+- **Factory**: In Kotlin, the Factory pattern is essential for creating ViewModels. This allows us to pass dependencies, such as the Facade, into each ViewModel during their creation.
+- **Service Adapter Pattern**: This pattern centralizes service communication, reducing redundancy and simplifying maintenance when interacting with external APIs (e.g., Django backend). Both applications use this pattern to manage API interactions.
+- **Singleton Pattern**: Using a Singleton for the applications ensures that all service-related operations are consistent across the app and reduces the overhead of creating multiple instances.
+- **Observer Pattern**: Flutter’s built-in Observer pattern through state management tools like Cubit ensures efficient UI updates in response to changes in the app’s data, enhancing user experience. In kotlin, we use LiveData to ensures the pattern.
 
-By combining these design patterns, our application achieves a clean, modular, and scalable structure that is easy to maintain and extend as the system grows.
+By combining these design patterns, our applications achieves a clean, modular, and scalable structure that is easy to maintain and extend as the system grows.
 
 ## Backend
 
