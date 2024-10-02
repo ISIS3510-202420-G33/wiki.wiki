@@ -191,6 +191,7 @@ Implemented mobile app features:
 ## Use of at least one sensor in the phone: Scan a QR code.
 
 ### Flutter
+https://github.com/user-attachments/assets/6a169a43-9144-46ea-9f53-3cd8917a6f9b
 
 ### Kotlin
 
@@ -230,6 +231,11 @@ https://github.com/user-attachments/assets/5ca7867d-6972-4bbd-8a0a-f7b8626b4fa4
 ## Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
 
 ### Flutter
+
+
+https://github.com/user-attachments/assets/a1521a1e-af53-4790-820e-d0540fa7c20d
+
+
 
 ### Kotlin
 
