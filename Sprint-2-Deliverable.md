@@ -187,17 +187,45 @@ Implemented mobile app features:
 * Allow users authentication: Log in and register a user.
 * Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
 
+### Flutter
+
+### Kotlin
+
 ## Use of at least one sensor in the phone: Scan a QR code.
+
+### Flutter
+
+### Kotlin
 
 ## Answer type 2 questions: What are the saved/liked artworks by the user?
 
+### Flutter
+
+### Kotlin
+
 ## Are context aware: What museums are close to the user?
+
+### Flutter
+
+### Kotlin
 
 ## Are considered smart features: Text to speech of the artwork interpretation.
 
+### Flutter
+
+### Kotlin
+
 ## Allow users authentication: Log in and register a user.
 
+### Flutter
+
+### Kotlin
+
 ## Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
+
+### Flutter
+
+### Kotlin
 
 # Ethics Video
 
