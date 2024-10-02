@@ -37,7 +37,7 @@ Question: What is the proportion of users who actively engage in the forum compa
 Context: This question aims to measure the effectiveness of the forum feature in the app by calculating the ratio of users who participate (e.g., comment, or like) compared to those who only view or open the forum without engaging. This "engagement index" provides valuable insights into how compelling and interactive the forum is for users. By tracking this index over time, the app can identify trends in user engagement, determine whether changes or improvements to the forum are having the desired effect, and make data-driven decisions to enhance user participation. This question is crucial for understanding user behavior and optimizing the forum's role in the app’s overall ecosystem.
 
 ### 3.2
-_Implemented by _
+_Implemented by David Santiago Vargas_
 
 Question: How often do users complete the full audio description for a piece of art versus skipping or stopping early?
 
