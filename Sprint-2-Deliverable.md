@@ -191,18 +191,16 @@ Implemented mobile app features:
 ## Use of at least one sensor in the phone: Scan a QR code.
 
 ### Flutter
-<div align="center">
-  <a href="https://github.com/user-attachments/assets/6a169a43-9144-46ea-9f53-3cd8917a6f9b">Link to video</a>
-</div>
+https://github.com/user-attachments/assets/6a169a43-9144-46ea-9f53-3cd8917a6f9b
 
 ### Kotlin
 
 ## Answer type 2 questions: What are the saved/liked artworks by the user?
 
 ### Flutter
-<div align="center">
-  <a href="https://github.com/user-attachments/assets/075949d7-b453-46df-8c0d-7ae4a5360c71">Link to video</a>
-</div>
+
+https://github.com/user-attachments/assets/075949d7-b453-46df-8c0d-7ae4a5360c71
+
 
 ### Kotlin
 
@@ -215,27 +213,29 @@ Implemented mobile app features:
 ## Are considered smart features: Text to speech of the artwork interpretation.
 
 ### Flutter
-<div align="center">
-  <a href="https://github.com/user-attachments/assets/36561a1c-ab32-4aa3-965e-524b060ff1a0">Link to video</a>
-</div>
+
+https://github.com/user-attachments/assets/36561a1c-ab32-4aa3-965e-524b060ff1a0
+
 
 ### Kotlin
 
 ## Allow users authentication: Log in and register a user.
 
 ### Flutter
-<div align="center">
-  <a href="https://github.com/user-attachments/assets/5ca7867d-6972-4bbd-8a0a-f7b8626b4fa4">Link to video</a>
-</div>
+
+https://github.com/user-attachments/assets/5ca7867d-6972-4bbd-8a0a-f7b8626b4fa4
+
 
 ### Kotlin
 
-## Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view).
+## Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
 
 ### Flutter
-<div align="center">
-  <a href="https://github.com/user-attachments/assets/a1521a1e-af53-4790-820e-d0540fa7c20d">Link to video</a>
-</div>
+
+
+https://github.com/user-attachments/assets/a1521a1e-af53-4790-820e-d0540fa7c20d
+
+
 
 ### Kotlin
 
