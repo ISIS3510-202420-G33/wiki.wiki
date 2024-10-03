@@ -76,6 +76,8 @@ Context: This question focuses on how museum administrators can utilize the app'
 
 # Analytics pipeline
 
+![Analytics pipeline (AP)](https://github.com/user-attachments/assets/cf86f091-0976-43e4-9797-56dd3c11d97f)
+
 
 # Architectural Design 
 
