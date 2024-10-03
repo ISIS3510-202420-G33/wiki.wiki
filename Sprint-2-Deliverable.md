@@ -210,7 +210,7 @@ https://github.com/user-attachments/assets/075949d7-b453-46df-8c0d-7ae4a5360c71
 
 ### Kotlin
 
-## Are context aware: What museums are close to the user?
+## Are context aware: Which 3 museums are closest to the user's current position?
 
 ### Flutter
 
