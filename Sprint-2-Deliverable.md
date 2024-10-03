@@ -249,6 +249,9 @@ https://github.com/user-attachments/assets/f6e1a5de-dff3-4e31-8eaf-d1aa01283af0
 
 
 ## Are context aware: Which 3 museums are closest to the user's current position?
+In this video, we demonstrate an innovative context-aware feature that allows users to view the three nearest museums based on their current location. As the user's position changes, the app recalculates the distances to nearby museums and updates the display accordingly. This means that if a user moves closer to a previously distant museum, it will appear on the screen, while one of the other museums may drop off the list, ensuring that users always see the top three closest options.
+
+While the video illustrates how this dynamic updating works, please note that we do not show a user physically moving closer to another museum, as that would require a real-time demonstration of movement, which is not feasible for this recording. However, the functionality remains clear: as users navigate through their environment, the app continuously adapts to provide the most relevant and convenient museum options.
 
 ### Flutter
 
