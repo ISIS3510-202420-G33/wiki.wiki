@@ -293,8 +293,17 @@ https://github.com/user-attachments/assets/39b002e4-45bf-4030-855d-29ae7fcca28a
   - Implementation of Business Question 3.1
 
 - **Sebastian Guerrero**
+  - Design and Implement the backend of the application
+  - Deployment of backend in GCP
+  - Design and implementation of analitycs pipeline
+  - Implementation of BQ 3.3
+  - Creation and configuration
   - Design and Implementation of UI
   - Architectural Design
+  - Feature implementation in Kotlin of LogIn
+  - Feature implementation in Kotlin of Create Account
+  - Feature implementation in Kotlin of Scan Qr code
+  - Documentation on proyect Wiki
  
 - **Juan Camilo Neira Campos**
   - Design and Implementation of UI
