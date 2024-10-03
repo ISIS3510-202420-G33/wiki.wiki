@@ -319,8 +319,9 @@ _Video source: https://youtu.be/L05hknKTrq0_
   - Design and implementation of some endpoints in the the backend
   - Design and implementation of Analytics Pipeline
   - Feature Implementation: The functionality that is context aware using the map and getting the three nearest museums from the user (Flutter)
-  - Feature Implementation: Implementation of Artwork view and the functionality that answers type 2 questions: What is the detailed information of the artwork that is associated to the specific QR code that the user is scanning? (Flutter)
+  - Feature Implementation: Implementation of Artwork view that answers type 2 questions: What is the detailed information of the artwork that is associated to the specific QR code that the user is scanning? (Flutter)
   - Implementation of Business Question 3.1
+  - Documentation of the Wiki
 
 - **Sebastian Guerrero**
   - Design and Implement the backend of the application
@@ -333,7 +334,7 @@ _Video source: https://youtu.be/L05hknKTrq0_
   - Feature implementation in Kotlin of LogIn
   - Feature implementation in Kotlin of Create Account
   - Feature implementation in Kotlin of Scan Qr code
-  - Documentation on proyect Wiki
+  - Documentation on project Wiki
  
 - **Juan Camilo Neira Campos**
   - Design and Implementation of UI
@@ -361,7 +362,7 @@ _Video source: https://youtu.be/L05hknKTrq0_
   - Feature Implementation: Smart feature Text to speech of the artwork interpretation (Kotlin)
   - Feature Implementation: What are the artworks recommended to the user? (Kotlin)
   - Implementation of Business Question 2.1
-  - Documentation on proyect Wiki
+  - Documentation on project Wiki
 
 - **Santiago Najar**
   - Design and Creation of UI Kotlin
