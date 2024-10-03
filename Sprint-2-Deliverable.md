@@ -51,7 +51,7 @@ _Implemented by Daniel Villar_
 
 Question: What is the proportion of users who actively engage in the forum compared to those who simply open the forum feature, and how does this engagement index change over time?
 
-Context: This question aims to measure the effectiveness of the forum feature in the app by calculating the ratio of users who participate (i.e. comment) compared to those who only open the forum without engaging. This "engagement index" provides valuable insights into how compelling and interactive the forum is for users. By tracking this index over time, the app can identify trends in user engagement, determine whether changes or improvements to the forum are having the desired effect, and make data-driven decisions to enhance user participation. This question is crucial for understanding user behavior and optimizing the forum's role in the app’s overall ecosystem.
+Context: This question aims to measure the effectiveness of the forum feature in the app by calculating the ratio of users who participate (e.g., comment, or like) compared to those who only view or open the forum without engaging. This "engagement index" provides valuable insights into how compelling and interactive the forum is for users. By tracking this index over time, the app can identify trends in user engagement, determine whether changes or improvements to the forum are having the desired effect, and make data-driven decisions to enhance user participation. This question is crucial for understanding user behavior and optimizing the forum's role in the app’s overall ecosystem.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c9f2a777-2d3a-4bf1-8d92-600a87660971" alt="BQ32" width="700"/>
@@ -350,6 +350,12 @@ _Video source: https://youtu.be/L05hknKTrq0_
 - **Dionny Cárdenas**
   - Design and Creation of UI
   - Architectural Design
+  - Developed and implemented backend some endpoints for the application's entities
+  - Architectural implementation (Kotlin)
+  - Feature Implementation: Smart feature Text to speech of the artwork interpretation (Kotlin)
+  - Feature Implementation: What are the artworks recommended to the user? (Kotlin)
+  - Implementation of Business Question 2.1
+  - Documentation on proyect Wiki
 
 - **Santiago Najar**
   - Design and Creation of UI
