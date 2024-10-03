@@ -33,6 +33,17 @@ This BQ was implemented for both Flutter and Kotlin app.
 
 https://github.com/user-attachments/assets/8d427232-af2a-4ea4-8701-bedbbd6fd276
 
+### Kotlinn app (_Implemented by Dionny Cárdenas_)
+
+## Without Log in
+
+https://github.com/user-attachments/assets/351df966-5d71-4da0-b144-e080dc1fe84f
+
+##With Login
+
+https://github.com/user-attachments/assets/3eef7506-0036-4d14-aeb4-7adf6ad71bc4
+
+
 ## Type 3
 
 ### 3.1
@@ -69,9 +80,14 @@ Context: This question helps identify what are the top funtionalities being used
 ## Type 4
 
 ### 4.1
+
+_Implemented by Santiago Najar_
 Question: What is the most saved/liked artwork in a museum in the last month?
 
 Context: This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with, museums can optimize their exhibits and services to better meet the needs and interests of their visitors and can create souvenirs for specific atrwoks.
+
+
+https://github.com/user-attachments/assets/9efe460f-14e9-4cb7-a7bd-61c80dffc697
 
 
 # Analytics pipeline
@@ -280,7 +296,10 @@ https://github.com/user-attachments/assets/39b002e4-45bf-4030-855d-29ae7fcca28a
 
 
 # Ethics Video
-https://youtu.be/L05hknKTrq0
+
+_Video source: https://youtu.be/L05hknKTrq0_
+
+[![Video Thumbnail](https://img.youtube.com/vi/L05hknKTrq0/1.jpg)](https://youtu.be/L05hknKTrq0)
 
 # Sprint 2 Contributions
 
