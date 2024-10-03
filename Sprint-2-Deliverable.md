@@ -25,7 +25,9 @@ This setup allows us to gather, process, and visualize critical insights that he
 ### 2.1
 Question: What other artworks or exhibitions might interest the user based on his/her previous searches and interactions?
 
-Context: This question allows the app to provide personalized recommendations for other artworks or exhibitions that align with the user’s preferences. By analyzing the user’s past searches, viewed artworks, and interactions within the app, the analytical engine can suggest similar or related pieces that the user might enjoy, enhancing their overall experience.
+Context: This question allows the app to provide personalized recommendations for other artworks or exhibitions that align with the user’s preferences. By analyzing the user’s past searches, viewed artworks, and interactions within the app, the analytical engine can suggest similar or related pieces that the user might enjoy, enhancing their overall experience. This is a type 2 question because it focuses on improving the user experience by tailoring recommendations to individual user preferences. By providing personalized suggestions, the app can enhance user engagement and satisfaction, ultimately fostering a more meaningful and enjoyable interaction with the content.
+
+
 
 This BQ was implemented for both Flutter and Kotlin app.
 
@@ -74,7 +76,7 @@ _Implemented by Sebastian Guerrero_
 
 Question: Which three core functionalities are being used, on average, the most in the last month?
 
-Context: This question helps identify what are the top funtionalities being used, giving the developers an idea on what features they should center and develop more. This analysis can provide insights into user preferences and behaviors, helping to understand which features are most valuable to users. This information could guide future development efforts, such as enhancing popular features, ensuring they remain robust, and possibly expanding their capabilities based on their high usage.
+Context: This question helps identify what are the top funtionalities being used, giving the developers an idea on what features they should center and develop more. This analysis can provide insights into user preferences and behaviors, helping to understand which features are most valuable to users. This information could guide future development efforts, such as enhancing popular features, ensuring they remain robust, and possibly expanding their capabilities based on their high usage. This is a type 3 question because it analyzes the usage patterns of specific features within the app. Understanding which functionalities are most frequently used allows the business to make informed decisions about resource allocation, feature enhancements, and future development, ensuring that the app evolves in line with user needs and preferences.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4a1fe817-cf19-44c2-ad92-52e6bdea5be1" alt="BQ33" width="700"/>
@@ -88,7 +90,7 @@ Context: This question helps identify what are the top funtionalities being used
 _Implemented by Santiago Najar_
 Question: What is the most saved/liked artwork in a museum in the last month?
 
-Context: This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with, museums can optimize their exhibits and services to better meet the needs and interests of their visitors and can create souvenirs for specific atrwoks.
+Context: This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with, museums can optimize their exhibits and services to better meet the needs and interests of their visitors and can create souvenirs for specific atrwoks. This is a type 4 question because it explores how museums can leverage user interaction data to generate revenue and enhance their offerings. By understanding which artworks are most popular among visitors, museums can make strategic decisions that not only improve visitor satisfaction but also create opportunities for profit through targeted merchandise and exhibit improvements
 
 
 
