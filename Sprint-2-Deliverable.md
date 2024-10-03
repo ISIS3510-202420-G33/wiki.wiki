@@ -91,12 +91,13 @@ Question: What is the most saved/liked artwork in a museum in the last month?
 Context: This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with, museums can optimize their exhibits and services to better meet the needs and interests of their visitors and can create souvenirs for specific atrwoks.
 
 
-https://github.com/user-attachments/assets/9efe460f-14e9-4cb7-a7bd-61c80dffc697
+
+
 
 
 # Analytics pipeline
 
-![Analytics pipeline (AP)](https://github.com/user-attachments/assets/cf86f091-0976-43e4-9797-56dd3c11d97f)
+![Analytics pipeline (AP)](https://github.com/user-attachments/assets/3a877ccf-f2e5-472f-975d-9087a281332e)
 In our ArtLens application, we manage analytics through two distinct pipelines designed to address different types of business questions. These pipelines ensure the correct handling of data depending on the complexity of the analysis and the nature of the output required, with one pipeline fully integrated into the app's backend and another leveraging external tools for more complex data visualizations.
 
 For business questions categorized as Type 2 and Type 4, which focus on optimizing user experience and providing insights into museum interactions, the pipeline is processed entirely within the app’s backend. The process starts when an HTTP request from the ArtLens app triggers data collection. This data is processed using a Django backend, where it undergoes a series of operations, beginning with various calculations to generate the required metrics. The data is then validated and cleaned to ensure consistency and remove any errors or anomalies. After cleaning, the data is normalized and transformed into a usable format that supports the necessary analytics. Finally, the transformed data is formatted in JSON and is ready for visualization directly within the ArtLens app. This approach allows for efficient data handling and real-time visualizations that are integrated seamlessly into the app’s interface.
