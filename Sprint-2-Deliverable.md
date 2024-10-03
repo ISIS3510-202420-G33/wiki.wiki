@@ -228,6 +228,9 @@ https://github.com/user-attachments/assets/c99999b6-8783-4bc9-ab9b-a67ebf73d336
 ### Kotlin
 
 
+https://github.com/user-attachments/assets/f5a5e1e8-95e7-4b8c-8760-53b2db6330e9
+
+
 ## Are considered smart features: Text to speech of the artwork interpretation.
 
 ### Flutter
