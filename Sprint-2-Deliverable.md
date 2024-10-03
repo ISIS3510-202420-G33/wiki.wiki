@@ -266,6 +266,9 @@ https://github.com/user-attachments/assets/a1521a1e-af53-4790-820e-d0540fa7c20d
 
 ### Kotlin
 
+https://github.com/user-attachments/assets/39b002e4-45bf-4030-855d-29ae7fcca28a
+
+
 
 # Ethics Video
 
