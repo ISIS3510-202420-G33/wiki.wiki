@@ -361,6 +361,8 @@ _Video source: https://youtu.be/L05hknKTrq0_
   - Documentation on proyect Wiki
 
 - **Santiago Najar**
-  - Design and Creation of UI
+  - Design and Creation of UI Kotlin
   - Architectural Design
-
+  - Views in Kotlin details, list, etc.
+  - Api connection with Google maps
+  - Implementation buisness question 4.1
