@@ -76,7 +76,7 @@ Context: This question focuses on how museum administrators can utilize the app'
 
 # Analytics pipeline
 
-![Analytics pipeline (AP)](https://github.com/user-attachments/assets/e66851d8-874a-40df-816d-e1f561adfd57)
+![Analytics pipeline (AP) (1)](https://github.com/user-attachments/assets/6fb9501b-8850-4400-ab45-cf5f20e45f60)
 
 In our ArtLens application, we manage analytics through two distinct pipelines that address different types of business questions. These pipelines are specifically designed to handle various use cases based on the nature of the data and the outputs required. The system is divided into two workflows: one that processes data within the backend of the app and another that leverages external tools for more advanced visualizations.
 
