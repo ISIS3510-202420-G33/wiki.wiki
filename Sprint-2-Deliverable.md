@@ -280,6 +280,7 @@ https://github.com/user-attachments/assets/39b002e4-45bf-4030-855d-29ae7fcca28a
 
 
 # Ethics Video
+https://youtu.be/L05hknKTrq0
 
 # Sprint 2 Contributions
 
