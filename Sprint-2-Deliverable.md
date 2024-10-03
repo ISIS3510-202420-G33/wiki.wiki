@@ -190,7 +190,7 @@ Entity Relationships:
 Implemented mobile app features:
 * Use of at least one sensor in the phone: Scan a QR code.
 * Answer type 2 questions: What are the saved/liked artworks by the user?
-* Are context aware: What museums are close to the user?
+* Are context aware: Which 3 museums are closest to the user's current position?
 * Are considered smart features: Text to speech of the artwork interpretation.
 * Allow users authentication: Log in and register a user.
 * Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
