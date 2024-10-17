@@ -217,7 +217,7 @@ _Prospective user: Santiago Vargas (Art enthuast)_
 ## Type 1
 
 ### 1.1
-**Question:** How frequently, in the last two months, did users experience crashes or slow performance when accessing the real-time audio descriptions of artworks?
+**Question:** How many times, in the past two months, did users experience crashes or slowdowns when listening to the audio descriptions of artworks?
 
 **Context:** This question centers on the app's core functionality of providing real-time audio descriptions, which is crucial for enhancing accessibility. By analyzing telemetry data related to performance issues during audio playback, the business can prioritize fixes that ensure smoother and more consistent experiences for all users, regardless of device or platform. Improving this core feature will significantly impact user satisfaction, particularly for visually impaired users or those who prefer auditory content.
 
