@@ -1,11 +1,11 @@
 # Table of Contents
 
-- [List of Implemented Features]()
-- [List of Implemented Business Questions]()
-- [Eventual Connectivity Stategies]()
-- [Local Storage Strategies]()
-- [Multi-threading Strategies]()
-- [Caching Strategies]()
+- [List of Implemented Features](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-3-Deliverable#list-of-implemented-features)
+- [List of Implemented Business Questions](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-3-Deliverable#list-of-implemented-business-questions)
+- [Eventual Connectivity Stategies](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-3-Deliverable#eventual-connectivity-stategies)
+- [Local Storage Strategies](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-3-Deliverable#local-storage-strategies)
+- [Multi-threading Strategies](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-3-Deliverable#multi-threading-strategies)
+- [Caching Strategies](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-3-Deliverable#caching-strategies)
 
 
 # List of Implemented Features
