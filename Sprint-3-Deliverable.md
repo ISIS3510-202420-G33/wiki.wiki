@@ -13,8 +13,6 @@
 # List of Implemented Business Questions
 
 ## Type 4
-
-### 4.
 _Implemented by Daniel Villar_
 
 Question: What are the most visited museums?
