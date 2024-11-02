@@ -100,7 +100,7 @@ In our application, implementing local storage strategies is essential for enhan
 
 - **Objective**: The primary goal of our local storage strategy is to ensure uninterrupted access to critical features and data, even when users are offline. This includes maintaining access to user-related information, favorite artworks, and visual assets in protected views.
 
-### Advantages of This Approach:
+### Advantages:
 
 1. **Enhanced Offline Access**: By utilizing a local database in **Hive**, we handle scenarios of no connectivity effectively, allowing users to access essential data without internet connection. This ensures smoother interactions across the app, even in offline conditions.
 
