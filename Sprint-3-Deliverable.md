@@ -70,7 +70,7 @@ Context: Currently, this question is classified as Type 4 because the insights g
 
   - **Additional notes:** Display a clear message indicating that registration can only be completed online. Once connectivity is restored, allow the user to proceed with account creation by re-enabling the "Create Account" button.
 
-## Scenario 3: Offline Access to Favorites List
+## Scenario 3: Offline Access to Favorites List (Flutter)
 
   _Designed by: David Santiago Vargas Prada_
 
