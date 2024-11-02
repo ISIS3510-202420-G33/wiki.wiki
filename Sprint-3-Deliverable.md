@@ -12,6 +12,13 @@
 
 # List of Implemented Business Questions
 
+## Type 3
+_Implemented by Santiago Vargas_
+Question: How are searches distributed among museums, artists, and artworks within the main menu search bar?
+
+Context: This question aims to understand user behavior when utilizing the main menu search bar. By analyzing the distribution of searches across museums, artists, and artworks, we can assess the effectiveness and utility of this feature. Understanding these patterns will help determine if the search bar sufficiently meets user needs or if additional features should be introduced to streamline access to desired content. This insight is essential for enhancing user experience, especially in providing intuitive and efficient navigation to the most sought-after information.
+
+
 ## Type 4
 _Implemented by Daniel Villar_
 
