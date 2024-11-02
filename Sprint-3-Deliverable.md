@@ -200,20 +200,30 @@ _Implemented by Juan Camilo Neira Campos_
 
 ## Flutter
 
-In our application, implementing local storage strategies is essential for enhancing offline functionality and providing a seamless user experience, even in the absence of an internet connection. Here’s a detailed breakdown of our local storage implementation:
+We implemented a robust local storage strategy to enhance the offline experience, using **SharedPreferences** and **Hive** to store essential data and user preferences. This setup allows users to access critical features and content even without an internet connection.
 
-- **Objective**: The primary goal of our local storage strategy is to ensure uninterrupted access to critical features and data, even when users are offline. This includes maintaining access to user-related information, favorite artworks, and visual assets in protected views.
+### Key Components of Our Local Storage Strategy
 
-### Advantages:
+1. **User Preferences with SharedPreferences**  
+   We utilize **SharedPreferences** to store lightweight user data, such as the `userId`, which helps identify the current user. By saving this data locally, we eliminate the need for users to repeatedly log in, providing a faster and more seamless experience each time the app is opened.
 
-1. **Enhanced Offline Access**: By utilizing a local database in **Hive**, we handle scenarios of no connectivity effectively, allowing users to access essential data without internet connection. This ensures smoother interactions across the app, even in offline conditions.
+2. **Artwork Data and Favorites with Hive**  
+   - **Spotlight Artworks**: Using a dedicated **Hive box** (`spotlightArtworks`), we store a selection of spotlight artworks locally. This ensures that users can view spotlighted artwork, even when offline, in key views where these artworks are featured.
 
-2. **User Convenience**: Through **DataPreferences**, we store key user-related information, such as login details, to prevent the need for repeated logins every time the app is opened. This provides a more convenient and faster access experience for users.
+   - **Favorites**: The **favoritesArtworks** Hive box stores the user’s favorite artworks. This approach allows the app to display favorites offline, enhancing user engagement by keeping these personal selections accessible at any time.
 
-3. **Local Image Management**: Storing artwork images locally allows users to view their favorite artworks and related visuals within protected views, even when offline. This approach enhances the user experience by ensuring access to visual content without reliance on constant connectivity.
+3. **Metadata and Last Update Tracking with Hive**  
+   The **metadata** Hive box is used to store important metadata, including the last refresh date of certain data sets. This allows the app to determine whether the locally stored data is still valid or needs to be refreshed upon reconnection, optimizing the balance between data freshness and efficient storage use.
 
+### Benefits of Our Combined Storage Strategy
 
-This local storage approach significantly enhances the app’s usability and reliability, allowing users to navigate and enjoy the app’s core features regardless of network availability.
+- **Enhanced User Convenience**: By using SharedPreferences for user IDs, the app provides a smoother experience, reducing friction during login and allowing quick access to personalized features.
+- **Reliable Offline Access**: By caching spotlight artworks and favorites in Hive, the app ensures that essential artwork data is available offline. This allows users to browse and interact with key content even without connectivity.
+- **Data Freshness and Consistency**: With metadata tracking in Hive, we can manage the freshness of our stored data, refreshing content when necessary while minimizing unnecessary data fetching.
+
+### Conclusion
+
+By combining **SharedPreferences** for quick-access user data and **Hive** for more complex data storage, we create a user-friendly, resilient app experience that performs well both online and offline. This hybrid storage approach supports essential functionalities, enabling users to interact with the app's core features reliably and efficiently.
 
 
 
