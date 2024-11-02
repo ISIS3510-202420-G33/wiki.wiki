@@ -14,9 +14,10 @@
 
 ## Type 3
 _Implemented by Santiago Vargas_
+
 Question: How are searches distributed among museums, artists, and artworks within the main menu search bar?
 
-Context: This question aims to understand user behavior when utilizing the main menu search bar. By analyzing the distribution of searches across museums, artists, and artworks, we can assess the effectiveness and utility of this feature. Understanding these patterns will help determine if the search bar sufficiently meets user needs or if additional features should be introduced to streamline access to desired content. This insight is essential for enhancing user experience, especially in providing intuitive and efficient navigation to the most sought-after information.
+Context: This question aims to assess the effectiveness and impact of the main menu search bar feature by analyzing how searches are divided among museums, artists, and artworks. Understanding this distribution provides valuable insight into whether the search bar is fulfilling user needs or if adjustments are necessary to enhance its relevance and accessibility. The findings will support decisions on potential updates or improvements to the search functionality, ensuring it aligns with user expectations and improves the overall user experience.
 
 
 ## Type 4
