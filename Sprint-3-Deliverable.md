@@ -98,6 +98,63 @@ _Implemented by Juan Camilo Neira Campos_
 
   - **Additional notes:** This approach allows users to view their favorites list and artwork images offline, improving the user experience. The system will automatically notify the user if an internet connection is required for any additional actions like viewing details or deleting an item.
 
+## Scenario 4: Offline Access to Museums List with Connectivity Monitoring (Flutter)
+
+**Designed by:** Juan Camilo Neira Campos
+
+**ID:** 4
+
+**Event description:** The user opens the `MuseumsView` while offline. The list of museums does not load, and a message “No internet connection. Waiting for connection...” is displayed. When the internet connection is restored, the app fetches and displays the list of museums automatically, showing a green confirmation message, "Connection restored." If the connection is lost again while viewing the list, the user can still see the museums but cannot click on them.
+
+**System response:** 
+- **Without internet**: Display “No internet connection. Waiting for connection…” and disable interactions.
+- **When connection is restored**:
+  - Automatically fetch and display the list of museums.
+  - Show a green message, "Connection restored."
+  - Enable clicking on museums once data is loaded.
+- **If connection is lost again** while data is displayed: Museums remain visible, but clicking is disabled.
+
+**Possible Anti-patterns:** 
+- #3 Non-Informative Message.
+- #4 Lost Content.
+- #7 Unavailable functionality after connection recovery.
+
+**Caching and retrieving strategy:** Network Only.
+
+**Storage type:** NA.
+
+**Stored data type:** NA.
+
+**Additional notes:** This setup dynamically manages the display and interactivity of the list based on connection status, enhancing the user experience with clear visual feedback and functionality control.
+
+## Scenario 5: Offline Access to Artists List with Connectivity Monitoring (Flutter)
+
+**Designed by:** Juan Camilo Neira Campos
+
+**ID:** 5
+
+**Event description:** The user opens the `ArtistsView` without an internet connection. A message displays “No internet connection. Waiting for connection…”. Upon reconnection, the app automatically fetches and displays the list of artists, enabling interactivity and showing a green message, "Connection restored." If the connection is lost again while viewing the list, artists remain visible, but clicking on any artist is disabled.
+
+**System response:** 
+- **Without internet**: Display “No internet connection. Waiting for connection…” and disable artist interactivity.
+- **When connection is restored**:
+  - Automatically fetch and display the list of artists.
+  - Show a green message, "Connection restored."
+  - Enable clicking on artist entries once data is loaded.
+- **If connection is lost again** while viewing the list: Artists remain displayed, but clicking is disabled.
+
+**Possible Anti-patterns:** 
+- #3 Non-Informative Message.
+- #4 Lost Content.
+- #7 Unavailable functionality after connection recovery.
+
+**Caching and retrieving strategy:** Network Only.
+
+**Storage type:** NA.
+
+**Stored data type:** NA.
+
+**Additional notes:** This approach ensures that users receive dynamic feedback on connectivity status, allowing them to view available content and restoring interactivity seamlessly upon reconnection. The app remains intuitive by re-enabling functionality automatically when online.
 
 
 # Local Storage Strategies
