@@ -30,6 +30,46 @@ Context: Currently, this question is classified as Type 4 because the insights g
 
 # Eventual Connectivity Stategies
 
+## Scenario 1: Offline LogIn Attempt (Flutter)
+
+  _Designed by: David Santiago Vargas Prada_
+
+  - **ID:** 1
+  
+  - **Event description:** The user is attempting to log in by entering their email and password, but the request fails due to a lack of internet connectivity.
+
+  - **System response:** Disable the "Log In" button and display an informative message to the user indicating that an internet connection is required to log in. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
+
+## Scenario 2: Offline Account Creation Attempt (Flutter)
+
+  _Designed by: David Santiago Vargas Prada_
+
+  - **ID:** 2
+  
+  - **Event description:** The user is attempting to create a new account by filling out the registration form, but the request fails due to lack of internet connectivity.
+
+  - **System response:** Disable the "Create Account" button and display an informative message to the user, explaining that an internet connection is necessary to complete the registration process. Suggest they reconnect and retry once they have an active connection.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA.
+
+  - **Stored data type:** NA.
+
+  - **Additional notes:** Display a clear message indicating that registration can only be completed online. Once connectivity is restored, allow the user to proceed with account creation by re-enabling the "Create Account" button.
+
 
 # Local Storage Strategies
 
