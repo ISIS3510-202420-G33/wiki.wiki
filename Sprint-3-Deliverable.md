@@ -115,5 +115,10 @@ This local storage approach significantly enhances the app’s usability and rel
 
 # Multi-threading Strategies
 
+## Flutter
+
+Our architecture in Flutter primarily relies on promises, implemented with asynchronous `Future` operations, to make various requests to the backend. However, since heavier tasks like downloading images locally can cause UI performance issues, we use an **isolate strategy** for these tasks. This approach ensures that the main UI thread is not blocked by tasks unrelated to immediate user interactions, thereby maintaining a smooth and responsive experience. By handling these heavier operations in isolates, we effectively separate intensive processes from the user interface, enhancing overall app performance.
+
+
 
 # Caching Strategies 
