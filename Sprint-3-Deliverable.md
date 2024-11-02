@@ -236,3 +236,32 @@ Our architecture in Flutter primarily relies on promises, implemented with async
 
 
 # Caching Strategies 
+
+## Flutter
+
+To further enhance the performance and efficiency of our application, we implemented a caching strategy that reduces redundant network calls to our backend (Django). By caching certain types of data locally, we ensure that users experience faster load times and reduced data usage, especially for frequently accessed content.
+
+### Key Components of Our Caching Strategy
+
+1. **Cache Manager with DefaultCacheManager**  
+   We use **DefaultCacheManager** from the `flutter_cache_manager` package to cache data for **artist**, **museum**, and **artwork** entities. By caching this data locally, we avoid making repeated requests to our Django backend for the same information, which optimizes app performance and improves the user experience.
+
+   - **Artist Data**: When artist data is fetched from the backend, it is cached using `_cacheManager`, allowing the app to retrieve artist information quickly from the cache during subsequent visits instead of making new network requests.
+   - **Museum Data**: Museum details are also stored in the cache, so users can browse museum information offline or with reduced load times when revisiting.
+   - **Artwork Data**: Artwork details, including images and descriptions, are cached. This approach reduces the load on the backend and ensures that users can access artwork data without delay, even if they frequently revisit certain artworks.
+
+2. **Reduced Backend Dependency**  
+   With caching in place, our app does not need to call the Django backend every time for artist, museum, and artwork data. This significantly reduces network dependency, enabling faster data retrieval and a more responsive app experience, especially in scenarios where network conditions are unreliable.
+
+3. **Efficient Data Management and Offline Access**  
+   Cached data allows users to continue accessing previously loaded content offline or in low-connectivity situations. By retaining information on artists, museums, and artworks locally, we provide continuity of experience for users, enabling them to explore core features without constantly requiring internet access.
+
+### Benefits of Our Caching Strategy with DefaultCacheManager
+
+- **Improved Load Times**: By retrieving data from the cache, users experience faster load times, especially when revisiting frequently accessed content.
+- **Reduced Network Load**: The app reduces the number of requests sent to the backend, decreasing network usage and improving performance in both the app and server.
+- **Seamless Offline Experience**: Cached data provides an offline fallback, allowing users to continue browsing stored content even when connectivity is limited or unavailable.
+
+### Conclusion
+
+By leveraging **DefaultCacheManager** for caching artist, museum, and artwork data, we optimize our app’s performance, reduce redundant network calls, and create a more consistent experience for users. This caching approach ensures that the app remains responsive and user-friendly while minimizing dependency on constant connectivity.
