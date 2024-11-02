@@ -70,6 +70,27 @@ Context: Currently, this question is classified as Type 4 because the insights g
 
   - **Additional notes:** Display a clear message indicating that registration can only be completed online. Once connectivity is restored, allow the user to proceed with account creation by re-enabling the "Create Account" button.
 
+## Scenario 3: Offline Access to Favorites List
+
+  _Designed by: David Santiago Vargas Prada_
+
+  - **ID:** 3
+  
+  - **Event description:** The user can access the favorites list at any time, regardless of the app's connection status. When offline, the favorites list is still displayed as it is stored locally. However, if the user attempts to view detailed information about an artwork or remove an item from the list, the interface will notify them that these actions cannot be performed without an internet connection.
+
+  - **System response:** Display the favorites list using data and images stored locally. If the user tries to access detailed information about an artwork or delete an item from the list while offline, show a clear message indicating that an internet connection is required for these actions.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** Local Database and File Storage.
+
+  - **Stored data type:** Artwork details (titles, description, image) in the local database and artwork images as local files to ensure offline access to visuals.
+
+  - **Additional notes:** This approach allows users to view their favorites list and artwork images offline, improving the user experience. The system will automatically notify the user if an internet connection is required for any additional actions like viewing details or deleting an item.
+
+
 
 # Local Storage Strategies
 
