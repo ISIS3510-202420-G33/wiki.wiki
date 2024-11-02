@@ -156,6 +156,45 @@ _Implemented by Juan Camilo Neira Campos_
 
 **Additional notes:** This approach ensures that users receive dynamic feedback on connectivity status, allowing them to view available content and restoring interactivity seamlessly upon reconnection. The app remains intuitive by re-enabling functionality automatically when online.
 
+## Scenario 6: Offline Access to Trending View with Connectivity Monitoring (Flutter)
+
+**Designed by:** Juan Camilo Neira Campos
+
+**ID:** 6
+
+**Event description:** The user opens the `TrendingView` without an internet connection. The `Spotlight` section displays previously cached artworks from local storage (`Hive.box`), allowing users to see basic details even offline. However, clicking on an artwork is disabled until the connection is restored. The `Based on your favorites` section does not display any data and shows a message “No internet connection. Waiting for connection…”. Upon reconnection, the system automatically fetches updated recommendations and enables interactivity.
+
+**System response:** 
+- **Spotlight section**:
+  - **Without internet**: Display cached artworks from local storage.
+  - **When connection is restored**:
+    - Fetch updated artworks and enable interaction.
+    - Show a green message, "Connection restored."
+  - **If connection is lost again**: Previously loaded artworks remain visible, but clicking on any artwork is disabled.
+- **Based on your favorites section**:
+  - **Without internet**: Display “No internet connection. Waiting for connection…” and disable interactions.
+  - **When connection is restored**:
+    - Automatically fetch recommendations based on user favorites.
+    - Show a green message, "Connection restored."
+    - Enable interaction once data is loaded.
+  - **If connection is lost again**: Recommendations remain visible but interaction is disabled.
+
+**Possible Anti-patterns:** 
+- #3 Non-Informative Message.
+- #4 Lost Content.
+- #7 Unavailable functionality after connection recovery.
+
+**Caching and retrieving strategy:**
+- **Spotlight section**: Cache artwork data in local storage using `Hive.box` for offline access.
+- **Based on your favorites section**: Network Only; requires internet for real-time recommendations.
+
+**Storage type:** Local Database (Hive) for `Spotlight`; NA for `Based on your favorites`.
+
+**Stored data type:** 
+- **Spotlight section**: Artwork details (title, description, image) in local storage for offline access.
+- **Based on your favorites section**: Data fetched in real-time from network.
+
+**Additional notes:** This setup ensures the `Spotlight` section remains available offline, providing a consistent user experience. For the `Based on your favorites` section, clear messaging guides the user regarding the connectivity requirements for access. The system automatically updates both sections and re-enables interactivity when the connection is restored.
 
 # Local Storage Strategies
 
