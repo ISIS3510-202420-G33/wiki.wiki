@@ -30,6 +30,8 @@ Context: Currently, this question is classified as Type 4 because the insights g
 ![image](https://github.com/user-attachments/assets/40adda42-d08c-473f-9572-8c734bb44f25)
 
 ### 4.2
+_Implemented by Juan Camilo Neira Campos_
+
 **Question:** Which artworks have seen the highest increase in visitor engagement after being promoted through the app in the last month?
 
 **Context:** This question helps museum administrators understand the impact of the app's promotional features. By analyzing which artworks have seen significant increases in engagement (e.g., visits, likes, comments) after being featured or promoted through the app, museums can identify successful promotional strategies. This data can inform future marketing efforts, helping museums to boost visitor numbers to specific exhibits and maximize the impact of their promotional activities.
