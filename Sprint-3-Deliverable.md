@@ -196,6 +196,30 @@ _Implemented by Juan Camilo Neira Campos_
 
 **Additional notes:** This setup ensures the `Spotlight` section remains available offline, providing a consistent user experience. For the `Based on your favorites` section, clear messaging guides the user regarding the connectivity requirements for access. The system automatically updates both sections and re-enables interactivity when the connection is restored.
 
+## Scenario 7: Offline Map Access Attempt (Flutter)
+
+**Designed by:** Daniel Villar
+
+**ID:** 7
+
+**Event description:** The user opens the Map View to see their current location and nearby museums, but the request fails due to a lack of internet connectivity.
+
+**System response:** 
+Display an informative message indicating that an internet connection is required to load the map and nearby museums. The message should instruct the user to check their connection and retry once connectivity is restored. The map and museum data will remain hidden until a connection is detected.
+
+**Possible Anti-patterns:** 
+- #3 Non-Informative Message: Ensure the message clearly explains the need for internet connectivity to access map features.
+- #7 Unavailable Functionality after Connection Recovery: Re-enable map loading and museum fetching as soon as connectivity is restored.
+
+
+**Caching and retrieving strategy:** Network Only. No map or museum data is loaded without an active connection, and no cached data is displayed.
+
+**Storage type:** NA
+
+**Stored data type:** NA
+
+**Additional notes:** A connectivity listener is in place to monitor when the connection is restored. Once detected, the map view automatically attempts to retrieve the user’s location and nearby museum data without requiring further user action
+
 # Local Storage Strategies
 
 ## Flutter
