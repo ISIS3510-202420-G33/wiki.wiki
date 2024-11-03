@@ -220,6 +220,37 @@ Display an informative message indicating that an internet connection is require
 
 **Additional notes:** A connectivity listener is in place to monitor when the connection is restored. Once detected, the map view automatically attempts to retrieve the user’s location and nearby museum data without requiring further user action
 
+
+
+## Scenario 8: Offline Camera Access Attempt (Flutter)
+
+**Designed by:** Daniel Villar
+
+**ID:** 8
+
+**Event description:** The camera view is disabled if there is no internet connection. If connectivity is absent, the camera does not activate, and a message appears indicating that an internet connection is required to scan QR codes.
+
+**System response:** 
+Display a connection error message and do not activate the camera to prevent unsuccessful QR readings without internet.
+
+**Possible Anti-patterns:** 
+- #3 Non-Informative Message: Alert the user with a clear message that the scanning feature requires an internet connection.
+- #4 Lost Content: The scan attempt is omitted if there is no connection.
+- #7 Unavailable Functionality after Connection Recovery: The system will automatically refresh the view when the connection is restored.
+- #8 Unclear Behavior: Provide a clear message about the connection requirement.
+
+
+**Caching and retrieving strategy:** Network Only.
+
+**Storage type:** None for this view (no offline access for QR scanning).
+
+**Stored data type:** None; only the camera and connection status message are displayed.
+
+**Additional notes:** This approach ensures an error-free experience with no failed scan attempts, enhancing the user experience when offline.
+
+
+
+
 # Local Storage Strategies
 
 ## Flutter
