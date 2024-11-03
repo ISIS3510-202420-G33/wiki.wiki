@@ -288,11 +288,7 @@ By combining **SharedPreferences** for quick-access user data and **Hive** for m
 
 Our architecture in Flutter primarily relies on promises, implemented with asynchronous `Future` operations, to make various requests to the backend. However, since heavier tasks like downloading images locally can cause UI performance issues, we use an **isolate strategy** for these tasks. This approach ensures that the main UI thread is not blocked by tasks unrelated to immediate user interactions, thereby maintaining a smooth and responsive experience. By handling these heavier operations in isolates, we effectively separate intensive processes from the user interface, enhancing overall app performance.
 
-**Implemented by:** Daniel Villar
-
-Implemented a managed Future with a 3-second delay for the "no internet connection" message in the QR scanning feature. Without this delay, the message would have displayed repeatedly for each scan attempt, potentially disrupting the user experience. By using Future.delayed(Duration(seconds: 3)), we control the frequency of this notification, only allowing it to reappear after a 3-second interval if connectivity is still unavailable.
-
-For simpler asynchronous needs, such as checking initial connectivity status and listening for connectivity changes, we use a standard Future. For example, in the _checkConnectivity method, Future is used to await the result of the connectivity check before updating the UI. This straightforward approach enables seamless handling of network status changes without blocking other interactions, further enhancing app reliability.
+**Implemented by:** __Daniel Villar__: Implemented a managed Future with a 3-second delay for the "no internet connection" message in the QR scanning feature. Without this delay, the message would have displayed repeatedly for each scan attempt, potentially disrupting the user experience. By using Future.delayed(Duration(seconds: 3)), we control the frequency of this notification, only allowing it to reappear after a 3-second interval if connectivity is still unavailable. For simpler asynchronous needs, such as checking initial connectivity status and listening for connectivity changes, we use a standard Future. For example, in the _checkConnectivity method, Future is used to await the result of the connectivity check before updating the UI. This straightforward approach enables seamless handling of network status changes without blocking other interactions, further enhancing app reliability.
 
 # Caching Strategies 
 
