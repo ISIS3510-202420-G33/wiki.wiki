@@ -535,6 +535,37 @@ We collaboratively developed several strategies to enhance our project's functio
 
   - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
 
+# Multithreading
+
+We employed various multithreading methods in our application to improve performance and user experience by efficiently managing background tasks and UI updates.
+
+## Scenario 1: ArtworkviewModel (Kotlin)
+Design by Santiago Najar
+
+  - **ID:** 1
+
+  - **Event Description:** The user requests details about an artwork. The application needs to retrieve this data from external services while concurrently preparing the UI to display this information.
+
+  - **System Response:** The system utilizes Kotlin's coroutines with dispatchers for input/output operations, allowing data retrieval on a secondary thread. Simultaneously, the UI is being prepared on the main thread. Once the data is available, it is seamlessly integrated into the UI.
+
+  - **Benefits:** This approach enhances the user experience by loading data in the background, making the process seem instantaneous and smooth.
+
+## Scenario 2: Recommendations (Kotlin)
+Design by Dionny Cardenas
+
+  - **ID:** 2
+
+  - **Event Description:** The user seeks recommendations, which triggers the app to fetch data using a backend service. During this process, the UI for the recommendations list is also being prepared.
+
+  - **System Response:** Dionny implemented an advanced multithreading approach using Kotlin's coroutines. By switching from LiveData to MutableLiveData, the application can now handle variable updates dynamically, essential for writing data within coroutines. This mutable nature is crucial as the data initially starts as null and is later fetched asynchronously using the .IO dispatcher. Once the data is retrieved, it is posted to the main thread by updating the MutableLiveData, ensuring the UI can reactively display the updated recommendations.
+
+  - **Additional** Implementation Details: Dionny also incorporated the suspend keyword in our services, enhancing the efficiency of our coroutine execution by allowing them to pause and resume without blocking the main thread.
+
+  - **Benefits:** The integration of MutableLiveData and the use of suspend functions in our services significantly improve the responsiveness and reliability of our application, ensuring data is handled efficiently in a multithreaded environment.
+
+
+
+
 # Sprint 3 Contributions
 
 ## Flutter
