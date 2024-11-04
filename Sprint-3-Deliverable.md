@@ -378,17 +378,15 @@ The system detects the absence of an internet connection and automatically disab
 
 **ID:** 10
 
-**Event description:** The camera view is disabled if there is no internet connection. If connectivity is absent, the camera does not activate, and a message appears indicating that an internet connection is required to scan QR codes.
+**Event description:** In the Search Bar view, a message appears notifying the user that an internet connection is required, and all functionalities in the view are disabled. If the connection is restored, all functionalities are re-enabled automatically.
 
 **System response:** 
-Display a connection error message and do not activate the camera to prevent unsuccessful QR readings without internet.
+The system detects the lack of an internet connection, displays a message indicating that internet access is required, and disables all interactive elements on the page. Once the connection is re-established, the message disappears, and all functionalities are restored without needing further user interaction.
 
 **Possible Anti-patterns:** 
-- #3 Non-Informative Message: Alert the user with a clear message that the scanning feature requires an internet connection.
-- #4 Lost Content: The scan attempt is omitted if there is no connection.
-- #7 Unavailable Functionality after Connection Recovery: The system will automatically refresh the view when the connection is restored.
-- #8 Unclear Behavior: Provide a clear message about the connection requirement.
-
+- Greedy Catching: Overly broad handling of connection-related issues, which could prevent functionalities from being restored seamlessly.
+- Error Obsession: Focusing excessively on notifying the user about the lack of connection might detract from the overall user experience if not handled subtly.
+- Feedback Ignorance: If the reconnection message is not prominent enough, users might remain unaware that functionalities are restored.
 
 **Caching and retrieving strategy:** Network Only.
 
@@ -396,7 +394,7 @@ Display a connection error message and do not activate the camera to prevent uns
 
 **Stored data type:** None; only the camera and connection status message are displayed.
 
-**Additional notes:** This approach ensures an error-free experience with no failed scan attempts, enhancing the user experience when offline.
+**Additional notes:** This approach provides a clear and immediate indication of connectivity requirements, minimizing user frustration. By restoring functionalities automatically when internet access is regained, the system maintains a seamless experience, allowing users to resume their tasks without manual intervention.
 
 
 # Local Storage Strategies
