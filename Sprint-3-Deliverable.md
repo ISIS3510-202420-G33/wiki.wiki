@@ -9,8 +9,9 @@
 
 
 # List of Implemented Features
-## Scan a QR code
+## Sprint 2
 
+## Scan a QR code
 ### Flutter
 https://github.com/user-attachments/assets/6a169a43-9144-46ea-9f53-3cd8917a6f9b
 
@@ -88,10 +89,31 @@ https://github.com/user-attachments/assets/a1521a1e-af53-4790-820e-d0540fa7c20d
 https://github.com/user-attachments/assets/39b002e4-45bf-4030-855d-29ae7fcca28a
 
 
+## Forum just for Flutter
+
+
+
+## Implemented Features in Sprint 3
+### Flutter
+
+#### Search Bar
+
+#### Artist View
+
+#### Museum View
+
+#### Museums View
+
+#### Spotlight Artwork 
+
+
+### Kotlin
+
+
 # List of Implemented Business Questions
 
 ## Type 3
-_Implemented by Santiago Vargas_
+### _Implemented by Santiago Vargas_
 
 Question: How are searches distributed among museums, artists, and artworks within the main menu search bar?
 
@@ -102,7 +124,8 @@ Context: This question aims to assess the effectiveness and impact of the main m
 
 
 ## Type 4
-_Implemented by Daniel Villar_
+
+### _Implemented by Daniel Villar_
 
 Question: What are the most visited museums in the last month?
 
@@ -110,8 +133,7 @@ Context: Currently, this question is classified as Type 4 because the insights g
  
 ![image](https://github.com/user-attachments/assets/40adda42-d08c-473f-9572-8c734bb44f25)
 
-### 4.2
-_Implemented by Juan Camilo Neira Campos_
+### _Implemented by Juan Camilo Neira Campos_
 
 **Question:** Which artworks have seen the highest increase in visitor engagement after being promoted through the app?
 
@@ -330,6 +352,57 @@ Display a connection error message and do not activate the camera to prevent uns
 **Additional notes:** This approach ensures an error-free experience with no failed scan attempts, enhancing the user experience when offline.
 
 
+## Scenario 9: Home Attempt to Access Search Bar (Flutter)
+
+**Designed by:** Daniel Villar
+
+**ID:** 9
+
+**Event description:** The camera view is disabled if there is no internet connection. If connectivity is absent, the camera does not activate, and a message appears indicating that an internet connection is required to scan QR codes.
+
+**System response:** 
+Display a connection error message and do not activate the camera to prevent unsuccessful QR readings without internet.
+
+**Possible Anti-patterns:** 
+- #3 Non-Informative Message: Alert the user with a clear message that the scanning feature requires an internet connection.
+- #4 Lost Content: The scan attempt is omitted if there is no connection.
+- #7 Unavailable Functionality after Connection Recovery: The system will automatically refresh the view when the connection is restored.
+- #8 Unclear Behavior: Provide a clear message about the connection requirement.
+
+**Caching and retrieving strategy:** Network Only.
+
+**Storage type:** None for this view (no offline access for QR scanning).
+
+**Stored data type:** None; only the camera and connection status message are displayed.
+
+**Additional notes:** This approach ensures an error-free experience with no failed scan attempts, enhancing the user experience when offline.
+
+
+## Scenario 10: Search Bar View Protected (Flutter)
+
+**Designed by:** Daniel Villar
+
+**ID:** 10
+
+**Event description:** The camera view is disabled if there is no internet connection. If connectivity is absent, the camera does not activate, and a message appears indicating that an internet connection is required to scan QR codes.
+
+**System response:** 
+Display a connection error message and do not activate the camera to prevent unsuccessful QR readings without internet.
+
+**Possible Anti-patterns:** 
+- #3 Non-Informative Message: Alert the user with a clear message that the scanning feature requires an internet connection.
+- #4 Lost Content: The scan attempt is omitted if there is no connection.
+- #7 Unavailable Functionality after Connection Recovery: The system will automatically refresh the view when the connection is restored.
+- #8 Unclear Behavior: Provide a clear message about the connection requirement.
+
+
+**Caching and retrieving strategy:** Network Only.
+
+**Storage type:** None for this view (no offline access for QR scanning).
+
+**Stored data type:** None; only the camera and connection status message are displayed.
+
+**Additional notes:** This approach ensures an error-free experience with no failed scan attempts, enhancing the user experience when offline.
 
 
 # Local Storage Strategies
@@ -351,13 +424,10 @@ We implemented a robust local storage strategy to enhance the offline experience
 3. **Metadata and Last Update Tracking with Hive**  
    The **metadata** Hive box is used to store important metadata, including the last refresh date of certain data sets. This allows the app to determine whether the locally stored data is still valid or needs to be refreshed upon reconnection, optimizing the balance between data freshness and efficient storage use.
 
-### Benefits of Our Combined Storage Strategy
-
+There are some benefits by using our strategy:
 - **Enhanced User Convenience**: By using SharedPreferences for user IDs, the app provides a smoother experience, reducing friction during login and allowing quick access to personalized features.
 - **Reliable Offline Access**: By caching spotlight artworks and favorites in Hive, the app ensures that essential artwork data is available offline. This allows users to browse and interact with key content even without connectivity.
 - **Data Freshness and Consistency**: With metadata tracking in Hive, we can manage the freshness of our stored data, refreshing content when necessary while minimizing unnecessary data fetching.
-
-### Conclusion
 
 By combining **SharedPreferences** for quick-access user data and **Hive** for more complex data storage, we create a user-friendly, resilient app experience that performs well both online and offline. This hybrid storage approach supports essential functionalities, enabling users to interact with the app's core features reliably and efficiently.
 
@@ -369,7 +439,7 @@ By combining **SharedPreferences** for quick-access user data and **Hive** for m
 
 Our architecture in Flutter primarily relies on promises, implemented with asynchronous `Future` operations, to make various requests to the backend. However, since heavier tasks like downloading images locally can cause UI performance issues, we use an **isolate strategy** for these tasks. This approach ensures that the main UI thread is not blocked by tasks unrelated to immediate user interactions, thereby maintaining a smooth and responsive experience. By handling these heavier operations in isolates, we effectively separate intensive processes from the user interface, enhancing overall app performance.
 
-__Implemented by Daniel Villar__: Implemented a managed Future with a 3-second delay for the "no internet connection" message in the QR scanning feature. Without this delay, the message would have displayed repeatedly for each scan attempt, potentially disrupting the user experience. By using Future.delayed(Duration(seconds: 3)), we control the frequency of this notification, only allowing it to reappear after a 3-second interval if connectivity is still unavailable. For simpler asynchronous needs, such as checking initial connectivity status and listening for connectivity changes, we use a standard Future. For example, in the _checkConnectivity method, Future is used to await the result of the connectivity check before updating the UI. This straightforward approach enables seamless handling of network status changes without blocking other interactions, further enhancing app reliability. Additionally, an Isolate was used to handle POST requests. This allows API calls to be executed on a separate thread, preventing the user interface from freezing during slow network operations. By employing compute to invoke a method that performs the POST request, we ensure that the application remains responsive even during prolonged network wait times.
+Implemented a managed Future with a 3-second delay for the "no internet connection" message in the QR scanning feature. Without this delay, the message would have displayed repeatedly for each scan attempt, potentially disrupting the user experience. By using Future.delayed(Duration(seconds: 3)), we control the frequency of this notification, only allowing it to reappear after a 3-second interval if connectivity is still unavailable. For simpler asynchronous needs, such as checking initial connectivity status and listening for connectivity changes, we use a standard Future. For example, in the _checkConnectivity method, Future is used to await the result of the connectivity check before updating the UI. This straightforward approach enables seamless handling of network status changes without blocking other interactions, further enhancing app reliability. Additionally, an Isolate was used to handle POST requests. This allows API calls to be executed on a separate thread, preventing the user interface from freezing during slow network operations. By employing compute to invoke a method that performs the POST request, we ensure that the application remains responsive even during prolonged network wait times.
 
 # Caching Strategies 
 
@@ -377,7 +447,7 @@ __Implemented by Daniel Villar__: Implemented a managed Future with a 3-second d
 
 To further enhance the performance and efficiency of our application, we implemented a caching strategy that reduces redundant network calls to our backend (Django). By caching certain types of data locally, we ensure that users experience faster load times and reduced data usage, especially for frequently accessed content.
 
-### Key Components of Our Caching Strategy
+There are some key components in our strategy:
 
 1. **Cache Manager with DefaultCacheManager**  
    We use **DefaultCacheManager** from the `flutter_cache_manager` package to cache data for **artist**, **museum**, and **artwork** entities. By caching this data locally, we avoid making repeated requests to our Django backend for the same information, which optimizes app performance and improves the user experience.
@@ -392,12 +462,9 @@ To further enhance the performance and efficiency of our application, we impleme
 3. **Efficient Data Management and Offline Access**  
    Cached data allows users to continue accessing previously loaded content offline or in low-connectivity situations. By retaining information on artists, museums, and artworks locally, we provide continuity of experience for users, enabling them to explore core features without constantly requiring internet access.
 
-### Benefits of Our Caching Strategy with DefaultCacheManager
-
+There are some benefits in our strategy:
 - **Improved Load Times**: By retrieving data from the cache, users experience faster load times, especially when revisiting frequently accessed content.
 - **Reduced Network Load**: The app reduces the number of requests sent to the backend, decreasing network usage and improving performance in both the app and server.
 - **Seamless Offline Experience**: Cached data provides an offline fallback, allowing users to continue browsing stored content even when connectivity is limited or unavailable.
-
-### Conclusion
 
 By leveraging **DefaultCacheManager** for caching artist, museum, and artwork data, we optimize our app’s performance, reduce redundant network calls, and create a more consistent experience for users. This caching approach ensures that the app remains responsive and user-friendly while minimizing dependency on constant connectivity.
