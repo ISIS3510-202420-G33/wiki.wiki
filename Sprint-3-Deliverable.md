@@ -98,9 +98,15 @@ https://github.com/user-attachments/assets/39b002e4-45bf-4030-855d-29ae7fcca28a
 
 #### Search Bar
 
+https://github.com/user-attachments/assets/29bbb247-076d-4da8-88e7-e6470b6d8528
+
+
+
 #### Artist View
 
 #### Museum View
+
+https://github.com/user-attachments/assets/1acfaa3e-e12d-48fa-9f71-e856bfdf78aa
 
 #### Museums View
 
