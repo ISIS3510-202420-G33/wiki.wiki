@@ -132,7 +132,7 @@ Context: Currently, this question is classified as Type 4 because the insights g
 
 **Context:** This analysis provides insights into the effectiveness of promotion for driving visitor engagement with specific artworks. By comparing engagement metrics (such as average time spent viewing, number of visits, and interactions) before and after an artwork is promoted, museums can measure the direct impact of their promotional strategies. Understanding which artworks experience the greatest boost in engagement can help administrators refine their approach to selecting featured pieces, optimizing promotional timing, and tailoring content to visitor interests. This data-driven approach enables museums to make informed decisions that enhance visitor experience, increase engagement with underrepresented artworks, and strategically allocate marketing resources to maximize their reach and impact.
 
-![image](https://github.com/user-attachments/assets/89ed0345-cf3b-48fc-955d-8f2c8f3dedc7)
+![image](https://github.com/user-attachments/assets/1acf47ae-8e68-4117-87ec-169534e2a49e)
 
 # Eventual Connectivity Stategies
 
