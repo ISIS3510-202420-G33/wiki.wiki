@@ -464,6 +464,79 @@ There are some benefits in our strategy:
 
 By leveraging **DefaultCacheManager** for caching artist, museum, and artwork data, we optimize our app’s performance, reduce redundant network calls, and create a more consistent experience for users. This caching approach ensures that the app remains responsive and user-friendly while minimizing dependency on constant connectivity.
 
+# Eventual Connectivity Stategies
+
+  _Designed by: Santiago Najar, Dionny Cardenas y Sebastian Guerrero
+
+We collaboratively developed several strategies to enhance our project's functionality. Santiago Najar was responsible for creating the composables, which are crucial for building the user interface components of our application. Dionny took on the task of implementing a broadcaster. This component continuously monitors the internet connectivity status, providing real-time updates to the rest of the system. Meanwhile, Sebastian focused on developing a crucial function that checks whether the cellphone is connected to the internet. This function returns a boolean value, serving as a fundamental checkpoint for enabling or disabling certain features in the app depending on the availability of an internet connection. Together, these elements contribute significantly to the robustness and user experience of our application.
+
+## Scenario 1: Offline LogIn Attempt (Kotlin)
+  - **ID:** 1
+  
+  - **Event description:** The user is attempting to log in by entering their email and password, but the request fails due to a lack of internet connectivity.
+
+  - **System response:** Disable the "Log In" view and display an informative message to the user indicating that an internet connection is required to log in. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
+
+## Scenario 2: Offline Artist List (Kotlin)
+  - **ID:** 2
+  
+  - **Event description:** The user is attempting to see the artist list.
+
+  - **System response:** Disable the "Artist List" view and display an informative message to the user indicating that an internet connection is required. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
+
+## Scenario 3: Offline Map Attempt (Kotlin)
+  - **ID:** 3
+  
+  - **Event description:** The user is attempting to see the museums that are close, but the connection is unavailable.
+
+  - **System response:** Disable the "Map" view and display an informative message to the user indicating that an internet connection is required. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
+
+## Scenario 4: Offline Museums List Attempt (Kotlin)
+  - **ID:** 4
+  
+  - **Event description:** The user is attempting to see the museums list but connectivity is lost.
+
+  - **System response:** Disable the "Museums List" view and display an informative message to the user indicating that an internet connection is required. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
 
 # Sprint 3 Contributions
 
