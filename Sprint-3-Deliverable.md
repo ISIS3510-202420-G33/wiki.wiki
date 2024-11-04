@@ -100,9 +100,9 @@ https://github.com/user-attachments/assets/39b002e4-45bf-4030-855d-29ae7fcca28a
 
 https://github.com/user-attachments/assets/29bbb247-076d-4da8-88e7-e6470b6d8528
 
+#### Artists View
 
-
-#### Artist View
+https://github.com/user-attachments/assets/c82d7f6b-816a-4957-a551-77958b794d59
 
 #### Museum View
 
@@ -110,8 +110,11 @@ https://github.com/user-attachments/assets/1acfaa3e-e12d-48fa-9f71-e856bfdf78aa
 
 #### Museums View
 
+https://github.com/user-attachments/assets/429fe236-f66e-4a43-8c6b-d613d6cd5d2b
+
 #### Spotlight Artwork 
 
+https://github.com/user-attachments/assets/59eb1fcd-d2b8-43b8-82c9-5b269a8d3ec5
 
 ### Kotlin
 
