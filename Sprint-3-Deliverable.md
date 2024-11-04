@@ -9,7 +9,6 @@
 
 
 # List of Implemented Features
-## Sprint 2
 ## Scan a QR code
 
 ### Flutter
