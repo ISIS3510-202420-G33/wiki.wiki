@@ -10,6 +10,85 @@
 
 # List of Implemented Features
 
+## Use of at least one sensor in the phone: Scan a QR code.
+
+### Flutter
+https://github.com/user-attachments/assets/6a169a43-9144-46ea-9f53-3cd8917a6f9b
+
+### Kotlin
+
+https://github.com/user-attachments/assets/f899c2e1-f648-49ac-a871-8b24af0a278f
+
+## Answer type 2 questions: What are the saved/liked artworks by the user?
+
+### Flutter
+
+https://github.com/user-attachments/assets/075949d7-b453-46df-8c0d-7ae4a5360c71
+
+
+### Kotlin
+
+
+https://github.com/user-attachments/assets/f6e1a5de-dff3-4e31-8eaf-d1aa01283af0
+
+
+
+## Are context aware: Which 3 museums are closest to the user's current position?
+In this video, we demonstrate an innovative context-aware feature that allows users to view the three nearest museums based on their current location. As the user's position changes, the app recalculates the distances to nearby museums and updates the display accordingly. This means that if a user moves closer to a previously distant museum, it will appear on the screen, while one of the other museums may drop off the list, ensuring that users always see the top three closest options.
+
+While the video illustrates how this dynamic updating works, please note that we do not show a user physically moving closer to another museum, as that would require a real-time demonstration of movement, which is not feasible for this recording. However, the functionality remains clear: as users navigate through their environment, the app continuously adapts to provide the most relevant and convenient museum options.
+
+### Flutter
+
+https://github.com/user-attachments/assets/c99999b6-8783-4bc9-ab9b-a67ebf73d336
+
+### Kotlin
+
+
+https://github.com/user-attachments/assets/f5a5e1e8-95e7-4b8c-8760-53b2db6330e9
+
+
+## Are considered smart features: Text to speech of the artwork interpretation.
+
+### Flutter
+
+https://github.com/user-attachments/assets/36561a1c-ab32-4aa3-965e-524b060ff1a0
+
+
+### Kotlin
+
+
+https://github.com/user-attachments/assets/fa17dba9-c2b9-454e-af3d-c5cb739d53b4
+
+
+
+## Allow users authentication: Log in and register a user.
+
+### Flutter
+
+https://github.com/user-attachments/assets/5ca7867d-6972-4bbd-8a0a-f7b8626b4fa4
+
+
+### Kotlin
+
+
+https://github.com/user-attachments/assets/69cc83b2-acb1-4ef3-bd11-32ed546849ce
+
+
+## Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
+
+### Flutter
+
+
+https://github.com/user-attachments/assets/a1521a1e-af53-4790-820e-d0540fa7c20d
+
+
+
+### Kotlin
+
+https://github.com/user-attachments/assets/39b002e4-45bf-4030-855d-29ae7fcca28a
+
+
 # List of Implemented Business Questions
 
 ## Type 3
