@@ -353,24 +353,23 @@ Display a connection error message and do not activate the camera to prevent uns
 
 **ID:** 9
 
-**Event description:** The camera view is disabled if there is no internet connection. If connectivity is absent, the camera does not activate, and a message appears indicating that an internet connection is required to scan QR codes.
+**Event description:** When the user is on the home page and there's no internet connection, the search bar button is disabled, and a message appears notifying the user that there is no connection.
 
 **System response:** 
-Display a connection error message and do not activate the camera to prevent unsuccessful QR readings without internet.
+The system detects the absence of an internet connection and automatically disables the search bar button. A pop-up is displayed when the user press the search bar button, informing the user that the connection is unavailable.
 
 **Possible Anti-patterns:** 
-- #3 Non-Informative Message: Alert the user with a clear message that the scanning feature requires an internet connection.
-- #4 Lost Content: The scan attempt is omitted if there is no connection.
-- #7 Unavailable Functionality after Connection Recovery: The system will automatically refresh the view when the connection is restored.
-- #8 Unclear Behavior: Provide a clear message about the connection requirement.
+- Error Obsession: Focusing too much on error handling without clear benefits to the user.
+- Greedy Catching: Handling all network-related exceptions in a way that may create redundant checks, rather than allowing the app to manage network states naturally.
+- Ignoring Feedback: If the message is too subtle, the user might not notice it and try to interact with the search button multiple times.
 
 **Caching and retrieving strategy:** Network Only.
 
-**Storage type:** None for this view (no offline access for QR scanning).
+**Storage type:** None.
 
-**Stored data type:** None; only the camera and connection status message are displayed.
+**Stored data type:** None.
 
-**Additional notes:** This approach ensures an error-free experience with no failed scan attempts, enhancing the user experience when offline.
+**Additional notes:** This approach ensures that users are immediately aware of the connectivity issue, reducing frustration by clearly indicating why the search function is unavailable. This proactive handling of connectivity helps improve user experience by minimizing unproductive interactions.
 
 
 ## Scenario 10: Search Bar View Protected (Flutter)
