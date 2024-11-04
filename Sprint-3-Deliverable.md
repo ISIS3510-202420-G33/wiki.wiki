@@ -25,13 +25,9 @@ https://github.com/user-attachments/assets/f899c2e1-f648-49ac-a871-8b24af0a278f
 
 https://github.com/user-attachments/assets/075949d7-b453-46df-8c0d-7ae4a5360c71
 
-
 ### Kotlin
 
-
 https://github.com/user-attachments/assets/f6e1a5de-dff3-4e31-8eaf-d1aa01283af0
-
-
 
 ## Are context aware: Which 3 museums are closest to the user's current position?
 In this video, we demonstrate an innovative context-aware feature that allows users to view the three nearest museums based on their current location. As the user's position changes, the app recalculates the distances to nearby museums and updates the display accordingly. This means that if a user moves closer to a previously distant museum, it will appear on the screen, while one of the other museums may drop off the list, ensuring that users always see the top three closest options.
@@ -44,9 +40,7 @@ https://github.com/user-attachments/assets/c99999b6-8783-4bc9-ab9b-a67ebf73d336
 
 ### Kotlin
 
-
 https://github.com/user-attachments/assets/f5a5e1e8-95e7-4b8c-8760-53b2db6330e9
-
 
 ## Are considered smart features: Text to speech of the artwork interpretation.
 
@@ -54,13 +48,9 @@ https://github.com/user-attachments/assets/f5a5e1e8-95e7-4b8c-8760-53b2db6330e9
 
 https://github.com/user-attachments/assets/36561a1c-ab32-4aa3-965e-524b060ff1a0
 
-
 ### Kotlin
 
-
 https://github.com/user-attachments/assets/fa17dba9-c2b9-454e-af3d-c5cb739d53b4
-
-
 
 ## Allow users authentication: Log in and register a user.
 
@@ -68,21 +58,15 @@ https://github.com/user-attachments/assets/fa17dba9-c2b9-454e-af3d-c5cb739d53b4
 
 https://github.com/user-attachments/assets/5ca7867d-6972-4bbd-8a0a-f7b8626b4fa4
 
-
 ### Kotlin
 
-
 https://github.com/user-attachments/assets/69cc83b2-acb1-4ef3-bd11-32ed546849ce
-
 
 ## Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
 
 ### Flutter
 
-
 https://github.com/user-attachments/assets/a1521a1e-af53-4790-820e-d0540fa7c20d
-
-
 
 ### Kotlin
 
@@ -147,6 +131,8 @@ Context: Currently, this question is classified as Type 4 because the insights g
 **Question:** How has visitor engagement changed for each artwork after being promoted through the app compared to before promotion?
 
 **Context:** This analysis provides insights into the effectiveness of promotion for driving visitor engagement with specific artworks. By comparing engagement metrics (such as average time spent viewing, number of visits, and interactions) before and after an artwork is promoted, museums can measure the direct impact of their promotional strategies. Understanding which artworks experience the greatest boost in engagement can help administrators refine their approach to selecting featured pieces, optimizing promotional timing, and tailoring content to visitor interests. This data-driven approach enables museums to make informed decisions that enhance visitor experience, increase engagement with underrepresented artworks, and strategically allocate marketing resources to maximize their reach and impact.
+
+![image](https://github.com/user-attachments/assets/89ed0345-cf3b-48fc-955d-8f2c8f3dedc7)
 
 # Eventual Connectivity Stategies
 
