@@ -19,6 +19,9 @@ Question: How are searches distributed among museums, artists, and artworks with
 
 Context: This question aims to assess the effectiveness and impact of the main menu search bar feature by analyzing how searches are divided among museums, artists, and artworks. Understanding this distribution provides valuable insight into whether the search bar is fulfilling user needs or if adjustments are necessary to enhance its relevance and accessibility. The findings will support decisions on potential updates or improvements to the search functionality, ensuring it aligns with user expectations and improves the overall user experience.
 
+![image](https://github.com/user-attachments/assets/50a1a9d3-bbae-4c3e-9620-2856e4bfbc75)
+
+
 
 ## Type 4
 _Implemented by Daniel Villar_
