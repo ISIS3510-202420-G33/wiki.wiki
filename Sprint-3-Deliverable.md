@@ -144,9 +144,9 @@ Context: Currently, this question is classified as Type 4 because the insights g
 
 ### _Implemented by Juan Camilo Neira Campos_
 
-**Question:** Which artworks have seen the highest increase in visitor engagement after being promoted through the app?
+**Question:** How has visitor engagement changed for each artwork after being promoted through the app compared to before promotion?
 
-**Context:** This question helps museum administrators understand the impact of the app's promotional features. By analyzing which artworks have seen significant increases in engagement (e.g., visits, likes, comments) after being featured or promoted through the app, museums can identify successful promotional strategies. This data can inform future marketing efforts, helping museums to boost visitor numbers to specific exhibits and maximize the impact of their promotional activities.
+**Context:** This analysis provides insights into the effectiveness of promotion for driving visitor engagement with specific artworks. By comparing engagement metrics (such as average time spent viewing, number of visits, and interactions) before and after an artwork is promoted, museums can measure the direct impact of their promotional strategies. Understanding which artworks experience the greatest boost in engagement can help administrators refine their approach to selecting featured pieces, optimizing promotional timing, and tailoring content to visitor interests. This data-driven approach enables museums to make informed decisions that enhance visitor experience, increase engagement with underrepresented artworks, and strategically allocate marketing resources to maximize their reach and impact.
 
 # Eventual Connectivity Stategies
 
