@@ -9,7 +9,7 @@
 
 
 # List of Implemented Features
-
+## Sprint 2
 ## Use of at least one sensor in the phone: Scan a QR code.
 
 ### Flutter
