@@ -10,7 +10,7 @@
 
 # List of Implemented Features
 ## Sprint 2
-## Use of at least one sensor in the phone: Scan a QR code.
+## Scan a QR code.
 
 ### Flutter
 https://github.com/user-attachments/assets/6a169a43-9144-46ea-9f53-3cd8917a6f9b
@@ -19,7 +19,7 @@ https://github.com/user-attachments/assets/6a169a43-9144-46ea-9f53-3cd8917a6f9b
 
 https://github.com/user-attachments/assets/f899c2e1-f648-49ac-a871-8b24af0a278f
 
-## Answer type 2 questions: What are the saved/liked artworks by the user?
+## What are the saved/liked artworks by the user?
 
 ### Flutter
 
