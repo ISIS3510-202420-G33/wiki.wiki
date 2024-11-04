@@ -484,5 +484,13 @@ By leveraging **DefaultCacheManager** for caching artist, museum, and artwork da
 
 
 ### Santiago Vargas
+- Search Bar widget
+- Museum view
+- Local Storage Hive for Favortites view
+- Login, Sign Up and Favorites Eventual connectivity scenarios 
+- Mmultithreading promises and isolate
+- Fix some bugs
+- Cache
+- Connectivity Cubit
 
 ### Juan Camilo Neira
