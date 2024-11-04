@@ -10,7 +10,7 @@
 
 # List of Implemented Features
 ## Sprint 2
-## Scan a QR code.
+## Scan a QR code
 
 ### Flutter
 https://github.com/user-attachments/assets/6a169a43-9144-46ea-9f53-3cd8917a6f9b
