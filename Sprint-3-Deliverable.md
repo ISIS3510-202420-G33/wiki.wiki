@@ -571,14 +571,19 @@ Design by Dionny Cardenas
 ## Flutter
 
 ### Daniel Villar González
-
+- BQ type 4
+- Map, QR, Home and Search Bar connectivity scenarios 
+- Multithreading: future, managed future and isolate
+- Fix some bugs
+- Future delayed for some labels
+- Wiki
 
 ### Santiago Vargas
 - Search Bar widget
 - Museum view
 - Local Storage Hive for Favortites view
 - Login, Sign Up and Favorites Eventual connectivity scenarios 
-- Mmultithreading promises and isolate
+- Multithreading promises and isolate
 - Fix some bugs
 - Cache
 - Connectivity Cubit
