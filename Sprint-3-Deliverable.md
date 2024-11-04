@@ -468,3 +468,15 @@ There are some benefits in our strategy:
 - **Seamless Offline Experience**: Cached data provides an offline fallback, allowing users to continue browsing stored content even when connectivity is limited or unavailable.
 
 By leveraging **DefaultCacheManager** for caching artist, museum, and artwork data, we optimize our app’s performance, reduce redundant network calls, and create a more consistent experience for users. This caching approach ensures that the app remains responsive and user-friendly while minimizing dependency on constant connectivity.
+
+
+# Sprint 3 Contributions
+
+## Flutter
+
+### Daniel Villar González
+
+
+### Santiago Vargas
+
+### Juan Camilo Neira
