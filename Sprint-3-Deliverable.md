@@ -410,6 +410,78 @@ The system detects the lack of an internet connection, displays a message indica
 
 **Additional notes:** This approach provides a clear and immediate indication of connectivity requirements, minimizing user frustration. By restoring functionalities automatically when internet access is regained, the system maintains a seamless experience, allowing users to resume their tasks without manual intervention.
 
+  _Designed by: Santiago Najar, Dionny Cardenas y Sebastian Guerrero
+
+We collaboratively developed several strategies to enhance our project's functionality. Santiago Najar was responsible for creating the composables, which are crucial for building the user interface components of our application. Dionny took on the task of implementing a broadcaster. This component continuously monitors the internet connectivity status, providing real-time updates to the rest of the system. Meanwhile, Sebastian focused on developing a crucial function that checks whether the cellphone is connected to the internet. This function returns a boolean value, serving as a fundamental checkpoint for enabling or disabling certain features in the app depending on the availability of an internet connection. Together, these elements contribute significantly to the robustness and user experience of our application.
+
+## Scenario 11: Offline LogIn Attempt (Kotlin)
+  - **ID:** 11
+  
+  - **Event description:** The user is attempting to log in by entering their email and password, but the request fails due to a lack of internet connectivity.
+
+  - **System response:** Disable the "Log In" view and display an informative message to the user indicating that an internet connection is required to log in. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
+
+## Scenario 12: Offline Artist List (Kotlin)
+  - **ID:** 12
+  
+  - **Event description:** The user is attempting to see the artist list.
+
+  - **System response:** Disable the "Artist List" view and display an informative message to the user indicating that an internet connection is required. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
+
+## Scenario 13: Offline Map Attempt (Kotlin)
+  - **ID:** 13
+  
+  - **Event description:** The user is attempting to see the museums that are close, but the connection is unavailable.
+
+  - **System response:** Disable the "Map" view and display an informative message to the user indicating that an internet connection is required. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
+
+## Scenario 14: Offline Museums List Attempt (Kotlin)
+  - **ID:** 14
+  
+  - **Event description:** The user is attempting to see the museums list but connectivity is lost.
+
+  - **System response:** Disable the "Museums List" view and display an informative message to the user indicating that an internet connection is required. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
+
 
 # Local Storage Strategies
 
@@ -447,6 +519,47 @@ Our architecture in Flutter primarily relies on promises, implemented with async
 
 Implemented a managed Future with a 3-second delay for the "no internet connection" message in the QR scanning feature. Without this delay, the message would have displayed repeatedly for each scan attempt, potentially disrupting the user experience. By using Future.delayed(Duration(seconds: 3)), we control the frequency of this notification, only allowing it to reappear after a 3-second interval if connectivity is still unavailable. For simpler asynchronous needs, such as checking initial connectivity status and listening for connectivity changes, we use a standard Future. For example, in the _checkConnectivity method, Future is used to await the result of the connectivity check before updating the UI. This straightforward approach enables seamless handling of network status changes without blocking other interactions, further enhancing app reliability. Additionally, an Isolate was used to handle POST requests. This allows API calls to be executed on a separate thread, preventing the user interface from freezing during slow network operations. By employing compute to invoke a method that performs the POST request, we ensure that the application remains responsive even during prolonged network wait times.
 
+## Kotlin
+
+
+We employed various multithreading methods in our application to improve performance and user experience by efficiently managing background tasks and UI updates.
+
+### Scenario 1: MuseumDetail (Kotlin)
+Design by Sebastian Guerrero
+
+  - **ID:** 1
+
+  - **Event Description:** The user requests details about an museums. The application needs to retrieve this data from external services while concurrently preparing the UI to display this information.
+
+  - **System Response:** The system utilizes Kotlin's coroutines with dispatchers for input/output operations, allowing data retrieval on a secondary thread. Simultaneously, the UI is being prepared on the main thread. Once the data is available, it is seamlessly integrated into the UI.
+
+  - **Benefits:** This approach enhances the user experience by loading data in the background, making the process seem instantaneous and smooth.
+
+### Scenario 2: Recommendations (Kotlin)
+Design by Dionny Cardenas
+
+  - **ID:** 2
+
+  - **Event Description:** The user seeks recommendations, which triggers the app to fetch data using a backend service. During this process, the UI for the recommendations list is also being prepared.
+
+  - **System Response:** Dionny implemented an advanced multithreading approach using Kotlin's coroutines. By switching from LiveData to MutableLiveData, the application can now handle variable updates dynamically, essential for writing data within coroutines. This mutable nature is crucial as the data initially starts as null and is later fetched asynchronously using the .IO dispatcher. Once the data is retrieved, it is posted to the main thread by updating the MutableLiveData, ensuring the UI can reactively display the updated recommendations.
+
+  - **Additional** Implementation Details: Dionny also incorporated the suspend keyword in our services, enhancing the efficiency of our coroutine execution by allowing them to pause and resume without blocking the main thread.
+
+  - **Benefits:** The integration of MutableLiveData and the use of suspend functions in our services significantly improve the responsiveness and reliability of our application, ensuring data is handled efficiently in a multithreaded environment.
+
+### Scenario 3: Recommendations (Kotlin)
+Design by Santiago Najar
+
+  - **ID:** 3
+
+  - **Event Description:** The user seeks artist detail, which triggers the app to fetch data using a backend service. During this process, the UI for the recommendations list is also being prepared.
+
+  - **System Response:** The system utilizes Kotlin's coroutines with dispatchers for input/output operations, allowing data retrieval on a secondary thread. Simultaneously, the UI is being prepared on the main thread. Once the data is available, it is seamlessly integrated into the UI.
+
+
+  - **Benefits:** This approach enhances the user experience by loading data in the background, making the process seem instantaneous and smooth.
+
 # Caching Strategies 
 
 ## Flutter
@@ -475,109 +588,8 @@ There are some benefits in our strategy:
 
 By leveraging **DefaultCacheManager** for caching artist, museum, and artwork data, we optimize our app’s performance, reduce redundant network calls, and create a more consistent experience for users. This caching approach ensures that the app remains responsive and user-friendly while minimizing dependency on constant connectivity.
 
-# Eventual Connectivity Stategies
+## Kotlin
 
-  _Designed by: Santiago Najar, Dionny Cardenas y Sebastian Guerrero
-
-We collaboratively developed several strategies to enhance our project's functionality. Santiago Najar was responsible for creating the composables, which are crucial for building the user interface components of our application. Dionny took on the task of implementing a broadcaster. This component continuously monitors the internet connectivity status, providing real-time updates to the rest of the system. Meanwhile, Sebastian focused on developing a crucial function that checks whether the cellphone is connected to the internet. This function returns a boolean value, serving as a fundamental checkpoint for enabling or disabling certain features in the app depending on the availability of an internet connection. Together, these elements contribute significantly to the robustness and user experience of our application.
-
-## Scenario 1: Offline LogIn Attempt (Kotlin)
-  - **ID:** 1
-  
-  - **Event description:** The user is attempting to log in by entering their email and password, but the request fails due to a lack of internet connectivity.
-
-  - **System response:** Disable the "Log In" view and display an informative message to the user indicating that an internet connection is required to log in. Prompt the user to check their connection and retry once connectivity is restored.
-
-  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
-
-  - **Caching and retrieving strategy:** Network Only.
-
-  - **Storage type:** NA
-
-  - **Stored data type:** NA
-
-  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
-
-## Scenario 2: Offline Artist List (Kotlin)
-  - **ID:** 2
-  
-  - **Event description:** The user is attempting to see the artist list.
-
-  - **System response:** Disable the "Artist List" view and display an informative message to the user indicating that an internet connection is required. Prompt the user to check their connection and retry once connectivity is restored.
-
-  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
-
-  - **Caching and retrieving strategy:** Network Only.
-
-  - **Storage type:** NA
-
-  - **Stored data type:** NA
-
-  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
-
-## Scenario 3: Offline Map Attempt (Kotlin)
-  - **ID:** 3
-  
-  - **Event description:** The user is attempting to see the museums that are close, but the connection is unavailable.
-
-  - **System response:** Disable the "Map" view and display an informative message to the user indicating that an internet connection is required. Prompt the user to check their connection and retry once connectivity is restored.
-
-  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
-
-  - **Caching and retrieving strategy:** Network Only.
-
-  - **Storage type:** NA
-
-  - **Stored data type:** NA
-
-  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
-
-## Scenario 4: Offline Museums List Attempt (Kotlin)
-  - **ID:** 4
-  
-  - **Event description:** The user is attempting to see the museums list but connectivity is lost.
-
-  - **System response:** Disable the "Museums List" view and display an informative message to the user indicating that an internet connection is required. Prompt the user to check their connection and retry once connectivity is restored.
-
-  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
-
-  - **Caching and retrieving strategy:** Network Only.
-
-  - **Storage type:** NA
-
-  - **Stored data type:** NA
-
-  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
-
-# Multithreading
-
-We employed various multithreading methods in our application to improve performance and user experience by efficiently managing background tasks and UI updates.
-
-## Scenario 1: ArtworkviewModel (Kotlin)
-Design by Santiago Najar
-
-  - **ID:** 1
-
-  - **Event Description:** The user requests details about an artwork. The application needs to retrieve this data from external services while concurrently preparing the UI to display this information.
-
-  - **System Response:** The system utilizes Kotlin's coroutines with dispatchers for input/output operations, allowing data retrieval on a secondary thread. Simultaneously, the UI is being prepared on the main thread. Once the data is available, it is seamlessly integrated into the UI.
-
-  - **Benefits:** This approach enhances the user experience by loading data in the background, making the process seem instantaneous and smooth.
-
-## Scenario 2: Recommendations (Kotlin)
-Design by Dionny Cardenas
-
-  - **ID:** 2
-
-  - **Event Description:** The user seeks recommendations, which triggers the app to fetch data using a backend service. During this process, the UI for the recommendations list is also being prepared.
-
-  - **System Response:** Dionny implemented an advanced multithreading approach using Kotlin's coroutines. By switching from LiveData to MutableLiveData, the application can now handle variable updates dynamically, essential for writing data within coroutines. This mutable nature is crucial as the data initially starts as null and is later fetched asynchronously using the .IO dispatcher. Once the data is retrieved, it is posted to the main thread by updating the MutableLiveData, ensuring the UI can reactively display the updated recommendations.
-
-  - **Additional** Implementation Details: Dionny also incorporated the suspend keyword in our services, enhancing the efficiency of our coroutine execution by allowing them to pause and resume without blocking the main thread.
-
-  - **Benefits:** The integration of MutableLiveData and the use of suspend functions in our services significantly improve the responsiveness and reliability of our application, ensuring data is handled efficiently in a multithreaded environment.
-
-# Cache
 
 ## Scenario 1: Images (Kotlin)
 Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
@@ -607,6 +619,15 @@ Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
 
 
   - **Benefits:** The primary advantage of implementing this caching approach is significantly improved loading times for returning to detail pages. This results in a smoother, more efficient navigation experience for the user, reduces server load, and minimizes data usage, which is particularly advantageous for users with limited bandwidth. Additionally, this strategy conserves resources on the device and enhances the overall performance of the app.
+
+
+# Eventual Connectivity Stategies
+
+
+# Multithreading
+
+
+# Cache
 
 # Local Storage
 
