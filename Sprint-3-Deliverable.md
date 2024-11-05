@@ -155,6 +155,16 @@ Context: Currently, this question is classified as Type 4 because the insights g
 
 ![image](https://github.com/user-attachments/assets/1acf47ae-8e68-4117-87ec-169534e2a49e)
 
+## Type * 
+### _Implemented by Dionny S. Cárdenas_
+### *.2
+**Question:** What specific exhibits can the museum curate based on user engagement with the app’s recommended artworks? (Type 3/4)
+
+**Context:** In the context of modern museum curation, leveraging data from digital platforms can greatly enhance the visitor experience and ensure exhibits are more aligned with audience interests. The app in question offers personalized artwork recommendations to users based on their preferences. By analyzing user engagement—such as which recommended styles, movements, or artists they interact with most—museums can gain valuable insights into the types of artworks that resonate with their audience. This information can then be used to guide decisions about future exhibits, ensuring they reflect the public’s evolving tastes and interests.
+
+![imagen](https://github.com/user-attachments/assets/ec7d47c0-bd00-43ec-813d-a9aa7322ca18)
+
+
 # Eventual Connectivity Stategies
 
 ## Scenario 1: Offline LogIn Attempt (Flutter)
