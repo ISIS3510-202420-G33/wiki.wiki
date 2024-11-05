@@ -621,15 +621,7 @@ Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
   - **Benefits:** The primary advantage of implementing this caching approach is significantly improved loading times for returning to detail pages. This results in a smoother, more efficient navigation experience for the user, reduces server load, and minimizes data usage, which is particularly advantageous for users with limited bandwidth. Additionally, this strategy conserves resources on the device and enhances the overall performance of the app.
 
 
-# Eventual Connectivity Stategies
 
-
-# Multithreading
-
-
-# Cache
-
-# Local Storage
 
 
 
