@@ -665,7 +665,7 @@ Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
 - Fix architecture
 - Business question 5.2
 
-### Sebastian Guerrer
+### Sebastian Guerrero
 - Implement network function
 - Develope cache strategies with images
 - Multithreading with IO 
