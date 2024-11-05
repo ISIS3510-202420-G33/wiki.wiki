@@ -563,6 +563,38 @@ Design by Dionny Cardenas
 
   - **Benefits:** The integration of MutableLiveData and the use of suspend functions in our services significantly improve the responsiveness and reliability of our application, ensuring data is handled efficiently in a multithreaded environment.
 
+# Cache
+
+## Scenario 1: Images (Kotlin)
+Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
+
+  - **ID:** 1
+
+  - **Event Description:** As users navigate through the app or search within it, they encounter various sections where images are displayed. Managing these images efficiently is crucial for performance.
+
+  - **System Response:** Se utilizó coil para manejar TODAS las fotos que se obtienen en la aplicación en todas
+las screen. Se utilizó RememberAsync que guarda las fotos en caché durante la sesión.
+
+  - **Additional** The team implemented Coil, a Kotlin-based image loading library, to handle image retrieval and caching across all screens of the application. To optimize memory usage and speed up image display, RememberAsync is used to cache the images during the session. This function memorizes the images once loaded, preventing repeated downloads and reducing latency.
+
+
+  - **Benefits:** The primary benefit of using Coil combined with RememberAsync is significantly faster navigation and improved app responsiveness. Users experience quicker load times for images, smoother transitions between screens, and reduced data usage, which is particularly beneficial for those on limited data plans or slower network connections. This caching strategy enhances the overall user experience by providing a seamless visual experience without delays in image loading.
+
+## Scenario 2: Details (Kotlin)
+Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
+
+  - **ID:** 2
+
+  - **Event Description:** To enhance user experience and decrease loading times, the app implements caching strategies for detail views of artists, artworks, and museums. When a user revisits a detail page they have previously accessed, the app retrieves the information from cache.
+
+  - **System Response:** Upon the user’s first visit to a detail page, the app triggers an API call to fetch the required information. For any subsequent visits to the same detail page, the app retrieves the data from a cache maintained during the session. This prevents unnecessary network calls and leverages locally stored data to deliver content quickly.
+
+  - **Additional** The caching mechanism is supported by a session-based strategy where data is stored in memory. This temporary cache holds detail information that users access during their session, ensuring that returning to a previously visited detail page does not require a repeat of the initial data retrieval process. The cache is structured to recognize user requests for the same content within a session and serves data directly from memory.
+
+
+  - **Benefits:** The primary advantage of implementing this caching approach is significantly improved loading times for returning to detail pages. This results in a smoother, more efficient navigation experience for the user, reduces server load, and minimizes data usage, which is particularly advantageous for users with limited bandwidth. Additionally, this strategy conserves resources on the device and enhances the overall performance of the app.
+
+# Local Storage
 
 
 
@@ -589,3 +621,29 @@ Design by Dionny Cardenas
 - Connectivity Cubit
 
 ### Juan Camilo Neira
+
+## Kotlin
+### Santiago Najar
+- Block views with compose
+- Develope cache strategies with images
+- Multithreading with IO artistviewmodel
+- Fix maps bugs
+- Business question 1.1
+
+### Dionny Cardenas
+- Implement brodcast service
+- Develope cache strategies with images
+- Multithreading with IO recommendations
+- Fix Bugs
+- Fix architecture
+- Business question 5.2
+
+### Sebastian Guerrer
+- Implement network function
+- Develope cache strategies with images
+- Multithreading with IO 
+- Fix bugs Login
+- Fix architecture
+- Business question 1.2
+
+
