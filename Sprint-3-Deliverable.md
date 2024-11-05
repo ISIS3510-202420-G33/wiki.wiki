@@ -694,8 +694,12 @@ Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
 ### Sebastian Guerrero
 - Implement network function
 - Develope cache strategies with images
+- Develope cache strategies with Map
 - Multithreading with IO 
 - Fix bugs Login
 - Fix architecture
+- Local Storage with Room
+- Local Storage with shared preferences
+- Wiki Usage
 - Business question 1.2
 
