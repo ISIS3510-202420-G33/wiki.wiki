@@ -117,7 +117,14 @@ The app records the date each crash occurs and aggregates this data to summarize
 ![image](https://github.com/user-attachments/assets/86405b7e-394a-4a9f-9d42-b70b8a49bb9e)
 
 
-###_Implemented by Sebastian Guerrero_
+### _Implemented by Sebastian Guerrero_
+
+Question: How many times, in the past two months, did users experience crashes or slowdowns when listening to the audio descriptions of artworks?
+
+Context: This question centers on the app's core functionality of providing real-time audio descriptions, which is crucial for enhancing accessibility. By analyzing telemetry data related to performance issues during audio playback, the business can prioritize fixes that ensure smoother and more consistent experiences for all users, regardless of device or platform. Improving this core feature will significantly impact user satisfaction, particularly for visually impaired users or those who prefer auditory content.
+
+![image](https://github.com/user-attachments/assets/0f926820-e8bc-47f4-8794-b343f6b28600)
+
 
 ## Type 3
 ### _Implemented by Santiago Vargas_
