@@ -528,7 +528,22 @@ By combining **SharedPreferences** for user data, **Hive** for structured data s
 
 Our architecture in Flutter primarily relies on promises, implemented with asynchronous `Future` operations, to make various requests to the backend. However, since heavier tasks like downloading images locally can cause UI performance issues, we use an **isolate strategy** for these tasks. This approach ensures that the main UI thread is not blocked by tasks unrelated to immediate user interactions, thereby maintaining a smooth and responsive experience. By handling these heavier operations in isolates, we effectively separate intensive processes from the user interface, enhancing overall app performance.
 
-Implemented a managed Future with a 3-second delay for the "no internet connection" message in the QR scanning feature. Without this delay, the message would have displayed repeatedly for each scan attempt, potentially disrupting the user experience. By using Future.delayed(Duration(seconds: 3)), we control the frequency of this notification, only allowing it to reappear after a 3-second interval if connectivity is still unavailable. For simpler asynchronous needs, such as checking initial connectivity status and listening for connectivity changes, we use a standard Future. For example, in the _checkConnectivity method, Future is used to await the result of the connectivity check before updating the UI. This straightforward approach enables seamless handling of network status changes without blocking other interactions, further enhancing app reliability. Additionally, an Isolate was used to handle POST requests. This allows API calls to be executed on a separate thread, preventing the user interface from freezing during slow network operations. By employing compute to invoke a method that performs the POST request, we ensure that the application remains responsive even during prolonged network wait times.
+### Local Image Downloads with Isolates
+
+To manage local image downloads efficiently, we also leverage isolates for these processes. Since downloading images can be time-consuming, running it on a separate isolate prevents delays or interruptions in the user interface. By isolating this background task, we ensure it does not interfere with immediate user interactions, as the download process does not directly impact user input or feedback.
+
+### Managed Future for Connectivity Notifications
+
+In the QR scanning feature, we implemented a managed `Future` with a 3-second delay for the "no internet connection" message. Without this delay, the message would display repeatedly for each scan attempt, potentially disrupting the user experience. By using `Future.delayed(Duration(seconds: 3))`, we control the frequency of this notification, allowing it to reappear only after a 3-second interval if connectivity is still unavailable.
+
+### Simple Asynchronous Operations with Future
+
+For simpler asynchronous needs, such as checking initial connectivity status and listening for connectivity changes, we use a standard `Future`. For example, in the `_checkConnectivity` method, `Future` is used to await the result of the connectivity check before updating the UI. This straightforward approach enables seamless handling of network status changes without blocking other interactions, further enhancing app reliability.
+
+### API Calls with Isolates
+
+Additionally, an isolate is used to handle POST requests. This allows API calls to execute on a separate thread, preventing the user interface from freezing during slow network operations. By employing `compute` to invoke a method that performs the POST request, we ensure that the application remains responsive even during prolonged network wait times.
+
 
 ## Kotlin
 
