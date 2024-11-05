@@ -73,6 +73,8 @@ https://github.com/user-attachments/assets/a1521a1e-af53-4790-820e-d0540fa7c20d
 https://github.com/user-attachments/assets/39b002e4-45bf-4030-855d-29ae7fcca28a
 
 
+## Forum just for Flutter
+
 
 
 ## Implemented Features in Sprint 3
@@ -102,6 +104,20 @@ https://github.com/user-attachments/assets/59eb1fcd-d2b8-43b8-82c9-5b269a8d3ec5
 
 
 # List of Implemented Business Questions
+
+## Type 1
+### _Implemented by Santiago Najar_
+
+Question: How many times has the app crashed during audio use in the last month?
+
+Context: This question is crucial for assessing the stability and performance of the app's audio component, which is critical for its overall functionality. By understanding how often and under what circumstances the app crashes during audio use, we aim to identify any patterns or issues that might be impacting performance. Currently, we simulate crashes using a test button to measure and debug in a controlled environment, but in a real-world scenario, this would involve monitoring actual user interactions.
+
+The app records the date each crash occurs and aggregates this data to summarize it by day. This allows us to observe trends and determine what might be causing the crashes. Switching from simulated to real data would require only a minor adjustment, specifically changing one line of code to capture genuine crash events rather than simulated ones.
+
+![image](https://github.com/user-attachments/assets/86405b7e-394a-4a9f-9d42-b70b8a49bb9e)
+
+
+###_Implemented by Sebastian Guerrero_
 
 ## Type 3
 ### _Implemented by Santiago Vargas_
@@ -643,5 +659,4 @@ Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
 - Fix bugs Login
 - Fix architecture
 - Business question 1.2
-
 
