@@ -688,6 +688,7 @@ _Video source: https://youtu.be/44lG-VvjDrs
 - Fix some bugs
 - Cache
 - Connectivity Cubit
+- Business Question 3.4
 
 ### Juan Camilo Neira
 - Fix bugs
