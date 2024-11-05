@@ -661,12 +661,14 @@ Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
 - Multithreading: future, managed future and isolate
 - Fix some bugs
 - Future delayed for some labels
+- Local storage
+- Cache
 - Wiki
 
 ### Santiago Vargas
 - Search Bar widget
 - Museum view
-- Local Storage Hive for Favortites view
+- Local Storage Hive for Favorites view
 - Login, Sign Up and Favorites Eventual connectivity scenarios 
 - Multithreading promises and isolate
 - Fix some bugs
