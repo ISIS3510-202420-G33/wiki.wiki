@@ -584,7 +584,7 @@ Design by Dionny Cardenas
 
   - **Benefits:** The integration of MutableLiveData and the use of suspend functions in our services significantly improve the responsiveness and reliability of our application, ensuring data is handled efficiently in a multithreaded environment.
 
-### Scenario 3: Recommendations (Kotlin)
+### Scenario 3: Artist View (Kotlin)
 Design by Santiago Najar
 
   - **ID:** 3
