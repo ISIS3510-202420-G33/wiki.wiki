@@ -712,10 +712,13 @@ _Video source: https://youtu.be/44lG-VvjDrs
 ### Dionny Cardenas
 - Implement brodcast service
 - Develope cache strategies with images
+- Develope cache strategies with Map
 - Multithreading with IO recommendations
 - Fix Bugs
 - Fix architecture
 - Business question 5.2
+- Video edit
+- Wiki Usage
 
 ### Sebastian Guerrero
 - Implement network function
