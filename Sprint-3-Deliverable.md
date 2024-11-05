@@ -690,6 +690,16 @@ _Video source: https://youtu.be/44lG-VvjDrs
 - Connectivity Cubit
 
 ### Juan Camilo Neira
+- Fix bugs
+- Museums view
+- Artists view
+- Spotlight feature in trending view 
+- Cache for artwork, artist and museum
+- Local storage for spotlight artwork
+- Eventual connectivity scenarios
+- Fix mistakes from sprint 2
+- Business question 4.2
+- Optimize code
 
 ## Kotlin
 ### Santiago Najar
