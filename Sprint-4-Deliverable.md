@@ -53,3 +53,8 @@ ArtLens enhances the traditional museum experience by combining accessibility, p
 - **For Museums**: ArtLens provides museums with valuable visitor insights, helping them adapt to audience preferences and improve engagement. Additionally, ArtLens creates new revenue streams for museums through data-driven merchandise, targeted promotions, and premium features.
 
 By bridging the gap between traditional museum experiences and modern technology, ArtLens redefines how people interact with art, creating meaningful and lasting connections for audiences and institutions alike.
+
+# Profiling Scenarios (Flutter)
+## Scenario 1- Create and account 
+### Overdrawing Analysis
+
