@@ -87,13 +87,13 @@ To improve the maintainability and performance of the codebase, the following mi
 Location _locationController = Location();
 final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();
 ```
-Optimized Code
+   - Optimized Code
 ```dart
 final Location _locationController = Location();
 final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();
 ```
-Explanation
-Marking variables as final ensures they are immutable, enhancing readability and enabling compiler optimizations.
+   - Explanation
+     - Marking variables as final ensures they are immutable, enhancing readability and enabling compiler optimizations.
 4. Improved Connectivity Handling
 Original Code
 ```dart
