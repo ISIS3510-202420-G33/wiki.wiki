@@ -130,7 +130,7 @@ The **GPU rendering analysis** revealed the following bottlenecks:
 3. **Navigation to Home:** Transitioning back to the home screen after user creation causes significant frame delays.
 
 ---
-### GPU Memory Management Analysis (before Micro-Optimization)
+### Memory Management Analysis (before Micro-Optimization)
 
 ### Micro-Optimizations Applied
 To improve the maintainability and performance of the codebase, the following micro-optimizations were applied:
@@ -378,7 +378,7 @@ These optimizations streamline the codebase, improving performance, readability,
 
 ### GPU Rendering Analysis (after Micro-Optimization)
 
-### GPU Memory Management Analysis (after Micro-Optimization)
+### Memory Management Analysis (after Micro-Optimization)
 ## Scenario 2: Access the Favorites View and See the Details of One Artwork
 We selected this scenario to evaluate how the app performs when transitioning between views and rendering dynamic content. Accessing the Favorites View and viewing the details of an artwork involves loading images and other detailed data, which allows us to analyze how the app handles view changes and the rendering of visual elements. Profiling this scenario helps ensure smooth navigation and efficient image handling for an optimal user experience.
 ### Overdrawing Analysis
@@ -455,13 +455,13 @@ The **GPU rendering analysis** revealed the following bottlenecks:
 
 ---
 
-### GPU Memory Management Analysis (before Micro-Optimization)
+### Memory Management Analysis (before Micro-Optimization)
 ### Micro-Optimizations Applied
 
 The same micro-optimizations applied in **Scenario 1** were also implemented here because they were performed in shared code blocks, such as the facade, which impact all views of the app. These optimizations ensure consistent performance improvements across different features and functionalities, contributing to an efficient and responsive application overall.
 ### GPU Rendering Analysis (after Micro-Optimization)
 
-### GPU Memory Management Analysis (after Micro-Optimization)
+### Memory Management Analysis (after Micro-Optimization)
 
 ## Scenario 3: Access to the Map View
 We selected this scenario to evaluate how the app performs when accessing external services, such as the Google Maps API, to render the map. This scenario helps us analyze the app's behavior in terms of data retrieval, rendering efficiency, and overall responsiveness when interacting with third-party services. Profiling this ensures a smooth and reliable user experience when using the map feature.
@@ -471,10 +471,10 @@ https://github.com/user-attachments/assets/9eb9c8d2-8f22-4f2c-bb8a-931ef7386987
 
 ### GPU Rendering Analysis (before Micro-Optimization)
 https://youtu.be/T0sP9aLQIfU
-### GPU Memory Management Analysis (before Micro-Optimization)
+### Memory Management Analysis (before Micro-Optimization)
 ### Micro-Optimizations Applied
 
 The same micro-optimizations applied in **Scenario 1** were also implemented here because they were performed in shared code blocks, such as the facade, which impact all views of the app. These optimizations ensure consistent performance improvements across different features and functionalities, contributing to an efficient and responsive application overall.
 ### GPU Rendering Analysis (after Micro-Optimization)
 
-### GPU Memory Management Analysis (after Micro-Optimization)
+### Memory Management Analysis (after Micro-Optimization)
