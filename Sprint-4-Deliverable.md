@@ -81,7 +81,7 @@ To improve the maintainability and performance of the codebase, the following mi
     - `//This is creating all cubits at once. This could have an impact in memory consumption when starting the app` (from `view_model/facade.dart`).
 
 
-3. **Use of final for Efficiency**
+3. **Use of final for Efficiency** (The following are from `view/map_view.dart`)
   - Original Code
 ```dart
 Location _locationController = Location();
@@ -307,7 +307,9 @@ try {
 ```
    - Explanation
      - Added try-catch for error handling to prevent crashes during API calls.
-     - Verified mounted before calling setState to avoid UI updates when the widget is no longer active. These optimizations streamline the codebase, making it cleaner and easier to maintain while ensuring only relevant and necessary elements are included. 
+     - Verified mounted before calling setState to avoid UI updates when the widget is no longer active. 
+
+These optimizations streamline the codebase, improving performance, readability, and maintainability while making it cleaner and easier to maintain. They ensure the Facade and the MapView classes are more robust, error-resistant, and only includes relevant and necessary elements.
 
 ### GPU Rendering Analysis (after Micro-Optimization)
 
