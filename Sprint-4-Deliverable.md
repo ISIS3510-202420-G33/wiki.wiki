@@ -83,12 +83,11 @@ To improve the maintainability and performance of the codebase, the following mi
 
 3. **Use of final for Efficiency**
    - Original Code
-###### Original Code
-`Location _locationController = Location();`
+`Location _locationController = Location();
 `final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();`
-`Optimized Code`
-`final Location _locationController = Location();`
-`final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();`
+   - Optimized Code
+`final Location _locationController = Location();
+final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();`
 ### Explanation
 - Marking variables as final ensures they are immutable, enhancing readability and enabling compiler optimizations.
 ## 4. Improved Connectivity Handling
