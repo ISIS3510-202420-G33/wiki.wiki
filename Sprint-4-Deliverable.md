@@ -166,7 +166,6 @@ final Completer<GoogleMapController> _mapController = Completer<GoogleMapControl
 - Ensures only valid coordinates trigger downstream logic.
 ## 7. Avoiding Redundant Object Creation
 ### Original Code
-```dart
 setState(() { 
   _museumMarkers = museums.map((museum) { 
     return Marker(
