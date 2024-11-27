@@ -386,7 +386,75 @@ We selected this scenario to evaluate how the app performs when transitioning be
 https://github.com/user-attachments/assets/15fb6027-68af-493a-aee8-4559c383c5de
 
 ### GPU Rendering Analysis (before Micro-Optimization)
-https://youtu.be/mevS4n-Wgc4
+The following analysis evaluates the **Access the Favorites View and See the Details of One Artwork** scenario in the app, focusing on performance bottlenecks during various steps. This analysis uses the Flutter DevTools profiling tool in the **Performance** section. Below is the accompanying video.
+
+**LINK:** https://youtu.be/mevS4n-Wgc4
+
+---
+
+#### 1. Accessing the Favorites View
+**Observation:**
+Upon navigating to the Favorites view, there is a noticeable frame spike when the view first loads. The frames are delayed, and the GPU usage increases significantly during this transition.
+
+**Performance Issue:**
+- The initial load of the Favorites view causes a high GPU load, resulting in a noticeable delay in rendering.
+- The transition from the previous view to the Favorites view involves resource-heavy operations that cause frame drops.
+
+**Recommendation:**
+- **Preload Favorite Items:** Preload the list of favorite items or assets in the background before the Favorites view is accessed to avoid delays.
+- **Optimize Transitions:** Simplify the transition animation into the Favorites view to minimize GPU load and frame drops.
+
+---
+
+#### 2. Entering an Artwork Detail View
+**Observation:**
+When entering the detail view of an artwork from the Favorites view, there is another significant frame spike. The transition to the artwork detail view is delayed, causing high GPU usage during the load.
+
+**Performance Issue:**
+- The transition to the artwork detail view appears to be resource-heavy, resulting in slow frames and a peak in GPU usage.
+- Complex animations or asset loading could be causing the delay during the transition.
+
+**Recommendation:**
+- **Optimize View Transition:** Simplify the transition animation to reduce GPU load.
+- **Lazy Loading of Artwork Data:** Use lazy loading for artwork details to only load content when necessary, preventing unnecessary resource consumption during the transition.
+
+---
+
+#### 3. Expanding the Forum Section
+**Observation:**
+When expanding the forum section within the artwork detail view, there is another noticeable spike in frame rendering. This delay seems to occur specifically when the forum content is displayed or expanded.
+
+**Performance Issue:**
+- The forum section involves rendering additional elements and possibly heavy content like images or text, which results in GPU spikes and frame delays.
+- Expanding the forum section may trigger a high number of UI updates, causing inefficient rendering processes.
+
+**Recommendation:**
+- **Optimize Forum Expansion:** Reduce the complexity of rendering the forum section by simplifying the layout or using virtualized lists to load content as needed.
+- **Defer Rendering:** Consider deferring the rendering of non-essential forum content until it's visible, using techniques like lazy loading or on-demand loading.
+
+---
+
+#### 4. Scrolling Through the Favorites View
+**Observation:**
+Once the Favorites view is fully loaded, scrolling through the list of favorite artworks does not cause any noticeable performance issues. The frames are rendered smoothly, and the GPU load remains stable.
+
+**Performance Issue:**
+- No performance issues are observed when scrolling through the Favorites view once it has been loaded.
+
+**Recommendation:**
+- **Maintain Efficient Scrolling:** Ensure that the list of favorite artworks is rendered efficiently to prevent performance degradation during scrolling. This may involve using techniques like `ListView.builder` for efficient rendering of list items.
+
+---
+
+#### Overall Observations and Key Issues
+
+The **GPU rendering analysis** revealed the following bottlenecks:
+1. **Favorites View Initial Load:** The initial load of the Favorites view causes a noticeable GPU spike and frame delay.
+2. **Artwork Detail View Transition:** Entering the artwork detail view causes a significant GPU load and frame delay.
+3. **Forum Expansion:** Expanding the forum section within the artwork detail view triggers delays due to inefficient rendering of additional content.
+
+---
+
 ### GPU Memory Management Analysis (before Micro-Optimization)
 ### Micro-Optimizations Applied
 
