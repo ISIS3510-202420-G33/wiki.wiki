@@ -94,7 +94,7 @@ final Completer<GoogleMapController> _mapController = Completer<GoogleMapControl
 ```
 Explanation
 Marking variables as final ensures they are immutable, enhancing readability and enabling compiler optimizations.
-2. Improved Connectivity Handling
+4. Improved Connectivity Handling
 Original Code
 ```dart
 final connectivityResult = await Connectivity().checkConnectivity();
@@ -110,7 +110,8 @@ if (isOnline) {
   } else {
     getLocationUpdates();
   }
-}```
+}
+```
 Optimized Code
 ```dart
 final connectivityResult = await Connectivity().checkConnectivity();
@@ -128,23 +129,28 @@ if (isOnline && !isFetched) {
 Explanation
 Simplified logic for better clarity and reduced redundant checks.
 setState is only used when UI updates are needed.
-3. Parallel Async Execution with Future.wait
+5. Parallel Async Execution with Future.wait
 Original Code
+```dart
 if (_currentP != null) {
   _cameraToPosition(_currentP!);
   fetchMuseums(_currentP!.latitude, _currentP!.longitude);
 }
+```
 Optimized Code
+```dart
 if (_currentP != null) {
   await Future.wait([
     _cameraToPosition(_currentP!),
     fetchMuseums(_currentP!.latitude, _currentP!.longitude),
   ]);
 }
+```
 Explanation
 Future.wait allows multiple asynchronous tasks to run in parallel, improving performance by avoiding sequential waits.
-4. Better Readability with Local Variables
+6. Better Readability with Local Variables
 Original Code
+```dart
 if (currentLocation.latitude != null && currentLocation.longitude != null) {
   setState(() {
     _currentP = LatLng(currentLocation.latitude!, currentLocation.longitude!);
@@ -152,10 +158,11 @@ if (currentLocation.latitude != null && currentLocation.longitude != null) {
     fetchMuseums(currentLocation.latitude!, currentLocation.longitude!);
   });
 }
+```
 Optimized Code
+```dart
 final latitude = currentLocation.latitude;
 final longitude = currentLocation.longitude;
-
 if (latitude != null && longitude != null) {
   final newPosition = LatLng(latitude, longitude);
 
@@ -168,11 +175,13 @@ if (latitude != null && longitude != null) {
     fetchMuseums(latitude, longitude),
   ]);
 }
+```
 Explanation
 Introduced local variables (latitude and longitude) to enhance readability.
 Only valid coordinates trigger downstream logic.
-5. Avoiding Redundant Object Creation
+7. Avoiding Redundant Object Creation
 Original Code
+```dart
 setState(() {
   _museumMarkers = museums.map((museum) {
     return Marker(
@@ -182,7 +191,9 @@ setState(() {
     );
   }).toSet();
 });
+```
 Optimized Code
+```dart
 final markers = museums.map((museum) => Marker(
   markerId: MarkerId(museum.id),
   position: LatLng(double.parse(museum.latitude), double.parse(museum.longitude)),
@@ -192,10 +203,12 @@ final markers = museums.map((museum) => Marker(
 setState(() {
   _museumMarkers = markers;
 });
+```
 Explanation
 Moved marker creation outside setState to avoid unnecessary computation during UI updates, improving performance and UI responsiveness.
-6. Simplified Circle Constructor
+8. Simplified Circle Constructor
 Original Code
+```dart
 circles: _currentP != null
     ? {
         Circle(
@@ -208,7 +221,9 @@ circles: _currentP != null
         ),
       }
     : {},
+```
 Optimized Code
+```dart
 circles: _currentP == null
     ? {}
     : {
@@ -221,11 +236,13 @@ circles: _currentP == null
           strokeWidth: 2,
         ),
       },
+```
 Explanation
 Reversed the ternary condition for better clarity.
 Added const to CircleId to enable compile-time optimizations.
-7. Improved Bottom Navigation Handling
+9. Improved Bottom Navigation Handling
 Original Code
+```dart
 void _onItemTapped(int index) {
   setState(() {
     _selectedIndex = index;
@@ -236,7 +253,9 @@ void _onItemTapped(int index) {
     Navigator.pushNamed(context, Routes.camera);
   }
 }
+```
 Optimized Code
+```dart
 void _onItemTapped(int index) {
   if (_selectedIndex == index) return;
 
@@ -247,11 +266,13 @@ void _onItemTapped(int index) {
   final route = index == 0 ? Routes.home : Routes.camera;
   Navigator.pushNamedAndRemoveUntil(context, route, (route) => false);
 }
+```
 Explanation
 Avoided unnecessary setState when the selected index hasn’t changed.
 Centralized route selection for easier maintenance.
-8. Error Handling in fetchMuseums
+10. Error Handling in fetchMuseums
 Original Code
+```dart
 final museums = await widget.appFacade.fetchMuseums(latActual, longActual);
 setState(() {
   _museumMarkers = museums.map((museum) {
