@@ -96,7 +96,7 @@ final Completer<GoogleMapController> _mapController = Completer<GoogleMapControl
      - Marking variables as final ensures they are immutable, enhancing readability and enabling compiler optimizations.
 
 4. **Improved Connectivity Handling**
-   - Original Code
+  - Original Code
 ```dart
 final connectivityResult = await Connectivity().checkConnectivity();
 isOnline = connectivityResult[0] != ConnectivityResult.none;
@@ -113,7 +113,7 @@ if (isOnline) {
   }
 }
 ```
-    - Optimized Code
+   - Optimized Code
 ```dart
 final connectivityResult = await Connectivity().checkConnectivity();
 final isConnected = connectivityResult != ConnectivityResult.none;
@@ -130,6 +130,7 @@ if (isOnline && !isFetched) {
    - Explanation
     - Simplified logic for better clarity and reduced redundant checks.
     - setState is only used when UI updates are needed.
+
 5. **Parallel Async Execution with Future.wait**
 Original Code
 ```dart
