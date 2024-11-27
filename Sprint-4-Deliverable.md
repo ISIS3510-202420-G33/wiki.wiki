@@ -209,7 +209,7 @@ setState(() {
   - Explanation
     - Moved marker creation outside setState to avoid unnecessary computation during UI updates, improving performance and UI responsiveness.
 8. **Simplified Circle Constructor**
-   - Original Code
+  - Original Code
 ```dart
 circles: _currentP != null
     ? {
@@ -239,11 +239,11 @@ circles: _currentP == null
         ),
       },
 ```
-  - Explanation
-   - Reversed the ternary condition for better clarity.
-   - Added const to CircleId to enable compile-time optimizations.
+   - Explanation
+     - Reversed the ternary condition for better clarity.
+     - Added const to CircleId to enable compile-time optimizations.
 9. **Improved Bottom Navigation Handling**
-   - Original Code
+  - Original Code
 ```dart
 void _onItemTapped(int index) {
   setState(() {
@@ -270,8 +270,8 @@ void _onItemTapped(int index) {
 }
 ```
    - Explanation
-    - Avoided unnecessary setState when the selected index hasn’t changed.
-    - Centralized route selection for easier maintenance.
+     - Avoided unnecessary setState when the selected index hasn’t changed.
+     - Centralized route selection for easier maintenance.
 10. **Error Handling in fetchMuseums**
    - Original Code
 ```dart
@@ -306,8 +306,8 @@ try {
 }
 ```
    - Explanation
-    - Added try-catch for error handling to prevent crashes during API calls.
-    - Verified mounted before calling setState to avoid UI updates when the widget is no longer active. These optimizations streamline the codebase, making it cleaner and easier to maintain while ensuring only relevant and necessary elements are included. 
+     - Added try-catch for error handling to prevent crashes during API calls.
+     - Verified mounted before calling setState to avoid UI updates when the widget is no longer active. These optimizations streamline the codebase, making it cleaner and easier to maintain while ensuring only relevant and necessary elements are included. 
 
 ### GPU Rendering Analysis (after Micro-Optimization)
 
