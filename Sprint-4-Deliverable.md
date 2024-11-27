@@ -83,9 +83,8 @@ To improve the maintainability and performance of the codebase, the following mi
 
 3. **Use of final for Efficiency**
    - Original Code
-```dart
 Location _locationController = Location();
-final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();```
+final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();
    - Optimized Code
 `final Location _locationController = Location();
 final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();`
