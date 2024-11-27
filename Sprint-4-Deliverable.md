@@ -377,6 +377,7 @@ try {
 These optimizations streamline the codebase, improving performance, readability, and maintainability while making it cleaner and easier to maintain. They ensure the Facade and the MapView classes are more robust, error-resistant, and only includes relevant and necessary elements.
 
 ### GPU Rendering Analysis (after Micro-Optimization)
+**LINK:** https://youtu.be/hQ7XGzt0ctY
 
 ### Memory Management Analysis (after Micro-Optimization)
 ## Scenario 2: Access the Favorites View and See the Details of One Artwork
