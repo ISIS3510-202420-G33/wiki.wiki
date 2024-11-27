@@ -64,3 +64,8 @@ https://youtu.be/mevS4n-Wgc4
 
 Map 1:
 https://youtu.be/T0sP9aLQIfU
+
+
+
+## Scenario 2: Access the Favorites View and See the Details of One Artwork
+### Overdrawing Analysis
