@@ -61,7 +61,7 @@ We selected the "Create an Account" scenario as a critical profiling scenario be
 
 https://github.com/user-attachments/assets/b74bf91e-ab02-4252-97a5-2cad82f917bc
 
-
+During the overdrawing analysis for the "Create an Account" scenario, all elements are consistently rendered in blue, indicating minimal overdraw and highly efficient rendering. The only exception is the on-screen keyboard, which appears green. However, this is the default behavior of the device’s keyboard and is unrelated to the app itself. This demonstrates that the app’s interface is well-optimized for this scenario.
 
 ### GPU Rendering Analysis (before Micro-Optimization)
 The following analysis evaluates the **Create and account** in the app, focusing on performance bottlenecks during various steps. This analysis uses the Flutter DevTools profiling tool in the **Performance** section. Below is the accompanying video.
@@ -399,6 +399,7 @@ We selected this scenario to evaluate how the app performs when transitioning be
 ### Overdrawing Analysis
 
 https://github.com/user-attachments/assets/15fb6027-68af-493a-aee8-4559c383c5de
+In this scenario, overdrawing analysis shows that all views are rendered in blue, including during transitions between views and when loading images of artworks. This confirms that the app handles view changes and image rendering efficiently, maintaining a high level of performance without introducing unnecessary rendering layers.
 
 ### GPU Rendering Analysis (before Micro-Optimization)
 The following analysis evaluates the **Access the Favorites View and See the Details of One Artwork** scenario in the app, focusing on performance bottlenecks during various steps. This analysis uses the Flutter DevTools profiling tool in the **Performance** section. Below is the accompanying video.
@@ -500,7 +501,7 @@ We selected this scenario to evaluate how the app performs when accessing extern
 ### Overdrawing Analysis
 
 https://github.com/user-attachments/assets/9eb9c8d2-8f22-4f2c-bb8a-931ef7386987
-
+For the "Access to the Map View" scenario, the overdrawing analysis reveals that all elements remain blue, even when interacting with the map provided by the Google Maps API. This indicates that the app integrates external services effectively without introducing performance issues, ensuring smooth and optimized rendering for users.
 ### GPU Rendering Analysis (before Micro-Optimization)
 The following analysis evaluates the **Access to the Map View** scenario in the app, focusing on performance bottlenecks related to GPU rendering. This analysis uses the Flutter DevTools profiling tool in the **Performance** section. Below is the accompanying video.
 
