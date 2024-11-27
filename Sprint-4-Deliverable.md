@@ -25,7 +25,7 @@ Through ArtLens, we gather and analyze key data to answer important business que
 3. **Feature Impact**: Analyzing which features (e.g., QR scanning, forums, recommendations) drive the most engagement, guiding future enhancements.
 
 These insights enable ArtLens to offer actionable data for museums, municipalities, and cultural organizations. For example:
-- Museums can create targeted merchandise for popular artworks based on user preferences.
+- Museums  can create targeted merchandise for popular artworks based on user preferences.
 - Cities can prioritize promotional campaigns or investment plans for the most visited museums, fostering cultural engagement.
 
 ## Revenue Model
