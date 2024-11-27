@@ -476,7 +476,7 @@ The following analysis evaluates the **Access to the Map View** scenario in the 
 
 ---
 
-## 1. Accessing the Map View
+#### 1. Accessing the Map View
 **Observation:**
 Upon accessing the map view, several frames are significantly delayed, causing a noticeable performance spike. These delays occur primarily when the map is being loaded for the first time.
 
@@ -490,7 +490,7 @@ Upon accessing the map view, several frames are significantly delayed, causing a
 
 ---
 
-## 2. Scrolling and Interacting with the Map
+#### 2. Scrolling and Interacting with the Map
 **Observation:**
 Once the map is fully loaded, scrolling and interacting with the map work smoothly, with no noticeable performance issues or frame delays. This indicates that the major performance bottleneck occurs during the initial loading phase.
 
@@ -503,7 +503,7 @@ Once the map is fully loaded, scrolling and interacting with the map work smooth
 
 ---
 
-## Overall Observations and Key Issues
+#### Overall Observations and Key Issues
 
 The **GPU rendering analysis** revealed the following bottlenecks:
 1. **Initial Map Load:** Significant GPU delays and frame drops occur during the initial load of the map view.
