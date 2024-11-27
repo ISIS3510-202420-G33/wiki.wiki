@@ -321,7 +321,7 @@ We selected this scenario to evaluate how the app performs when transitioning be
 https://github.com/user-attachments/assets/15fb6027-68af-493a-aee8-4559c383c5de
 
 ### GPU Rendering Analysis (before Micro-Optimization)
-https://youtu.be/T0sP9aLQIfU
+https://youtu.be/mevS4n-Wgc4
 ### GPU Memory Management Analysis (before Micro-Optimization)
 ### Micro-Optimizations Applied
 
