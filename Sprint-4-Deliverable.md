@@ -71,14 +71,14 @@ https://youtu.be/HnlOhmpBDow
 To improve the maintainability and performance of the codebase, the following micro-optimizations were applied:
 
 1. **Removal of Unused Imports**: 
-   - Removed unnecessary imports from `view_model/facade.dart`, including:
-     - `import 'package:bloc/bloc.dart';`
-     - `import '../entities/comment.dart';`
-     - `import '../model/comments_service.dart';`
+  - Removed unnecessary imports from `view_model/facade.dart`, including:
+    - `import 'package:bloc/bloc.dart';`
+    - `import '../entities/comment.dart';`
+    - `import '../model/comments_service.dart';`
 
 2. **Cleanup of Redundant Comments**:
-   - Eliminated unnecessary comments that do not add value or clarity to the code, such as:
-     - `//This is creating all cubits at once. This could have an impact in memory consumption when starting the app` (from `view_model/facade.dart`).
+  - Eliminated unnecessary comments that do not add value or clarity to the code, such as:
+    - `//This is creating all cubits at once. This could have an impact in memory consumption when starting the app` (from `view_model/facade.dart`).
 
 
 3. **Use of final for Efficiency**
