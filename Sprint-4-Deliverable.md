@@ -58,6 +58,10 @@ By bridging the gap between traditional museum experiences and modern technology
 ## Scenario 1- Create and account 
 ### Overdrawing Analysis
 
+https://github.com/user-attachments/assets/b74bf91e-ab02-4252-97a5-2cad82f917bc
+
+
+
 
 Favorites 1 - GPU:
 https://youtu.be/mevS4n-Wgc4
@@ -71,3 +75,11 @@ https://youtu.be/HnlOhmpBDow
 
 ## Scenario 2: Access the Favorites View and See the Details of One Artwork
 ### Overdrawing Analysis
+
+https://github.com/user-attachments/assets/15fb6027-68af-493a-aee8-4559c383c5de
+
+## Scenario 3: Access to the Map View
+### Overdrawing Analysis
+
+https://github.com/user-attachments/assets/9eb9c8d2-8f22-4f2c-bb8a-931ef7386987
+
