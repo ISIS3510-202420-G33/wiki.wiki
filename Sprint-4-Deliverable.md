@@ -380,16 +380,16 @@ These optimizations streamline the codebase, improving performance, readability,
 Below is the accompanying video.
 
 **LINK:** https://youtu.be/hQ7XGzt0ctY
+Although the facade optimizations affect all views and functionalities, the changes are not noticeable in the Signup view. To further enhance GPU performance, consider these architectural adjustments:
 
-Although the optimizations to the facade affect all views and functionalities, the changes are not perceptible to the end user in terms of visible performance improvement. However, to further enhance the GPU performance across all views, there are several architectural changes that could be considered:
+Lazy Loading: Load the signup form in sections, only displaying what’s necessary at each step, reducing GPU load.
 
-Lazy Loading and On-Demand Data Fetching: Instead of loading all data at once, use lazy loading techniques to fetch data only when needed. This can help in reducing unnecessary GPU and CPU load, particularly when dealing with large data sets.
+Asynchronous Validation: Move validations (e.g., email checks) to background tasks to prevent UI blocking and enhance performance.
 
-Offload Intensive Calculations: For complex operations such as map rendering or processing large data sets, consider offloading some calculations to background isolates or separate threads. This can prevent blocking the main UI thread and improve the smoothness of the application, particularly on devices with limited GPU power.
+GPU-Accelerated Animations: Use AnimatedBuilder or CustomPainter for smooth animations, optimizing GPU usage.
 
-Image Caching and Compression: For icons and other images, use image caching strategies, and compress them to reduce GPU usage during rendering. This would optimize memory usage and prevent unnecessary reloading of assets.
+These optimizations would streamline the Signup view, improving performance while maintaining a smooth user experience.
 
-By implementing these changes, the application can be optimized for better GPU utilization, providing a smoother experience across all views without sacrificing functionality.
 
 
 
@@ -475,7 +475,24 @@ The **GPU rendering analysis** revealed the following bottlenecks:
 
 The same micro-optimizations applied in **Scenario 1** were also implemented here because they were performed in shared code blocks, such as the facade, which impact all views of the app. These optimizations ensure consistent performance improvements across different features and functionalities, contributing to an efficient and responsive application overall.
 ### GPU Rendering Analysis (after Micro-Optimization)
-LINK: https://youtu.be/w56NfQhd7G8
+Below is the accompanying video.
+
+**LINK:** https://youtu.be/w56NfQhd7G8
+Although the facade optimizations impact all views and functionalities, the changes are not noticeable in the Favorites and Artwork Info views. To further enhance GPU performance, consider the following architectural adjustments:
+
+Deferred Data Loading: Only fetch artwork details or favorite items when they are actually needed, preventing unnecessary GPU load when navigating between views.
+
+Data Caching: Implement a local caching mechanism for artwork details and favorite items to avoid re-fetching data on each view load, minimizing GPU usage.
+
+Optimized Image Handling: Compress and resize artwork images before rendering them, reducing the strain on the GPU when displaying large or high-resolution images.
+
+Background Data Fetching: Fetch artwork data or favorites asynchronously, so the UI is not blocked while loading and can continue rendering smoothly.
+
+These adjustments would ensure that the Favorites and Artwork Info views perform more efficiently, especially with regards to GPU usage, resulting in a smoother user experience.
+
+
+
+
 ### Memory Management Analysis (after Micro-Optimization)
 
 ## Scenario 3: Access to the Map View
@@ -531,5 +548,11 @@ The **GPU rendering analysis** revealed the following bottlenecks:
 
 The same micro-optimizations applied in **Scenario 1** were also implemented here because they were performed in shared code blocks, such as the facade, which impact all views of the app. These optimizations ensure consistent performance improvements across different features and functionalities, contributing to an efficient and responsive application overall.
 ### GPU Rendering Analysis (after Micro-Optimization)
+Below is the accompanying video.
+
 **LINK:** https://youtu.be/q49HbtECxB4
+
+In the Map View, the improvements are not immediately noticeable, but there is a slight enhancement in performance due to the additional optimizations. While the visual impact might be minimal, the code has been streamlined further, which contributes to a more efficient handling of location updates, markers, and map rendering. These changes help reduce unnecessary computations and improve responsiveness, even if the performance gains aren't overtly obvious to the user.
+
+
 ### Memory Management Analysis (after Micro-Optimization)
