@@ -166,25 +166,32 @@ final Completer<GoogleMapController> _mapController = Completer<GoogleMapControl
 - Ensures only valid coordinates trigger downstream logic.
 ## 7. Avoiding Redundant Object Creation
 ### Original Code
-`setState(() {`
-  `_museumMarkers = museums.map((museum) {`
-    `return Marker(`
-      `markerId: MarkerId(museum.id.toString()),`
-      `position: LatLng(double.parse(museum.latitude), double.parse(museum.longitude)),`
-      `infoWindow: InfoWindow(title: museum.name),`
-    `);`
-  `}).toSet();`
-`});`
-### Optimized Code
-`final markers = museums.map((museum) => Marker(`
-  `markerId: MarkerId(museum.id),`
-  `position: LatLng(double.parse(museum.latitude), double.parse(museum.longitude)),`
-  `infoWindow: InfoWindow(title: museum.name),`
-`)).toSet();`
+```dart
+setState(() { 
+  _museumMarkers = museums.map((museum) { 
+    return Marker(
+      markerId: MarkerId(museum.id.toString()),
+      position: LatLng(
+        double.parse(museum.latitude), 
+        double.parse(museum.longitude)
+      ),
+      infoWindow: InfoWindow(title: museum.name),
+    ); 
+  }).toSet(); 
+});
+Optimized Code
+final markers = museums.map((museum) => Marker(
+  markerId: MarkerId(museum.id),
+  position: LatLng(
+    double.parse(museum.latitude), 
+    double.parse(museum.longitude)
+  ),
+  infoWindow: InfoWindow(title: museum.name),
+)).toSet();
 
-`setState(() {`
-  `_museumMarkers = markers;`
-`});`
+setState(() { 
+  _museumMarkers = markers; 
+});
 - Explanation
 - Moved marker transformation outside setState for better separation of logic and improved UI responsiveness.
 ## 8. Simplified Circle Constructor
