@@ -59,12 +59,14 @@ By bridging the gap between traditional museum experiences and modern technology
 ### Overdrawing Analysis
 
 
-Favorites 1:
+Favorites 1 - GPU:
 https://youtu.be/mevS4n-Wgc4
 
-Map 1:
+Map 1 - GPU:
 https://youtu.be/T0sP9aLQIfU
 
+Sign up 1 - GPU: 
+https://youtu.be/HnlOhmpBDow
 
 
 ## Scenario 2: Access the Favorites View and See the Details of One Artwork
