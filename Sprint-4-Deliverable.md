@@ -377,7 +377,21 @@ try {
 These optimizations streamline the codebase, improving performance, readability, and maintainability while making it cleaner and easier to maintain. They ensure the Facade and the MapView classes are more robust, error-resistant, and only includes relevant and necessary elements.
 
 ### GPU Rendering Analysis (after Micro-Optimization)
+Below is the accompanying video.
+
 **LINK:** https://youtu.be/hQ7XGzt0ctY
+
+Although the optimizations to the facade affect all views and functionalities, the changes are not perceptible to the end user in terms of visible performance improvement. However, to further enhance the GPU performance across all views, there are several architectural changes that could be considered:
+
+Lazy Loading and On-Demand Data Fetching: Instead of loading all data at once, use lazy loading techniques to fetch data only when needed. This can help in reducing unnecessary GPU and CPU load, particularly when dealing with large data sets.
+
+Offload Intensive Calculations: For complex operations such as map rendering or processing large data sets, consider offloading some calculations to background isolates or separate threads. This can prevent blocking the main UI thread and improve the smoothness of the application, particularly on devices with limited GPU power.
+
+Image Caching and Compression: For icons and other images, use image caching strategies, and compress them to reduce GPU usage during rendering. This would optimize memory usage and prevent unnecessary reloading of assets.
+
+By implementing these changes, the application can be optimized for better GPU utilization, providing a smoother experience across all views without sacrificing functionality.
+
+
 
 ### Memory Management Analysis (after Micro-Optimization)
 ## Scenario 2: Access the Favorites View and See the Details of One Artwork
