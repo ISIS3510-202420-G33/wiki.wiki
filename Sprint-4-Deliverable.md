@@ -587,3 +587,32 @@ https://github.com/user-attachments/assets/59eb1fcd-d2b8-43b8-82c9-5b269a8d3ec5
 
 ### Type 3
 **How frequently has the Map functionality been used in the past month?** _Implemented by Daniel Villar_
+
+
+# Sprint 3 Contributions
+
+## Flutter
+
+### Daniel Villar González
+- BQ type 3
+- Value proposition
+- Fix some bugs
+- Design, implement and justify micro-optimization strategies
+- GPU rendering analysis
+- GPU rendering analysis videos
+- Wiki
+
+### Santiago Vargas
+
+### Juan Camilo Neira
+
+## Kotlin
+### Santiago Najar
+
+
+### Dionny Cardenas
+
+
+### Sebastian Guerrero
+
+
