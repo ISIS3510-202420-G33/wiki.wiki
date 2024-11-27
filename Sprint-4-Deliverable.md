@@ -80,202 +80,201 @@ To improve the maintainability and performance of the codebase, the following mi
    - Eliminated unnecessary comments that do not add value or clarity to the code, such as:
      - `//This is creating all cubits at once. This could have an impact in memory consumption when starting the app` (from `view_model/facade.dart`).
 
-These optimizations streamline the codebase, making it cleaner and easier to maintain while ensuring only relevant and necessary elements are included. 
 
-1. Use of final for Efficiency
-Original Code
-Location _locationController = Location();
-final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();
-Optimized Code
-final Location _locationController = Location();
-final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();
-Explanation
-Marking variables as final ensures they are immutable, enhancing readability and enabling compiler optimizations.
-2. Improved Connectivity Handling
-Original Code
-final connectivityResult = await Connectivity().checkConnectivity();
-isOnline = connectivityResult[0] != ConnectivityResult.none;
-if (isOnline) {
-  isFetched = true;
-  getLocationUpdates();
-} else {
-  if (isFetched) {
-    setState(() {
-      isOnline;
-    });
-  } else {
-    getLocationUpdates();
-  }
-}
-Optimized Code
-final connectivityResult = await Connectivity().checkConnectivity();
-final isConnected = connectivityResult != ConnectivityResult.none;
+## 3. Use of final for Efficiency
+### Original Code
+`Location _locationController = Location();`
+`final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();`
+`Optimized Code`
+`final Location _locationController = Location();`
+`final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();`
+### Explanation
+- Marking variables as final ensures they are immutable, enhancing readability and enabling compiler optimizations.
+## 4. Improved Connectivity Handling
+### Original Code
+`final connectivityResult = await Connectivity().checkConnectivity();`
+`isOnline = connectivityResult[0] != ConnectivityResult.none;`
+`if (isOnline) {`
+  `isFetched = true;`
+  `getLocationUpdates();`
+`} else {`
+  `if (isFetched) {`
+    `setState(() {`
+      `isOnline;`
+    `});`
+  `} else {`
+    `getLocationUpdates();`
+  `}`
+`}`
+### Optimized Code
+`final connectivityResult = await Connectivity().checkConnectivity();`
+`final isConnected = connectivityResult != ConnectivityResult.none;`
 
-setState(() {
-  isOnline = isConnected;
-});
+`setState(() {`
+  `isOnline = isConnected;`
+`});`
 
-if (isOnline && !isFetched) {
-  isFetched = true;
-  await getLocationUpdates();
-}
-Explanation
-Eliminated redundant logic to make the code more concise and clear.
-setState is used only when the UI needs to update.
-3. Parallel Async Execution with Future.wait
-Original Code
-if (_currentP != null) {
-  _cameraToPosition(_currentP!);
-  fetchMuseums(_currentP!.latitude, _currentP!.longitude);
-}
-Optimized Code
-if (_currentP != null) {
-  await Future.wait([
-    _cameraToPosition(_currentP!),
-    fetchMuseums(_currentP!.latitude, _currentP!.longitude),
-  ]);
-}
-Explanation
-Future.wait runs both asynchronous tasks in parallel, improving efficiency.
-4. Better Readability with Local Variables
-Original Code
-if (currentLocation.latitude != null && currentLocation.longitude != null) {
-  setState(() {
-    _currentP = LatLng(currentLocation.latitude!, currentLocation.longitude!);
-    _cameraToPosition(_currentP!);
-    fetchMuseums(currentLocation.latitude!, currentLocation.longitude!);
-  });
-}
-Optimized Code
-final latitude = currentLocation.latitude;
-final longitude = currentLocation.longitude;
+`if (isOnline && !isFetched) {`
+  `isFetched = true;`
+  `await getLocationUpdates();`
+`}`
+### Explanation
+- Eliminated redundant logic to make the code more concise and clear.
+- setState is used only when the UI needs to update.
+## 5. Parallel Async Execution with Future.wait
+### Original Code
+`if (_currentP != null) {`
+  `_cameraToPosition(_currentP!);`
+  `fetchMuseums(_currentP!.latitude, _currentP!.longitude);`
+`}`
+`Optimized Code`
+`if (_currentP != null) {`
+  `await Future.wait([`
+    `_cameraToPosition(_currentP!),`
+    `fetchMuseums(_currentP!.latitude, _currentP!.longitude),`
+  `]);`
+`}`
+- Explanation
+- Future.wait runs both asynchronous tasks in parallel, improving efficiency.
+## 6. Better Readability with Local Variables
+### Original Code
+`if (currentLocation.latitude != null && currentLocation.longitude != null) {`
+  `setState(() {`
+    `_currentP = LatLng(currentLocation.latitude!, currentLocation.longitude!);`
+    `_cameraToPosition(_currentP!);`
+    `fetchMuseums(currentLocation.latitude!, currentLocation.longitude!);`
+  `});`
+`}`
+### Optimized Code
+`final latitude = currentLocation.latitude;`
+`final longitude = currentLocation.longitude;`
 
-if (latitude != null && longitude != null) {
-  final newPosition = LatLng(latitude, longitude);
+`if (latitude != null && longitude != null) {`
+  `final newPosition = LatLng(latitude, longitude);`
 
-  setState(() {
-    _currentP = newPosition;
-  });
+  `setState(() {`
+    `_currentP = newPosition;`
+  `});`
 
-  await Future.wait([
-    _cameraToPosition(newPosition),
-    fetchMuseums(latitude, longitude),
-  ]);
-}
-Explanation
-Extracting latitude and longitude into local variables improves readability.
-Ensures only valid coordinates trigger downstream logic.
-5. Avoiding Redundant Object Creation
-Original Code
-setState(() {
-  _museumMarkers = museums.map((museum) {
-    return Marker(
-      markerId: MarkerId(museum.id.toString()),
-      position: LatLng(double.parse(museum.latitude), double.parse(museum.longitude)),
-      infoWindow: InfoWindow(title: museum.name),
-    );
-  }).toSet();
-});
-Optimized Code
-final markers = museums.map((museum) => Marker(
-  markerId: MarkerId(museum.id),
-  position: LatLng(double.parse(museum.latitude), double.parse(museum.longitude)),
-  infoWindow: InfoWindow(title: museum.name),
-)).toSet();
+  `await Future.wait([`
+    `_cameraToPosition(newPosition),`
+    `fetchMuseums(latitude, longitude),`
+  `]);`
+`}`
+### Explanation
+- Extracting latitude and longitude into local variables improves readability.
+- Ensures only valid coordinates trigger downstream logic.
+## 7. Avoiding Redundant Object Creation
+### Original Code
+`setState(() {`
+  `_museumMarkers = museums.map((museum) {`
+    `return Marker(`
+      `markerId: MarkerId(museum.id.toString()),`
+      `position: LatLng(double.parse(museum.latitude), double.parse(museum.longitude)),`
+      `infoWindow: InfoWindow(title: museum.name),`
+    `);`
+  `}).toSet();`
+`});`
+### Optimized Code
+`final markers = museums.map((museum) => Marker(`
+  `markerId: MarkerId(museum.id),`
+  `position: LatLng(double.parse(museum.latitude), double.parse(museum.longitude)),`
+  `infoWindow: InfoWindow(title: museum.name),`
+`)).toSet();`
 
-setState(() {
-  _museumMarkers = markers;
-});
-Explanation
-Moved marker transformation outside setState for better separation of logic and improved UI responsiveness.
-6. Simplified Circle Constructor
-Original Code
-circles: _currentP != null
-    ? {
-        Circle(
-          circleId: CircleId("_currentLocationCircle"),
-          center: _currentP!,
-          radius: 50,
-          fillColor: Colors.blue.withOpacity(0.5),
-          strokeColor: Colors.blue,
-          strokeWidth: 2,
-        ),
-      }
-    : {},
-Optimized Code
-circles: _currentP == null
-    ? {}
-    : {
-        Circle(
-          circleId: const CircleId("_currentLocationCircle"),
-          center: _currentP!,
-          radius: 50,
-          fillColor: Colors.blue.withOpacity(0.5),
-          strokeColor: Colors.blue,
-          strokeWidth: 2,
-        ),
-      },
-Explanation
-Reversed ternary condition for clarity.
-Added const to CircleId to enable compile-time optimizations.
-7. Improved Bottom Navigation Handling
-Original Code
-void _onItemTapped(int index) {
-  setState(() {
-    _selectedIndex = index;
-  });
-  if (index == 0) {
-    Navigator.pushNamedAndRemoveUntil(context, Routes.home, (route) => false);
-  } else if (index == 1) {
-    Navigator.pushNamed(context, Routes.camera);
-  }
-}
-Optimized Code
-void _onItemTapped(int index) {
-  if (_selectedIndex == index) return;
+`setState(() {`
+  `_museumMarkers = markers;`
+`});`
+- Explanation
+- Moved marker transformation outside setState for better separation of logic and improved UI responsiveness.
+## 8. Simplified Circle Constructor
+### Original Code
+`circles: _currentP != null`
+    `? {`
+        `Circle(`
+          `circleId: CircleId("_currentLocationCircle"),`
+          `center: _currentP!,`
+          `radius: 50,`
+          `fillColor: Colors.blue.withOpacity(0.5),`
+          `strokeColor: Colors.blue,`
+          `strokeWidth: 2,`
+        `),`
+      `}`
+    `: {},`
+### Optimized Code
+ `circles: _currentP == null`
+     `? {}`
+     `: {`
+       `Circle(`
+          `circleId: const CircleId("_currentLocationCircle"),`
+          `center: _currentP!,`
+           `radius: 50,`
+`fillColor: Colors.blue.withOpacity(0.5),`
+      `strokeColor: Colors.blue,`
+           `strokeWidth: 2,`
+       `),`
+       `},`
+### Explanation
+- Reversed ternary condition for clarity.
+- Added const to CircleId to enable compile-time optimizations.
+## 9. Improved Bottom Navigation Handling
+### Original Code
+`void _onItemTapped(int index) {`
+  `setState(() {`
+    `_selectedIndex = index;`
+  `});`
+  `if (index == 0) {`
+    `Navigator.pushNamedAndRemoveUntil(context, Routes.home, (route) => false);`
+  `} else if (index == 1) {`
+    `Navigator.pushNamed(context, Routes.camera);`
+  `}`
+`}`
+### Optimized Code
+`void _onItemTapped(int index) {`
+  `if (_selectedIndex == index) return;`
 
-  setState(() {
-    _selectedIndex = index;
-  });
+  `setState(() {`
+    `_selectedIndex = index;`
+  `});`
 
-  final route = index == 0 ? Routes.home : Routes.camera;
-  Navigator.pushNamedAndRemoveUntil(context, route, (route) => false);
-}
-Explanation
-Avoided unnecessary setState when the selected index hasn’t changed.
-Centralized route logic for better maintainability.
-8. Error Handling in fetchMuseums
-Original Code
-final museums = await widget.appFacade.fetchMuseums(latActual, longActual);
-setState(() {
-  _museumMarkers = museums.map((museum) {
-    return Marker(
-      markerId: MarkerId(museum.id.toString()),
-      position: LatLng(double.parse(museum.latitude), double.parse(museum.longitude)),
-      infoWindow: InfoWindow(title: museum.name),
-    );
-  }).toSet();
-});
-Optimized Code
-try {
-  final museums = await widget.appFacade.fetchMuseums(latActual, longActual);
-  final markers = museums.map((museum) => Marker(
-    markerId: MarkerId(museum.id),
-    position: LatLng(double.parse(museum.latitude), double.parse(museum.longitude)),
-    infoWindow: InfoWindow(title: museum.name),
-  )).toSet();
+  `final route = index == 0 ? Routes.home : Routes.camera;`
+  `Navigator.pushNamedAndRemoveUntil(context, route, (route) => false);`
+`}`
+### Explanation
+- Avoided unnecessary setState when the selected index hasn’t changed.
+- Centralized route logic for better maintainability.
+## 10. Error Handling in fetchMuseums
+### Original Code
+`final museums = await widget.appFacade.fetchMuseums(latActual, longActual);`
+`setState(() {`
+  `_museumMarkers = museums.map((museum) {`
+    `return Marker(`
+      `markerId: MarkerId(museum.id.toString()),`
+      `position: LatLng(double.parse(museum.latitude), double.parse(museum.longitude)),`
+      `infoWindow: InfoWindow(title: museum.name),`
+    `);`
+  `}).toSet();`
+`});`
+### Optimized Code
+`try {`
+  `final museums = await widget.appFacade.fetchMuseums(latActual, longActual);`
+  `final markers = museums.map((museum) => Marker(`
+    `markerId: MarkerId(museum.id),`
+    `position: LatLng(double.parse(museum.latitude), double.parse(museum.longitude)),`
+    `infoWindow: InfoWindow(title: museum.name),`
+  `)).toSet();`
 
-  if (mounted) {
-    setState(() {
-      _museumMarkers = markers;
-    });
-  }
-} catch (e) {
-  debugPrint('Error fetching museums: $e');
-}
-Explanation
-Added try-catch for error handling to prevent crashes during API calls.
-Verified mounted before calling setState to avoid UI updates when the widget is no longer active.
+  `if (mounted) {`
+    `setState(() {`
+      `_museumMarkers = markers;`
+    `});`
+  `}`
+`} catch (e) {`
+  `debugPrint('Error fetching museums: $e');`
+`}`
+### Explanation
+- Added try-catch for error handling to prevent crashes during API calls.
+- Verified mounted before calling setState to avoid UI updates when the widget is no longer active. These optimizations streamline the codebase, making it cleaner and easier to maintain while ensuring only relevant and necessary elements are included. 
 
 ### GPU Rendering Analysis (after Micro-Optimization)
 
