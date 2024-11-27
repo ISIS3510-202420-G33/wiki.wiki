@@ -470,7 +470,47 @@ We selected this scenario to evaluate how the app performs when accessing extern
 https://github.com/user-attachments/assets/9eb9c8d2-8f22-4f2c-bb8a-931ef7386987
 
 ### GPU Rendering Analysis (before Micro-Optimization)
-https://youtu.be/T0sP9aLQIfU
+The following analysis evaluates the **Access to the Map View** scenario in the app, focusing on performance bottlenecks related to GPU rendering. This analysis uses the Flutter DevTools profiling tool in the **Performance** section. Below is the accompanying video.
+
+**LINK:** https://youtu.be/T0sP9aLQIfU
+
+---
+
+## 1. Accessing the Map View
+**Observation:**
+Upon accessing the map view, several frames are significantly delayed, causing a noticeable performance spike. These delays occur primarily when the map is being loaded for the first time.
+
+**Performance Issue:**
+- The initial load of the map introduces a delay in rendering frames, resulting in a spike in GPU usage.
+- The delays may be due to the time taken by Google Maps to load map data or the initialization of the map widget.
+
+**Recommendation:**
+- **Preload Map Data:** If possible, preload map data in the background before the map view is accessed to avoid delays when the view is first loaded.
+- **Optimize Map Widget Initialization:** Consider optimizing the initialization of the map widget, such as loading only the necessary parts of the map initially or using lower resolution tiles when loading the map to reduce GPU load.
+
+---
+
+## 2. Scrolling and Interacting with the Map
+**Observation:**
+Once the map is fully loaded, scrolling and interacting with the map work smoothly, with no noticeable performance issues or frame delays. This indicates that the major performance bottleneck occurs during the initial loading phase.
+
+**Performance Issue:**
+- No significant issues are observed while interacting or scrolling through the map after it has been loaded.
+
+**Recommendation:**
+- **Leverage Google Maps Performance Features:** Since scrolling performance is smooth, the issues may not be under the app’s control but are related to Google Maps' rendering. Ensure that the map's zoom levels and region of interest are appropriately set to avoid unnecessary rendering during interactions.
+- **Minimize Overlays:** If overlays (e.g., markers, polylines) are being used, ensure that they are added efficiently to prevent unnecessary redraws or re-renders during interactions.
+
+---
+
+## Overall Observations and Key Issues
+
+The **GPU rendering analysis** revealed the following bottlenecks:
+1. **Initial Map Load:** Significant GPU delays and frame drops occur during the initial load of the map view.
+2. **Google Maps Interaction:** After the initial load, the map scroll and interactions are smooth, with no further rendering issues.
+
+---
+
 ### Memory Management Analysis (before Micro-Optimization)
 ### Micro-Optimizations Applied
 
