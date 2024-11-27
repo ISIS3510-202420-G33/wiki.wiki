@@ -67,7 +67,6 @@ https://github.com/user-attachments/assets/b74bf91e-ab02-4252-97a5-2cad82f917bc
 https://youtu.be/HnlOhmpBDow
 ### GPU Memory Management Analysis (before Micro-Optimization)
 
-
 ### Micro-Optimizations Applied
 To improve the maintainability and performance of the codebase, the following micro-optimizations were applied:
 
@@ -82,7 +81,9 @@ To improve the maintainability and performance of the codebase, the following mi
      - `//This is creating all cubits at once. This could have an impact in memory consumption when starting the app` (from `view_model/facade.dart`).
 
 These optimizations streamline the codebase, making it cleaner and easier to maintain while ensuring only relevant and necessary elements are included. 
+### GPU Rendering Analysis (after Micro-Optimization)
 
+### GPU Memory Management Analysis (after Micro-Optimization)
 ## Scenario 2: Access the Favorites View and See the Details of One Artwork
 We selected this scenario to evaluate how the app performs when transitioning between views and rendering dynamic content. Accessing the Favorites View and viewing the details of an artwork involves loading images and other detailed data, which allows us to analyze how the app handles view changes and the rendering of visual elements. Profiling this scenario helps ensure smooth navigation and efficient image handling for an optimal user experience.
 ### Overdrawing Analysis
@@ -92,6 +93,13 @@ https://github.com/user-attachments/assets/15fb6027-68af-493a-aee8-4559c383c5de
 ### GPU Rendering Analysis (before Micro-Optimization)
 https://youtu.be/T0sP9aLQIfU
 ### GPU Memory Management Analysis (before Micro-Optimization)
+### Micro-Optimizations Applied
+
+The same micro-optimizations applied in **Scenario 1** were also implemented here because they were performed in shared code blocks, such as the facade, which impact all views of the app. These optimizations ensure consistent performance improvements across different features and functionalities, contributing to an efficient and responsive application overall.
+### GPU Rendering Analysis (after Micro-Optimization)
+
+### GPU Memory Management Analysis (after Micro-Optimization)
+
 ## Scenario 3: Access to the Map View
 We selected this scenario to evaluate how the app performs when accessing external services, such as the Google Maps API, to render the map. This scenario helps us analyze the app's behavior in terms of data retrieval, rendering efficiency, and overall responsiveness when interacting with third-party services. Profiling this ensures a smooth and reliable user experience when using the map feature.
 ### Overdrawing Analysis
@@ -101,4 +109,9 @@ https://github.com/user-attachments/assets/9eb9c8d2-8f22-4f2c-bb8a-931ef7386987
 ### GPU Rendering Analysis (before Micro-Optimization)
 https://youtu.be/T0sP9aLQIfU
 ### GPU Memory Management Analysis (before Micro-Optimization)
+### Micro-Optimizations Applied
 
+The same micro-optimizations applied in **Scenario 1** were also implemented here because they were performed in shared code blocks, such as the facade, which impact all views of the app. These optimizations ensure consistent performance improvements across different features and functionalities, contributing to an efficient and responsive application overall.
+### GPU Rendering Analysis (after Micro-Optimization)
+
+### GPU Memory Management Analysis (after Micro-Optimization)
