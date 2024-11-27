@@ -82,20 +82,21 @@ To improve the maintainability and performance of the codebase, the following mi
 
 
 3. **Use of final for Efficiency**
-   - Original Code
+  - Original Code
 ```dart
 Location _locationController = Location();
 final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();
 ```
-    - Optimized Code
+   - Optimized Code
 ```dart
 final Location _locationController = Location();
 final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();
 ```
-    - Explanation
-      - Marking variables as final ensures they are immutable, enhancing readability and enabling compiler optimizations.
-4. Improved Connectivity Handling
-Original Code
+   - Explanation
+     - Marking variables as final ensures they are immutable, enhancing readability and enabling compiler optimizations.
+
+4. **Improved Connectivity Handling**
+   - Original Code
 ```dart
 final connectivityResult = await Connectivity().checkConnectivity();
 isOnline = connectivityResult[0] != ConnectivityResult.none;
@@ -112,7 +113,7 @@ if (isOnline) {
   }
 }
 ```
-Optimized Code
+    - Optimized Code
 ```dart
 final connectivityResult = await Connectivity().checkConnectivity();
 final isConnected = connectivityResult != ConnectivityResult.none;
@@ -126,10 +127,10 @@ if (isOnline && !isFetched) {
   await getLocationUpdates();
 }
 ```
-Explanation
-Simplified logic for better clarity and reduced redundant checks.
-setState is only used when UI updates are needed.
-5. Parallel Async Execution with Future.wait
+   - Explanation
+    - Simplified logic for better clarity and reduced redundant checks.
+    - setState is only used when UI updates are needed.
+5. **Parallel Async Execution with Future.wait**
 Original Code
 ```dart
 if (_currentP != null) {
@@ -148,7 +149,7 @@ if (_currentP != null) {
 ```
 Explanation
 Future.wait allows multiple asynchronous tasks to run in parallel, improving performance by avoiding sequential waits.
-6. Better Readability with Local Variables
+6. **Better Readability with Local Variables**
 Original Code
 ```dart
 if (currentLocation.latitude != null && currentLocation.longitude != null) {
@@ -179,7 +180,7 @@ if (latitude != null && longitude != null) {
 Explanation
 Introduced local variables (latitude and longitude) to enhance readability.
 Only valid coordinates trigger downstream logic.
-7. Avoiding Redundant Object Creation
+7. **Avoiding Redundant Object Creation**
 Original Code
 ```dart
 setState(() {
@@ -204,10 +205,10 @@ setState(() {
   _museumMarkers = markers;
 });
 ```
-Explanation
-Moved marker creation outside setState to avoid unnecessary computation during UI updates, improving performance and UI responsiveness.
-8. Simplified Circle Constructor
-Original Code
+  -  Explanation
+    - Moved marker creation outside setState to avoid unnecessary computation during UI updates, improving performance and UI responsiveness.
+8. **Simplified Circle Constructor**
+   - Original Code
 ```dart
 circles: _currentP != null
     ? {
@@ -222,7 +223,7 @@ circles: _currentP != null
       }
     : {},
 ```
-Optimized Code
+   - Optimized Code
 ```dart
 circles: _currentP == null
     ? {}
@@ -237,11 +238,11 @@ circles: _currentP == null
         ),
       },
 ```
-Explanation
-Reversed the ternary condition for better clarity.
-Added const to CircleId to enable compile-time optimizations.
-9. Improved Bottom Navigation Handling
-Original Code
+  - Explanation
+   - Reversed the ternary condition for better clarity.
+   - Added const to CircleId to enable compile-time optimizations.
+9. **Improved Bottom Navigation Handling**
+   - Original Code
 ```dart
 void _onItemTapped(int index) {
   setState(() {
@@ -254,7 +255,7 @@ void _onItemTapped(int index) {
   }
 }
 ```
-Optimized Code
+  - Optimized Code
 ```dart
 void _onItemTapped(int index) {
   if (_selectedIndex == index) return;
@@ -267,11 +268,11 @@ void _onItemTapped(int index) {
   Navigator.pushNamedAndRemoveUntil(context, route, (route) => false);
 }
 ```
-Explanation
-Avoided unnecessary setState when the selected index hasn’t changed.
-Centralized route selection for easier maintenance.
-10. Error Handling in fetchMuseums
-Original Code
+   - Explanation
+    - Avoided unnecessary setState when the selected index hasn’t changed.
+    - Centralized route selection for easier maintenance.
+10. **Error Handling in fetchMuseums**
+   - Original Code
 ```dart
 final museums = await widget.appFacade.fetchMuseums(latActual, longActual);
 setState(() {
@@ -284,7 +285,7 @@ setState(() {
   }).toSet();
 });
 ```
-Optimized Code
+   - Optimized Code
 ```dart
 try {
   final museums = await widget.appFacade.fetchMuseums(latActual, longActual);
@@ -303,9 +304,9 @@ try {
   debugPrint('Error fetching museums: $e');
 }
 ```
-Explanation
-- Added try-catch for error handling to prevent crashes during API calls.
-- Verified mounted before calling setState to avoid UI updates when the widget is no longer active. These optimizations streamline the codebase, making it cleaner and easier to maintain while ensuring only relevant and necessary elements are included. 
+   - Explanation
+    - Added try-catch for error handling to prevent crashes during API calls.
+    - Verified mounted before calling setState to avoid UI updates when the widget is no longer active. These optimizations streamline the codebase, making it cleaner and easier to maintain while ensuring only relevant and necessary elements are included. 
 
 ### GPU Rendering Analysis (after Micro-Optimization)
 
