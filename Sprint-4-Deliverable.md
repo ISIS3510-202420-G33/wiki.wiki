@@ -64,11 +64,12 @@ https://github.com/user-attachments/assets/b74bf91e-ab02-4252-97a5-2cad82f917bc
 
 
 ### GPU Rendering Analysis (before Micro-Optimization)
-The following analysis evaluates the **Create and account ** in the app, focusing on performance bottlenecks during various steps. This analysis uses the Flutter DevTools profiling tool in the **Performance** section. Below is the accompanying video.
+The following analysis evaluates the **Create and account** in the app, focusing on performance bottlenecks during various steps. This analysis uses the Flutter DevTools profiling tool in the **Performance** section. Below is the accompanying video.
+
 **LINK:** https://youtu.be/HnlOhmpBDow
 
 
-## 1. Access the User Creation View
+#### 1. Access the User Creation View
 **Observation:**
 Upon accessing the user creation view, there is a noticeable delay in the frame rendering. The frames are significantly delayed during the initial load of the view, especially when switching between fields like from "User" to "Email".
 
@@ -82,7 +83,7 @@ Upon accessing the user creation view, there is a noticeable delay in the frame 
 
 ---
 
-## 2. Field Change (User to Email)
+#### 2. Field Change (User to Email)
 **Observation:**
 Every time the user switches between input fields (e.g., from "Username" to "Email"), there is a noticeable frame drop. The UI thread appears to experience delays when moving focus from one field to the next.
 
@@ -95,7 +96,7 @@ Every time the user switches between input fields (e.g., from "Username" to "Ema
 
 ---
 
-## 3. Keyboard Dismissal
+#### 3. Keyboard Dismissal
 **Observation:**
 When dismissing the keyboard after entering user details, there is a noticeable delay in frame rendering. The UI thread experiences a significant spike in GPU usage during this operation.
 
@@ -107,7 +108,7 @@ When dismissing the keyboard after entering user details, there is a noticeable 
 
 ---
 
-## 4. User Creation and Navigation Back to Home
+#### 4. User Creation and Navigation Back to Home
 **Observation:**
 After the user creation is completed and the user navigates back to the home view, the transition is accompanied by significant frame drops. The delay in rendering becomes apparent during the redirection from the user creation view back to the home screen.
 
@@ -121,7 +122,7 @@ After the user creation is completed and the user navigates back to the home vie
 
 ---
 
-## Overall Observations and Key Issues
+#### Overall Observations and Key Issues
 
 The **GPU rendering analysis** revealed the following bottlenecks:
 1. **Field Transition Delays:** Switching between input fields introduces GPU spikes due to inefficient rendering processes.
