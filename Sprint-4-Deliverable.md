@@ -67,6 +67,21 @@ https://github.com/user-attachments/assets/b74bf91e-ab02-4252-97a5-2cad82f917bc
 https://youtu.be/HnlOhmpBDow
 ### GPU Memory Management Analysis (before Micro-Optimization)
 
+### Micro-Optimizations Applied
+To improve the maintainability and performance of the codebase, the following micro-optimizations were applied:
+
+1. **Removal of Unused Imports**: 
+   - Removed unnecessary imports from `view_model/facade.dart`, including:
+     - `import 'package:bloc/bloc.dart';`
+     - `import '../entities/comment.dart';`
+     - `import '../model/comments_service.dart';`
+
+2. **Cleanup of Redundant Comments**:
+   - Eliminated unnecessary comments that do not add value or clarity to the code, such as:
+     - `//This is creating all cubits at once. This could have an impact in memory consumption when starting the app` (from `view_model/facade.dart`).
+
+These optimizations streamline the codebase, making it cleaner and easier to maintain while ensuring only relevant and necessary elements are included. 
+
 ## Scenario 2: Access the Favorites View and See the Details of One Artwork
 We selected this scenario to evaluate how the app performs when transitioning between views and rendering dynamic content. Accessing the Favorites View and viewing the details of an artwork involves loading images and other detailed data, which allows us to analyze how the app handles view changes and the rendering of visual elements. Profiling this scenario helps ensure smooth navigation and efficient image handling for an optimal user experience.
 ### Overdrawing Analysis
