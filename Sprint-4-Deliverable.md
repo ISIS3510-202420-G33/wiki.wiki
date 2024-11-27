@@ -517,5 +517,5 @@ The **GPU rendering analysis** revealed the following bottlenecks:
 
 The same micro-optimizations applied in **Scenario 1** were also implemented here because they were performed in shared code blocks, such as the facade, which impact all views of the app. These optimizations ensure consistent performance improvements across different features and functionalities, contributing to an efficient and responsive application overall.
 ### GPU Rendering Analysis (after Micro-Optimization)
-
+**LINK:** https://youtu.be/q49HbtECxB4
 ### Memory Management Analysis (after Micro-Optimization)
