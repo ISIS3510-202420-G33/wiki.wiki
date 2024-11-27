@@ -132,7 +132,7 @@ if (isOnline && !isFetched) {
      - setState is only used when UI updates are needed.
 
 5. **Parallel Async Execution with Future.wait**
-   - Original Code
+  - Original Code
 ```dart
 if (_currentP != null) {
   _cameraToPosition(_currentP!);
@@ -151,7 +151,7 @@ if (_currentP != null) {
    - Explanation
      - Future.wait allows multiple asynchronous tasks to run in parallel, improving performance by avoiding sequential waits.
 6. **Better Readability with Local Variables**
-   - Original Code
+  - Original Code
 ```dart
 if (currentLocation.latitude != null && currentLocation.longitude != null) {
   setState(() {
@@ -182,7 +182,7 @@ if (latitude != null && longitude != null) {
      - Introduced local variables (latitude and longitude) to enhance readability.
 Only valid coordinates trigger downstream logic.
 7. **Avoiding Redundant Object Creation**
-   - Original Code
+  - Original Code
 ```dart
 setState(() {
   _museumMarkers = museums.map((museum) {
@@ -206,7 +206,7 @@ setState(() {
   _museumMarkers = markers;
 });
 ```
-  -  Explanation
+  - Explanation
     - Moved marker creation outside setState to avoid unnecessary computation during UI updates, improving performance and UI responsiveness.
 8. **Simplified Circle Constructor**
    - Original Code
