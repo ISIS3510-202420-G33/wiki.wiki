@@ -81,8 +81,8 @@ To improve the maintainability and performance of the codebase, the following mi
      - `//This is creating all cubits at once. This could have an impact in memory consumption when starting the app` (from `view_model/facade.dart`).
 
 
-## 3. Use of final for Efficiency
-### Original Code
+3. **Use of final for Efficiency**
+#### Original Code
 `Location _locationController = Location();`
 `final Completer<GoogleMapController> _mapController = Completer<GoogleMapController>();`
 `Optimized Code`
