@@ -64,7 +64,71 @@ https://github.com/user-attachments/assets/b74bf91e-ab02-4252-97a5-2cad82f917bc
 
 
 ### GPU Rendering Analysis (before Micro-Optimization)
-https://youtu.be/HnlOhmpBDow
+The following analysis evaluates the **Create and account ** in the app, focusing on performance bottlenecks during various steps. This analysis uses the Flutter DevTools profiling tool in the **Performance** section. Below is the accompanying video.
+**LINK:** https://youtu.be/HnlOhmpBDow
+
+
+## 1. Access the User Creation View
+**Observation:**
+Upon accessing the user creation view, there is a noticeable delay in the frame rendering. The frames are significantly delayed during the initial load of the view, especially when switching between fields like from "User" to "Email".
+
+**Performance Issue:**
+- The initial rendering of the user creation view and transitions between fields causes high GPU usage and slow frame rendering.
+- The UI thread struggles with handling the transitions, particularly when moving between input fields.
+
+**Recommendation:**
+- **Optimize Transitions:** Simplify the transition between fields and reduce UI complexity during field changes.
+- **Lazy Loading:** Consider lazy loading non-essential UI elements to avoid overloading the GPU during transitions.
+
+---
+
+## 2. Field Change (User to Email)
+**Observation:**
+Every time the user switches between input fields (e.g., from "Username" to "Email"), there is a noticeable frame drop. The UI thread appears to experience delays when moving focus from one field to the next.
+
+**Performance Issue:**
+- Field changes trigger unnecessary re-rendering and updates to the UI, leading to a spike in GPU usage and dropped frames.
+
+**Recommendation:**
+- **Reduce Repaints:** Implement a more efficient state management approach that minimizes unnecessary UI updates when switching fields.
+- **Field Transition Optimization:** Consider using `TextFormField` with a minimal number of updates or caching the field widgets to avoid repetitive renders.
+
+---
+
+## 3. Keyboard Dismissal
+**Observation:**
+When dismissing the keyboard after entering user details, there is a noticeable delay in frame rendering. The UI thread experiences a significant spike in GPU usage during this operation.
+
+**Performance Issue:**
+- The keyboard dismissal triggers a large number of UI updates and can lead to inefficient GPU rendering.
+
+**Recommendation:**
+- **Keyboard Dismissal Optimization:** Optimize the keyboard dismissal process by minimizing UI rebuilds after closing the keyboard. Use widgets like `AnimatedOpacity` to ensure smooth transitions without overloading the GPU.
+
+---
+
+## 4. User Creation and Navigation Back to Home
+**Observation:**
+After the user creation is completed and the user navigates back to the home view, the transition is accompanied by significant frame drops. The delay in rendering becomes apparent during the redirection from the user creation view back to the home screen.
+
+**Performance Issue:**
+- The transition back to the home view involves a high GPU load, and the frames are delayed, resulting in a suboptimal user experience.
+- The transition process may be exacerbated by unoptimized animations or background tasks running when the user navigates back.
+
+**Recommendation:**
+- **Simplify Animations:** Simplify or delay animations during the navigation back to the home view to reduce GPU load.
+- **Preload Home View Components:** Preload the essential components of the home view in the background to ensure a smoother transition after user creation.
+
+---
+
+## Overall Observations and Key Issues
+
+The **GPU rendering analysis** revealed the following bottlenecks:
+1. **Field Transition Delays:** Switching between input fields introduces GPU spikes due to inefficient rendering processes.
+2. **Keyboard Dismissal:** Dismissing the keyboard results in frame drops because of excessive UI updates.
+3. **Navigation to Home:** Transitioning back to the home screen after user creation causes significant frame delays.
+
+---
 ### GPU Memory Management Analysis (before Micro-Optimization)
 
 ### Micro-Optimizations Applied
