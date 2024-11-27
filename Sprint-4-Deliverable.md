@@ -581,3 +581,9 @@ https://github.com/user-attachments/assets/429fe236-f66e-4a43-8c6b-d613d6cd5d2b
 #### Spotlight Artwork 
 
 https://github.com/user-attachments/assets/59eb1fcd-d2b8-43b8-82c9-5b269a8d3ec5
+
+
+## BQ
+
+### Type 3
+### How frequently has the Map View been used in the past month? __Implemented by Daniel Villar__
