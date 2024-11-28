@@ -587,7 +587,11 @@ https://github.com/user-attachments/assets/59eb1fcd-d2b8-43b8-82c9-5b269a8d3ec5
 ## BQ
 
 ### Type 3
-**How frequently has the Map functionality been used in the past month?** _Implemented by Daniel Villar_
+**Question:** How frequently has the Map functionality been used in the past month?
+
+ _Implemented by Daniel Villar_
+
+**Context:** 
 
 **Question:** How many times have artworks been accessed through the favorites view in the last month?
 
