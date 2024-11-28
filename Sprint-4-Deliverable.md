@@ -589,6 +589,10 @@ https://github.com/user-attachments/assets/59eb1fcd-d2b8-43b8-82c9-5b269a8d3ec5
 ### Type 3
 **How frequently has the Map functionality been used in the past month?** _Implemented by Daniel Villar_
 
+**Question:**How many times have artworks been accessed through the favorites view in the last month?
+_Implemented by David Santiago Vargas_
+
+**Context:**This question helps identify the usage level of the favorites view, providing insights into the importance of this feature for users. Analyzing this data can help understand user behavior and preferences, guiding future development efforts, such as improving the experience in this view or expanding its capabilities based on its frequency of use.
 
 # Sprint 3 Contributions
 
