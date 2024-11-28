@@ -621,6 +621,7 @@ _Implemented by David Santiago Vargas_
 - Fix some bugs
 - Overdrawing analysis
 - Overdrawing  analysis videos
+- Definition of profiling scenarios.
 - Wiki
 
 ### Juan Camilo Neira
