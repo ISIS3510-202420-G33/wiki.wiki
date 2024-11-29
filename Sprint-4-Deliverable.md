@@ -131,6 +131,9 @@ The **GPU rendering analysis** revealed the following bottlenecks:
 
 ---
 ### Memory Management Analysis (before Micro-Optimization)
+The following analysis evaluates the **Create and account** in the app. This analysis uses the Flutter DevTools profiling tool in the **Performance** section. Below is the accompanying video.
+
+**LINK:** https://youtu.be/Nq0DuL0ebPQ?si=vQRxhm5KUsoXK7di
 
 ### Micro-Optimizations Applied
 To improve the maintainability and performance of the codebase, the following micro-optimizations were applied:
