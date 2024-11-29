@@ -476,6 +476,10 @@ The **GPU rendering analysis** revealed the following bottlenecks:
 ---
 
 ### Memory Management Analysis (before Micro-Optimization)
+The following analysis evaluates the **Access the Favorites View and See the Details of One Artwork** scenario in the app. This analysis uses the Flutter DevTools profiling tool in the **Performance** section. Below is the accompanying video.
+
+**LINK:** https://youtu.be/c13ZLA4PDqM?si=wpQT7dGlxA8iBpuz
+
 ### Micro-Optimizations Applied
 
 The same micro-optimizations applied in **Scenario 1** were also implemented here because they were performed in shared code blocks, such as the facade, which impact all views of the app. These optimizations ensure consistent performance improvements across different features and functionalities, contributing to an efficient and responsive application overall.
@@ -550,9 +554,14 @@ The **GPU rendering analysis** revealed the following bottlenecks:
 ---
 
 ### Memory Management Analysis (before Micro-Optimization)
+The following analysis evaluates the **Access to the Map View** scenario in the app, focusing on performance bottlenecks related to GPU rendering. This analysis uses the Flutter DevTools profiling tool in the **Performance** section. Below is the accompanying video.
+
+**LINK:** https://youtu.be/NbPB6y86Lrw?si=w3hD5RrRgDL4cr4J
+
 ### Micro-Optimizations Applied
 
 The same micro-optimizations applied in **Scenario 1** were also implemented here because they were performed in shared code blocks, such as the facade, which impact all views of the app. These optimizations ensure consistent performance improvements across different features and functionalities, contributing to an efficient and responsive application overall.
+
 ### GPU Rendering Analysis (after Micro-Optimization)
 Below is the accompanying video.
 
