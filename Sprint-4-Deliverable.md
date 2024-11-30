@@ -601,11 +601,14 @@ https://github.com/user-attachments/assets/59eb1fcd-d2b8-43b8-82c9-5b269a8d3ec5
 ## BQ
 
 ### Type 3
-**Question:** How frequently has the Map functionality been used in the past month?
+**Question:** How frequently has the Map functionality been used over time?
 
  _Implemented by Daniel Villar_
 
-**Context:** 
+![image](https://github.com/user-attachments/assets/1e7c52a1-f35c-4814-a27f-e0eb6cdcc68f)
+
+
+**Context:** This question helps assess the popularity and relevance of the map view within the application. By analyzing usage patterns, developers can gain insights into how often users rely on this feature to locate museums or explore nearby places. This data is crucial for prioritizing future enhancements, such as optimizing performance, improving user interaction, or adding features like more detailed map layers or custom markers to better serve user needs.
 
 **Question:** How many times have artworks been accessed through the favorites view in the last month?
 
