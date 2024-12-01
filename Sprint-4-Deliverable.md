@@ -753,6 +753,9 @@ _Implemented by David Santiago Vargas_
 
 **Context:** This question helps identify the most popular artworks among users interacting with the favorites view. Analyzing the frequency of accesses per artwork provides insights into user preferences and behavior. Additionally, this data helps collect valuable information about the most engaging artworks, guiding future efforts such as curating content that resonates with users, optimizing the favorites experience, or developing marketing and exhibition strategies based on user interest trends.
 
+![image](https://github.com/user-attachments/assets/d992cd35-9907-4a86-83d6-b5b283d5b8ac)
+
+
 # Sprint 3 Contributions
 
 ## Flutter
@@ -768,7 +771,7 @@ _Implemented by David Santiago Vargas_
 
 ### Santiago Vargas
 
-- BQ type 3
+- BQ type 4
 - Value proposition
 - Fix some bugs
 - Overdrawing analysis
