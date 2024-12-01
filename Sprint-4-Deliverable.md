@@ -617,11 +617,11 @@ Overdraw occurs when multiple layers are rendered on top of each other unnecessa
 Box Background in Main Layout
 
 - **Original Code**:
-  ```kotlin
+```kotlin
   Box(modifier = Modifier.fillMaxSize().background(Color.White)) {
 ```
 - **Optimized Code**:
-  ```kotlin
+```kotlin
  Box(modifier = Modifier.fillMaxSize()) {
 ```
 - Change: Removed the Color.White background from the Box.
@@ -629,7 +629,7 @@ Box Background in Main Layout
 
 ### **2. Header Section**
 - **Original Code**:
-  ```kotlin
+```kotlin
  Row(
     modifier = Modifier
         .fillMaxWidth()
@@ -640,7 +640,7 @@ Box Background in Main Layout
 ) {
 ```
 - **Optimized Code**:
-  ```kotlin
+```kotlin
 Row(
     modifier = Modifier
         .fillMaxWidth()
