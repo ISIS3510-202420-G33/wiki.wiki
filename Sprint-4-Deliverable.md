@@ -589,7 +589,7 @@ In this analysis, we are examining the main menu view of the application, which 
 
 ## OverDraw Analysis
 
-<img src="https://github.com/user-attachments/assets/eb8d2472-f14d-46e9-a2a7-773156153c13" alt="imagen" width="400">
+<img src="https://github.com/user-attachments/assets/eb8d2472-f14d-46e9-a2a7-773156153c13" alt="imagen" width="300">
 
 
 Overdraw occurs when multiple layers are rendered on top of each other unnecessarily, which can slow down rendering and reduce performance. Here’s a breakdown of potential overdrawn areas in this interface:
@@ -611,7 +611,7 @@ Overdraw occurs when multiple layers are rendered on top of each other unnecessa
 ### Bottom Navigation Bar:
 - **Icons and Background**: The bottom navigation bar uses icons over a background. If the pastel green background extends behind the bar, there could be an overlap that adds to overdraw.
 
-![imagen](https://github.com/user-attachments/assets/c4ba4b86-dd9a-485f-9a88-591befa8875a)
+<img src="https://github.com/user-attachments/assets/c4ba4b86-dd9a-485f-9a88-591befa8875a" alt="imagen" width="300">
 
 ### **1. Box Background in Main Layout**
 Box Background in Main Layout
