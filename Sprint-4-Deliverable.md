@@ -395,13 +395,12 @@ GPU-Accelerated Animations: Use AnimatedBuilder or CustomPainter for smooth anim
 
 These optimizations would streamline the Signup view, improving performance while maintaining a smooth user experience.
 
-
-
-
 ### Memory Management Analysis (after Micro-Optimization)
 Below is the accompanying video.
 
 **LINK:** https://youtu.be/dzfvwWiJZgE?si=W04SiOXGpvkA_Huo
+
+After implementing micro-optimizations in the application, the Memory Profiler reveals noticeable improvements in memory usage. The chart indicates a more consistent and stable memory allocation pattern, with fewer fluctuations compared to the previous state. Garbage collection (GC) events occur regularly, suggesting that unused objects are being effectively disposed of, keeping memory usage well-managed.
 
 ## Scenario 2: Access the Favorites View and See the Details of One Artwork
 We selected this scenario to evaluate how the app performs when transitioning between views and rendering dynamic content. Accessing the Favorites View and viewing the details of an artwork involves loading images and other detailed data, which allows us to analyze how the app handles view changes and the rendering of visual elements. Profiling this scenario helps ensure smooth navigation and efficient image handling for an optimal user experience.
