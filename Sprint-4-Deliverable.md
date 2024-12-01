@@ -397,6 +397,10 @@ These optimizations would streamline the Signup view, improving performance whil
 
 
 ### Memory Management Analysis (after Micro-Optimization)
+Below is the accompanying video.
+
+**LINK:** https://youtu.be/dzfvwWiJZgE?si=W04SiOXGpvkA_Huo
+
 ## Scenario 2: Access the Favorites View and See the Details of One Artwork
 We selected this scenario to evaluate how the app performs when transitioning between views and rendering dynamic content. Accessing the Favorites View and viewing the details of an artwork involves loading images and other detailed data, which allows us to analyze how the app handles view changes and the rendering of visual elements. Profiling this scenario helps ensure smooth navigation and efficient image handling for an optimal user experience.
 ### Overdrawing Analysis
@@ -503,6 +507,9 @@ These adjustments would ensure that the Favorites and Artwork Info views perform
 
 
 ### Memory Management Analysis (after Micro-Optimization)
+Below is the accompanying video.
+
+**LINK:** https://youtu.be/a4T8kO21744?si=Neztnw51lxvd_7GR
 
 ## Scenario 3: Access to the Map View
 We selected this scenario to evaluate how the app performs when accessing external services, such as the Google Maps API, to render the map. This scenario helps us analyze the app's behavior in terms of data retrieval, rendering efficiency, and overall responsiveness when interacting with third-party services. Profiling this ensures a smooth and reliable user experience when using the map feature.
@@ -571,7 +578,9 @@ In the Map View, the improvements are not immediately noticeable, but there is a
 
 
 ### Memory Management Analysis (after Micro-Optimization)
+Below is the accompanying video.
 
+**LINK:** https://youtu.be/rHkEZrzU8sI?si=_QF41JuURajq6GqE
 
 
 ## Implemented Features in Sprint 4
