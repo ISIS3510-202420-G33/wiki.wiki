@@ -730,13 +730,13 @@ https://github.com/user-attachments/assets/59eb1fcd-d2b8-43b8-82c9-5b269a8d3ec5
 
 
 
-**Question:** How frequently has the search bar functionality been used over time?
+**Question:** How frequently has the scan QR code functionality been used over time?
 
 _Implemented by Juan Camilo Neira Campos_
 
-![image](https://github.com/user-attachments/assets/da46b26f-1f3d-4be3-9564-360b6c74612b)
+![image](https://github.com/user-attachments/assets/362a3f69-6cbf-4bed-90b0-bcf75638c6aa)
 
-**Context:** This question helps identify the usage level of the search bar, providing insights into the importance of this feature for users. Analyzing this data can help understand user behavior and preferences, guiding future development efforts, such as improving the experience in this view or expanding its capabilities based on its frequency of use.
+**Context:** This question helps identify the usage level of the scan QR code, providing insights into the importance of this feature for users. Analyzing this data can help understand user behavior and preferences, guiding future development efforts, such as improving the experience in this view or expanding its capabilities based on its frequency of use.
 
 **Question:** How frequently do users interact with the main carrusel?
 
@@ -780,6 +780,13 @@ _Implemented by David Santiago Vargas_
 - Wiki
 
 ### Juan Camilo Neira
+- BQ type 3
+- Value proposition
+- Fix some bugs
+- Design, implement and justify micro-optimization strategies
+- Memory rendering analysis
+- Memory rendering analysis videos
+- Wiki
 
 ## Kotlin
 ### Santiago Najar
