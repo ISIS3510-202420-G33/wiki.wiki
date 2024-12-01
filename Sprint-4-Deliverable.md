@@ -639,6 +639,9 @@ _Implemented by Santiago Najar_
 
 **Context:** This question aims to help developers determine whether both apps, built with Kotlin and Dart, should include the main carousel feature. It serves as a form of A/B testing, as the Dart version currently lacks this functionality. The goal is to assess whether users are actively engaging with the carousel in the Kotlin app to decide if it’s worth implementing in the Dart version.
 
+![imagen](https://github.com/user-attachments/assets/934cc022-4d47-4cb2-bd12-65900bd0c9a6)
+
+
 # Sprint 3 Contributions
 
 ## Flutter
