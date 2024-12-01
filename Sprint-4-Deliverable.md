@@ -629,6 +629,8 @@ _Implemented by David Santiago Vargas_
 
 _Implemented by Juan Camilo Neira Campos_
 
+![image](https://github.com/user-attachments/assets/da46b26f-1f3d-4be3-9564-360b6c74612b)
+
 **Context:** This question helps identify the usage level of the search bar, providing insights into the importance of this feature for users. Analyzing this data can help understand user behavior and preferences, guiding future development efforts, such as improving the experience in this view or expanding its capabilities based on its frequency of use.
 
 **Question:** How frequently do users interact with the main carrusel?
