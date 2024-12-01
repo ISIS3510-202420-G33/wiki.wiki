@@ -583,6 +583,79 @@ Below is the accompanying video.
 **LINK:** https://youtu.be/rHkEZrzU8sI?si=_QF41JuURajq6GqE
 
 
+# Profiling Scenarios (Kotlin)
+## Scenario 1- Opening the app, main menu.
+In this analysis, we are examining the main menu view of the application, which is the first interface displayed to the user upon launching the app. This view serves as the central hub for navigation, offering users access to various key features and sections, such as exploring museums, viewing maps, discovering artists, and interacting with other functionalities of the application. The design is structured with a clear layout that combines navigational elements, a search bar, an interactive carousel for museums, and action buttons.
+
+## OverDraw Analysis
+
+![imagen](https://github.com/user-attachments/assets/eb8d2472-f14d-46e9-a2a7-773156153c13)
+
+Overdraw occurs when multiple layers are rendered on top of each other unnecessarily, which can slow down rendering and reduce performance. Here’s a breakdown of potential overdrawn areas in this interface:
+
+### Header Section:
+- **Background**: The pastel green background might be overlaid on top of the lavender background, causing a redundant rendering of layers.
+- **Icons and Text**: The back arrow and profile icon are likely drawn over the green background, but since they are relatively simple, the impact of overdraw here is minimal.
+
+### Search Bar:
+- **Layer Stacking**: The search bar is placed on top of the green background, with additional layers for the rounded rectangle shape, placeholder text, and potentially shadows. This area might involve multiple rendering passes due to the added text and styling.
+
+### Museum Carousel:
+- **Image Rendering**: The carousel images are clipped into circles or ellipses, likely requiring additional computation for masking. If the images are drawn over a non-transparent background or have padding between them, this could contribute to overdraw.
+- **Background Color**: If there is a background color under the carousel images (such as lavender), it may be rendered redundantly underneath the images.
+
+### Action Buttons:
+- **Button Styling**: The buttons ("View Museums," "View Map," "View Artists") use multiple layers, including the base rectangle shape, text, and possibly shadows or border styles. If the pastel green background is not optimized and is rendered under the buttons, it adds another unnecessary layer of rendering.
+
+### Bottom Navigation Bar:
+- **Icons and Background**: The bottom navigation bar uses icons over a background. If the pastel green background extends behind the bar, there could be an overlap that adds to overdraw.
+
+![imagen](https://github.com/user-attachments/assets/c4ba4b86-dd9a-485f-9a88-591befa8875a)
+
+### **1. Box Background in Main Layout**
+Box Background in Main Layout
+
+- **Original Code**:
+  ```kotlin
+  Box(modifier = Modifier.fillMaxSize().background(Color.White)) {```
+- **Optimized Code**:
+  ```kotlin
+ Box(modifier = Modifier.fillMaxSize()) {```
+- Change: Removed the Color.White background from the Box.
+- Reason: The child components already have their own backgrounds, making this redundant.
+
+### **2. Header Section**
+- **Original Code**:
+  ```kotlin
+ Row(
+    modifier = Modifier
+        .fillMaxWidth()
+        .height(80.dp)
+        .background(Color.White),
+    verticalAlignment = Alignment.CenterVertically,
+    horizontalArrangement = Arrangement.SpaceBetween
+) {```
+- **Optimized Code**:
+  ```kotlin
+Row(
+    modifier = Modifier
+        .fillMaxWidth()
+        .height(80.dp),
+    verticalAlignment = Alignment.CenterVertically,
+    horizontalArrangement = Arrangement.SpaceBetween
+) {```
+- Change: Removed the Color.White background from the Row.
+- Reason: The parent Box already has a white background.
+
+### **3. Museum Carousel**
+- Change:
+    Reduced padding from 8.dp to 4.dp.
+    Unified width and height into a single size(200.dp).
+
+- Reason:
+    Decreased overdraw between images.
+    Simplified layout for consistency.
+
 ## Implemented Features in Sprint 4
 ### Flutter
 
