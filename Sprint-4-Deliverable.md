@@ -661,6 +661,37 @@ Row(
     Decreased overdraw between images.
     Simplified layout for consistency.
 
+## CPU Analysis, GC
+![imagen](https://github.com/user-attachments/assets/ee17adf2-99ec-4031-a1cd-db82e48192f7)
+
+The provided memory profiling screenshot highlights the excellent performance and stability of the application's memory usage. Here are the key observations and explanations:
+
+### 1. Stable Memory Consumption
+- The graph demonstrates a consistent memory usage pattern, remaining within a stable range of approximately **272.4 MB** throughout the timeline.
+- There are no sudden spikes or drops in memory, which indicates that the app efficiently handles memory allocation and deallocation.
+
+### 2. No Garbage Collection Calls
+- The absence of visible garbage collection (GC) events throughout the recording indicates that the app minimizes the creation of temporary objects and avoids unnecessary memory churn.
+- This is a clear sign of well-optimized code, as excessive GC calls can degrade performance and cause UI stutters.
+
+### 3. Balanced Memory Distribution
+- The memory usage is well-distributed across various categories:
+  - **Java Memory**: ~27.5 MB
+  - **Native Memory**: ~103.4 MB
+  - **Code**: ~20.4 MB
+  - **Other Memory**: ~119.1 MB
+- These allocations are proportional and optimized, with no single category dominating or causing bottlenecks.
+
+### 4. Minimal Resource Leakage
+- The steadily declining memory trend in the early timeline suggests that any unnecessary resources are released promptly, avoiding memory leaks.
+
+### 5. Optimized Code Design
+- The code minimizes overdraw, reducing unnecessary UI rendering computations, which contributes to lower memory usage.
+- Efficient use of components, modifiers, and layouts ensures that the app avoids excessive memory allocation during interactions, such as navigating screens or interacting with UI elements like the carousel.
+
+The graph demonstrates that the app is highly optimized, with stable memory usage, no garbage collection interruptions, and efficient memory allocation across categories. This indicates that the app can provide a smooth and responsive user experience without performance degradation or unnecessary memory consumption.
+
+
 ## Implemented Features in Sprint 4
 ### Flutter
 
