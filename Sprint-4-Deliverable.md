@@ -728,11 +728,7 @@ https://github.com/user-attachments/assets/59eb1fcd-d2b8-43b8-82c9-5b269a8d3ec5
 
 **Context:** This question helps assess the popularity and relevance of the map view within the application. By analyzing usage patterns, developers can gain insights into how often users rely on this feature to locate museums or explore nearby places. This data is crucial for prioritizing future enhancements, such as optimizing performance, improving user interaction, or adding features like more detailed map layers or custom markers to better serve user needs.
 
-**Question:** Which artworks are most frequently accessed through the favorites view over the last month?
 
-_Implemented by David Santiago Vargas_
-
-**Context:** This question helps identify the most popular artworks among users interacting with the favorites view. Analyzing the frequency of accesses per artwork provides insights into user preferences and behavior. Additionally, this data helps collect valuable information about the most engaging artworks, guiding future efforts such as curating content that resonates with users, optimizing the favorites experience, or developing marketing and exhibition strategies based on user interest trends.
 
 **Question:** How frequently has the search bar functionality been used over time?
 
@@ -750,6 +746,12 @@ _Implemented by Santiago Najar_
 
 ![imagen](https://github.com/user-attachments/assets/934cc022-4d47-4cb2-bd12-65900bd0c9a6)
 
+### Type 4
+**Question:** Which artworks are most frequently accessed through the favorites view over the last month?
+
+_Implemented by David Santiago Vargas_
+
+**Context:** This question helps identify the most popular artworks among users interacting with the favorites view. Analyzing the frequency of accesses per artwork provides insights into user preferences and behavior. Additionally, this data helps collect valuable information about the most engaging artworks, guiding future efforts such as curating content that resonates with users, optimizing the favorites experience, or developing marketing and exhibition strategies based on user interest trends.
 
 # Sprint 3 Contributions
 
