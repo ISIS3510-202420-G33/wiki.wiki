@@ -135,6 +135,8 @@ The following analysis evaluates the **Create and account** in the app. This ana
 
 **LINK:** https://youtu.be/Nq0DuL0ebPQ?si=vQRxhm5KUsoXK7di
 
+The app demonstrates efficient memory management practices, as evidenced by the Memory Profiler data. Object allocation is lightweight, with classes like Color occupying minimal memory while maintaining functionality. Regular garbage collection (GC) events indicate that unused objects are being promptly cleaned up, preventing memory bloat or unnecessary retention of data. Objects are only created when necessary and disposed of appropriately when no longer needed. Overall, the app's memory allocation pattern, regular GC events, and efficient use of scoped objects suggest a robust memory management strategy with no apparent memory leaks or inefficiencies.
+
 ### Micro-Optimizations Applied
 To improve the maintainability and performance of the codebase, the following micro-optimizations were applied:
 
