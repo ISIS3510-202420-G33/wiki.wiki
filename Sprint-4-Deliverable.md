@@ -631,6 +631,12 @@ _Implemented by Juan Camilo Neira Campos_
 
 **Context:** This question helps identify the usage level of the search bar, providing insights into the importance of this feature for users. Analyzing this data can help understand user behavior and preferences, guiding future development efforts, such as improving the experience in this view or expanding its capabilities based on its frequency of use.
 
+**Question:** How frequently do users interact with the main carrusel?
+
+_Implemented by Santiago Najar_
+
+**Context:** This question aims to help developers determine whether both apps, built with Kotlin and Dart, should include the main carousel feature. It serves as a form of A/B testing, as the Dart version currently lacks this functionality. The goal is to assess whether users are actively engaging with the carousel in the Kotlin app to decide if it’s worth implementing in the Dart version.
+
 # Sprint 3 Contributions
 
 ## Flutter
@@ -658,7 +664,13 @@ _Implemented by Juan Camilo Neira Campos_
 
 ## Kotlin
 ### Santiago Najar
-
+ BQ type 3
+- Value proposition
+- Fix some bugs
+- Design, implement and justify micro-optimization strategies
+- GPU rendering analysis
+- GPU rendering analysis videos
+- Wiki
 
 ### Dionny Cardenas
 
