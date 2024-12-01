@@ -616,6 +616,12 @@ _Implemented by David Santiago Vargas_
 
 **Context:** This question helps identify the usage level of the favorites view, providing insights into the importance of this feature for users. Analyzing this data can help understand user behavior and preferences, guiding future development efforts, such as improving the experience in this view or expanding its capabilities based on its frequency of use.
 
+**Question:** How frequently has the search bar functionality been used over time?
+
+_Implemented by Juan Camilo Neira Campos_
+
+**Context:** This question helps identify the usage level of the search bar, providing insights into the importance of this feature for users. Analyzing this data can help understand user behavior and preferences, guiding future development efforts, such as improving the experience in this view or expanding its capabilities based on its frequency of use.
+
 # Sprint 3 Contributions
 
 ## Flutter
