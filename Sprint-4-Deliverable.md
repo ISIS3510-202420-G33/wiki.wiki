@@ -618,10 +618,12 @@ Box Background in Main Layout
 
 - **Original Code**:
   ```kotlin
-  Box(modifier = Modifier.fillMaxSize().background(Color.White)) {```
+  Box(modifier = Modifier.fillMaxSize().background(Color.White)) {
+```
 - **Optimized Code**:
   ```kotlin
- Box(modifier = Modifier.fillMaxSize()) {```
+ Box(modifier = Modifier.fillMaxSize()) {
+```
 - Change: Removed the Color.White background from the Box.
 - Reason: The child components already have their own backgrounds, making this redundant.
 
@@ -635,7 +637,8 @@ Box Background in Main Layout
         .background(Color.White),
     verticalAlignment = Alignment.CenterVertically,
     horizontalArrangement = Arrangement.SpaceBetween
-) {```
+) {
+```
 - **Optimized Code**:
   ```kotlin
 Row(
@@ -644,7 +647,8 @@ Row(
         .height(80.dp),
     verticalAlignment = Alignment.CenterVertically,
     horizontalArrangement = Arrangement.SpaceBetween
-) {```
+) {
+```
 - Change: Removed the Color.White background from the Row.
 - Reason: The parent Box already has a white background.
 
