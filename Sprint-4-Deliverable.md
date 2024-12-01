@@ -589,7 +589,8 @@ In this analysis, we are examining the main menu view of the application, which 
 
 ## OverDraw Analysis
 
-![imagen](https://github.com/user-attachments/assets/eb8d2472-f14d-46e9-a2a7-773156153c13)
+<img src="https://github.com/user-attachments/assets/eb8d2472-f14d-46e9-a2a7-773156153c13" alt="imagen" width="400">
+
 
 Overdraw occurs when multiple layers are rendered on top of each other unnecessarily, which can slow down rendering and reduce performance. Here’s a breakdown of potential overdrawn areas in this interface:
 
