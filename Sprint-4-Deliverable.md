@@ -1287,27 +1287,23 @@ We implemented a robust local storage strategy to enhance the offline experience
 
 ### Key Components of Our Local Storage Strategy
 
-1. **User Preferences with SharedPreferences**  
-   We utilize **SharedPreferences** to store lightweight user data, such as the `userId`, which helps identify the current user. By saving this data locally, we eliminate the need for users to repeatedly log in, providing a faster and more seamless experience each time the app is opened.
-
-2. **Artwork Data and Favorites with Hive**  
+1. **Artwork Data and Favorites with Hive**  
    - **Spotlight Artworks**: Using a dedicated **Hive box** (`spotlightArtworks`), we store a selection of spotlight artworks locally, allowing users to view spotlighted artwork even when offline in key views.
   
    - **Favorites**: The **favoritesArtworks** Hive box stores the user’s favorite artworks, enabling the app to display favorites offline. This approach enhances user engagement by keeping these personal selections accessible at any time.
 
-3. **Metadata and Last Update Tracking with Hive**  
+2. **Metadata and Last Update Tracking with Hive**  
    The **metadata** Hive box stores important metadata, including the last refresh date of specific datasets. This allows the app to determine whether the locally stored data is still valid or needs refreshing upon reconnection, balancing data freshness with efficient storage use.
 
-4. **Image Files with Local Storage**  
+3. **Image Files with Local Storage**  
    To provide a complete offline experience, **images for spotlight artworks and favorites are stored as local files**. This setup enables the app to display artwork visuals without relying on remote sources, offering a quick and reliable display of artwork images even without internet connectivity.
 
 ### Benefits of Our Strategy
 
-- **Enhanced User Convenience**: SharedPreferences stores user IDs for smoother logins and faster access to personalized features.
 - **Reliable Offline Access**: By caching artwork data in Hive and storing images as local files, the app ensures that essential content and visuals are available offline, allowing users to interact with key content seamlessly.
 - **Optimized Data Freshness and Consistency**: Metadata tracking enables efficient content updates, only refreshing data when necessary.
 
-By combining **SharedPreferences** for user data, **Hive** for structured data storage, and **local file storage** for images, we create a user-friendly, resilient app that performs well both online and offline. This hybrid approach supports essential functionalities, allowing users to engage with the app's core features reliably and efficiently.
+By combining **Hive** for structured data storage, and **local file storage** for images, we create a user-friendly, resilient app that performs well both online and offline. This hybrid approach supports essential functionalities, allowing users to engage with the app's core features reliably and efficiently.
 
 
 
