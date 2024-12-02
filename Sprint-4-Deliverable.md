@@ -514,6 +514,8 @@ Below is the accompanying video.
 
 **LINK:** https://youtu.be/a4T8kO21744?si=Neztnw51lxvd_7GR
 
+After implementing micro-optimizations, the Memory Profiler for the Favorite View shows a significant improvement in memory stability and efficiency. The memory chart now has a flatter trendline, with fewer fluctuations and less frequent garbage collection (GC) events, indicating reduced memory churn and better object reuse. While the Color class still consumes the most memory at 7.2 KB across 199 instances, the memory usage for other objects, such as JInheritedProviderScopeElement, remains lightweight and consistent. Compared to the pre-optimization state, where frequent GC events and memory allocation spikes suggested inefficiencies, the optimized profile demonstrates smoother and more predictable memory behavior, ensuring reduced strain on the system and improved performance for dynamic views. These enhancements result in a more stable and scalable application.
+
 ## Scenario 3: Access to the Map View
 We selected this scenario to evaluate how the app performs when accessing external services, such as the Google Maps API, to render the map. This scenario helps us analyze the app's behavior in terms of data retrieval, rendering efficiency, and overall responsiveness when interacting with third-party services. Profiling this ensures a smooth and reliable user experience when using the map feature.
 ### Overdrawing Analysis
