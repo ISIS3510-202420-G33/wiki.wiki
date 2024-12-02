@@ -13,14 +13,19 @@
 - [Profiling Scenarios (Kotlin)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#profiling-scenarios-kotlin)
     - [Scenario 1 - Opening the app main menu](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#scenario-1--opening-the-app-main-menu)
     - [Scenario 2 - Liked Artworks]()
-
-- [Implemented Features Sprint 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-features-in-sprint-2)
-- [Implemented Features Sprint 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-features-in-sprint-3)
-- [Implemented Features Sprint 4]()
-
-- [BQ Sprint 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-bq-sprint-2)
-- [BQ Sprint 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-bq-sprint-3)
-- [BQ Sprint 4](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-bq-sprint-4)
+- Implemented Features
+    - [Implemented Features Sprint 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-features-in-sprint-2)
+    - [Implemented Features Sprint 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-features-in-sprint-3)
+    - [Implemented Features Sprint 4]()
+- Implemented BQ
+    - [BQ Sprint 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-bq-sprint-2)
+    - [BQ Sprint 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-bq-sprint-3)
+    - [BQ Sprint 4](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-bq-sprint-4)
+- [Eventual Connectivity Strategies](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#eventual-connectivity-strategies)
+- [Local Storage Strategies](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#local-storage-strategies)
+- [Multi-threading Strategies](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#multi-threading-strategies)
+- [Caching Strategies](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#caching-strategies) 
+ 
 
 
 
