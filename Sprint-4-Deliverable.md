@@ -851,6 +851,11 @@ https://github.com/user-attachments/assets/29bbb247-076d-4da8-88e7-e6470b6d8528
 
 ### Kotlin
 
+#### Comments section in Artwork
+
+https://github.com/user-attachments/assets/8e4dab2a-dfe2-453e-8f8f-4683b6ef5873
+
+
 #### Search Bar 
 
 https://github.com/user-attachments/assets/21c9ddad-8cca-442e-a958-57c87cc3416e
