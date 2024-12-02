@@ -733,6 +733,15 @@ The graph demonstrates that the app is highly optimized, with stable memory usag
 
 2. Caching Structure 
 
+![image](https://github.com/user-attachments/assets/eba568ba-b713-4700-9e29-1b5458b2935a)
+
+`private val cache = ArrayMap<Int, ArtworkResponse>()`
+
+`private val cache = HashMap<Int, ArtworkResponse>()`
+
+![image](https://github.com/user-attachments/assets/9efe500d-6004-49ca-841a-993a43e92b84)
+
+
 3. Unused Imports 
 
 
