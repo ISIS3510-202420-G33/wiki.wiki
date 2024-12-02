@@ -1,5 +1,11 @@
 # Table of Contents
 - [Value Proposition for ArtLens](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#value-proposition-for-artLens)
+   - [Addressing the Problem](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#addressing-the-problem)
+   - [ArtLens Features](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#artLens-features)
+   - [Insights from Business Questions](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#insights-from-business-questions)
+   - [Revenue Model](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#revenue-model)
+   - [ArtLens Value Proposition](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#artLens-value-proposition)
+- [Profiling Scenarios (Flutter)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#profiling-scenario-(flutter))
 
 
 # Value Proposition for ArtLens
