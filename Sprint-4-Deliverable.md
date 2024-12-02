@@ -1,4 +1,6 @@
 # Table of Contents
+- [Value Proposition for ArtLens](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#value-proposition-for-artLens)
+
 
 # Value Proposition for ArtLens
 
