@@ -788,6 +788,30 @@ https://github.com/user-attachments/assets/39b002e4-45bf-4030-855d-29ae7fcca28a
 
 ## Implemented Features in Sprint 3
 
+### Flutter
+
+#### Search Bar
+
+https://github.com/user-attachments/assets/29bbb247-076d-4da8-88e7-e6470b6d8528
+
+#### Artists View
+
+https://github.com/user-attachments/assets/c82d7f6b-816a-4957-a551-77958b794d59
+
+#### Museum View
+
+https://github.com/user-attachments/assets/1acfaa3e-e12d-48fa-9f71-e856bfdf78aa
+
+#### Museums View
+
+https://github.com/user-attachments/assets/429fe236-f66e-4a43-8c6b-d613d6cd5d2b
+
+#### Spotlight Artwork 
+
+https://github.com/user-attachments/assets/59eb1fcd-d2b8-43b8-82c9-5b269a8d3ec5
+
+
+
 ## Implemented Features in Sprint 4
 ### Flutter
 
@@ -894,6 +918,68 @@ Question: What is the most saved/liked artwork in a museum in the last month?
 Context: This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with, museums can optimize their exhibits and services to better meet the needs and interests of their visitors and can create souvenirs for specific atrwoks. This is a type 4 question because it explores how museums can leverage user interaction data to generate revenue and enhance their offerings. By understanding which artworks are most popular among visitors, museums can make strategic decisions that not only improve visitor satisfaction but also create opportunities for profit through targeted merchandise and exhibit improvements
 
 ## Implemented BQ Sprint 3
+
+## Type 1
+### _Implemented by Santiago Najar_
+
+Question: How many times has the app crashed during audio use in the last month?
+
+Context: This question is crucial for assessing the stability and performance of the app's audio component, which is critical for its overall functionality. By understanding how often and under what circumstances the app crashes during audio use, we aim to identify any patterns or issues that might be impacting performance. Currently, we simulate crashes using a test button to measure and debug in a controlled environment, but in a real-world scenario, this would involve monitoring actual user interactions.
+
+The app records the date each crash occurs and aggregates this data to summarize it by day. This allows us to observe trends and determine what might be causing the crashes. Switching from simulated to real data would require only a minor adjustment, specifically changing one line of code to capture genuine crash events rather than simulated ones.
+
+![image](https://github.com/user-attachments/assets/86405b7e-394a-4a9f-9d42-b70b8a49bb9e)
+
+
+### _Implemented by Sebastian Guerrero_
+
+Question: How many times, in the past two months, did users experience crashes or slowdowns when listening to the audio descriptions of artworks?
+
+Context: This question centers on the app's core functionality of providing real-time audio descriptions, which is crucial for enhancing accessibility. By analyzing telemetry data related to performance issues during audio playback, the business can prioritize fixes that ensure smoother and more consistent experiences for all users, regardless of device or platform. Improving this core feature will significantly impact user satisfaction, particularly for visually impaired users or those who prefer auditory content.
+
+![image](https://github.com/user-attachments/assets/0f926820-e8bc-47f4-8794-b343f6b28600)
+
+
+## Type 3
+### _Implemented by Santiago Vargas_
+
+Question: How are searches distributed among museums, artists, and artworks within the main menu search bar?
+
+Context: This question aims to assess the effectiveness and impact of the main menu search bar feature by analyzing how searches are divided among museums, artists, and artworks. Understanding this distribution provides valuable insight into whether the search bar is fulfilling user needs or if adjustments are necessary to enhance its relevance and accessibility. The findings will support decisions on potential updates or improvements to the search functionality, ensuring it aligns with user expectations and improves the overall user experience.
+
+![image](https://github.com/user-attachments/assets/50a1a9d3-bbae-4c3e-9620-2856e4bfbc75)
+
+
+
+## Type 4
+
+### _Implemented by Daniel Villar_
+
+Question: What are the most visited museums in the last month?
+
+Context: Currently, this question is classified as Type 4 because the insights generated can support broader decision-making and cultural planning. For example, by analyzing which museums receive the most visitors, local authorities and cultural organizations can use this data to promote less-visited museums, helping balance visitor distribution and ensuring all cultural sites receive adequate attention. Additionally, recognizing the most successful museums enables continued support for these institutions, potentially using them as models to improve other sites. At present, to determine whether a person has visited a museum, we rely on their capturing an artwork within the museum; this serves as an indicator that they were onsite, as we currently have no other way to confirm a visitor's presence. While it remains a Type 4 question for now, future functionality could make it Type 2 as well. With the addition of personalized recommendations and trending exhibits based on museum visits, users would directly benefit by discovering popular and noteworthy locations, ultimately enhancing their in-app experience through customized content and suggestions.
+ 
+![image](https://github.com/user-attachments/assets/40adda42-d08c-473f-9572-8c734bb44f25)
+
+### _Implemented by Juan Camilo Neira Campos_
+
+**Question:** How has visitor engagement changed for each artwork after being promoted through the app compared to before promotion?
+
+**Context:** This analysis provides insights into the effectiveness of promotion for driving visitor engagement with specific artworks. By comparing engagement metrics (such as average time spent viewing, number of visits, and interactions) before and after an artwork is promoted, museums can measure the direct impact of their promotional strategies. Understanding which artworks experience the greatest boost in engagement can help administrators refine their approach to selecting featured pieces, optimizing promotional timing, and tailoring content to visitor interests. This data-driven approach enables museums to make informed decisions that enhance visitor experience, increase engagement with underrepresented artworks, and strategically allocate marketing resources to maximize their reach and impact.
+
+![image](https://github.com/user-attachments/assets/1acf47ae-8e68-4117-87ec-169534e2a49e)
+
+## Type * 
+### _Implemented by Dionny S. Cárdenas_
+### *.2
+**Question:** What specific exhibits can the museum curate based on user engagement with the app’s recommended artworks? (Type 3/4)
+
+**Context:** In the context of modern museum curation, leveraging data from digital platforms can greatly enhance the visitor experience and ensure exhibits are more aligned with audience interests. The app in question offers personalized artwork recommendations to users based on their preferences. By analyzing user engagement—such as which recommended styles, movements, or artists they interact with most—museums can gain valuable insights into the types of artworks that resonate with their audience. This information can then be used to guide decisions about future exhibits, ensuring they reflect the public’s evolving tastes and interests.
+
+![imagen](https://github.com/user-attachments/assets/ec7d47c0-bd00-43ec-813d-a9aa7322ca18)
+
+
+
 
 ## Implemented BQ Sprint 4
 
