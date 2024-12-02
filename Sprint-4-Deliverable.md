@@ -1008,8 +1008,344 @@ _Implemented by David Santiago Vargas_
 
 ![image](https://github.com/user-attachments/assets/d992cd35-9907-4a86-83d6-b5b283d5b8ac)
 
+## Eventual connectivity strategies
 
-# Sprint 3 Contributions
+## Scenario 1: Offline LogIn Attempt (Flutter)
+
+  _Designed by: David Santiago Vargas Prada_
+
+  - **ID:** 1
+  
+  - **Event description:** The user is attempting to log in by entering their email and password, but the request fails due to a lack of internet connectivity.
+
+  - **System response:** Disable the "Log In" button and display an informative message to the user indicating that an internet connection is required to log in. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
+
+## Scenario 2: Offline Account Creation Attempt (Flutter)
+
+  _Designed by: David Santiago Vargas Prada_
+
+  - **ID:** 2
+  
+  - **Event description:** The user is attempting to create a new account by filling out the registration form, but the request fails due to lack of internet connectivity.
+
+  - **System response:** Disable the "Create Account" button and display an informative message to the user, explaining that an internet connection is necessary to complete the registration process. Suggest they reconnect and retry once they have an active connection.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA.
+
+  - **Stored data type:** NA.
+
+  - **Additional notes:** Display a clear message indicating that registration can only be completed online. Once connectivity is restored, allow the user to proceed with account creation by re-enabling the "Create Account" button.
+
+## Scenario 3: Offline Access to Favorites List (Flutter)
+
+  _Designed by: David Santiago Vargas Prada_
+
+  - **ID:** 3
+  
+  - **Event description:** The user can access the favorites list at any time, regardless of the app's connection status. When offline, the favorites list is still displayed as it is stored locally. However, if the user attempts to view detailed information about an artwork or remove an item from the list, the interface will notify them that these actions cannot be performed without an internet connection.
+
+  - **System response:** Display the favorites list using data and images stored locally. If the user tries to access detailed information about an artwork or delete an item from the list while offline, show a clear message indicating that an internet connection is required for these actions.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #4 Lost Content,  #7 Unavailable functionality after connection recovery, #8 Unclear Behavior.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** Local Database and File Storage.
+
+  - **Stored data type:** Artwork details (titles, description, image) in the local database and artwork images as local files to ensure offline access to visuals.
+
+  - **Additional notes:** This approach allows users to view their favorites list and artwork images offline, improving the user experience. The system will automatically notify the user if an internet connection is required for any additional actions like viewing details or deleting an item.
+
+## Scenario 4: Offline Access to Museums List with Connectivity Monitoring (Flutter)
+
+**Designed by:** Juan Camilo Neira Campos
+
+**ID:** 4
+
+**Event description:** The user opens the `MuseumsView` while offline. The list of museums does not load, and a message “No internet connection. Waiting for connection...” is displayed. When the internet connection is restored, the app fetches and displays the list of museums automatically, showing a green confirmation message, "Connection restored." If the connection is lost again while viewing the list, the user can still see the museums but cannot click on them.
+
+**System response:** 
+- **Without internet**: Display “No internet connection. Waiting for connection…” and disable interactions.
+- **When connection is restored**:
+  - Automatically fetch and display the list of museums.
+  - Show a green message, "Connection restored."
+  - Enable clicking on museums once data is loaded.
+- **If connection is lost again** while data is displayed: Museums remain visible, but clicking is disabled.
+
+**Possible Anti-patterns:** 
+- #3 Non-Informative Message.
+- #4 Lost Content.
+- #7 Unavailable functionality after connection recovery.
+
+**Caching and retrieving strategy:** Network Only.
+
+**Storage type:** NA.
+
+**Stored data type:** NA.
+
+**Additional notes:** This setup dynamically manages the display and interactivity of the list based on connection status, enhancing the user experience with clear visual feedback and functionality control.
+
+## Scenario 5: Offline Access to Artists List with Connectivity Monitoring (Flutter)
+
+**Designed by:** Juan Camilo Neira Campos
+
+**ID:** 5
+
+**Event description:** The user opens the `ArtistsView` without an internet connection. A message displays “No internet connection. Waiting for connection…”. Upon reconnection, the app automatically fetches and displays the list of artists, enabling interactivity and showing a green message, "Connection restored." If the connection is lost again while viewing the list, artists remain visible, but clicking on any artist is disabled.
+
+**System response:** 
+- **Without internet**: Display “No internet connection. Waiting for connection…” and disable artist interactivity.
+- **When connection is restored**:
+  - Automatically fetch and display the list of artists.
+  - Show a green message, "Connection restored."
+  - Enable clicking on artist entries once data is loaded.
+- **If connection is lost again** while viewing the list: Artists remain displayed, but clicking is disabled.
+
+**Possible Anti-patterns:** 
+- #3 Non-Informative Message.
+- #4 Lost Content.
+- #7 Unavailable functionality after connection recovery.
+
+**Caching and retrieving strategy:** Network Only.
+
+**Storage type:** NA.
+
+**Stored data type:** NA.
+
+**Additional notes:** This approach ensures that users receive dynamic feedback on connectivity status, allowing them to view available content and restoring interactivity seamlessly upon reconnection. The app remains intuitive by re-enabling functionality automatically when online.
+
+## Scenario 6: Offline Access to Trending View with Connectivity Monitoring (Flutter)
+
+**Designed by:** Juan Camilo Neira Campos
+
+**ID:** 6
+
+**Event description:** The user opens the `TrendingView` without an internet connection. The `Spotlight` section displays previously cached artworks from local storage (`Hive.box`), allowing users to see basic details even offline. However, clicking on an artwork is disabled until the connection is restored. The `Based on your favorites` section does not display any data and shows a message “No internet connection. Waiting for connection…”. Upon reconnection, the system automatically fetches updated recommendations and enables interactivity.
+
+**System response:** 
+- **Spotlight section**:
+  - **Without internet**: Display cached artworks from local storage.
+  - **When connection is restored**:
+    - Fetch updated artworks and enable interaction.
+    - Show a green message, "Connection restored."
+  - **If connection is lost again**: Previously loaded artworks remain visible, but clicking on any artwork is disabled.
+- **Based on your favorites section**:
+  - **Without internet**: Display “No internet connection. Waiting for connection…” and disable interactions.
+  - **When connection is restored**:
+    - Automatically fetch recommendations based on user favorites.
+    - Show a green message, "Connection restored."
+    - Enable interaction once data is loaded.
+  - **If connection is lost again**: Recommendations remain visible but interaction is disabled.
+
+**Possible Anti-patterns:** 
+- #3 Non-Informative Message.
+- #4 Lost Content.
+- #7 Unavailable functionality after connection recovery.
+
+**Caching and retrieving strategy:**
+- **Spotlight section**: Cache artwork data in local storage using `Hive.box` for offline access.
+- **Based on your favorites section**: Network Only; requires internet for real-time recommendations.
+
+**Storage type:** Local Database (Hive) for `Spotlight`; NA for `Based on your favorites`.
+
+**Stored data type:** 
+- **Spotlight section**: Artwork details (title, description, image) in local storage for offline access.
+- **Based on your favorites section**: Data fetched in real-time from network.
+
+**Additional notes:** This setup ensures the `Spotlight` section remains available offline, providing a consistent user experience. For the `Based on your favorites` section, clear messaging guides the user regarding the connectivity requirements for access. The system automatically updates both sections and re-enables interactivity when the connection is restored.
+
+## Scenario 7: Offline Map Access Attempt (Flutter)
+
+**Designed by:** Daniel Villar
+
+**ID:** 7
+
+**Event description:** The user opens the Map View to see their current location and nearby museums, but the request fails due to a lack of internet connectivity.
+
+**System response:** 
+Display an informative message indicating that an internet connection is required to load the map and nearby museums. The message should instruct the user to check their connection and retry once connectivity is restored. The map and museum data will remain hidden until a connection is detected.
+
+**Possible Anti-patterns:** 
+- #3 Non-Informative Message: Ensure the message clearly explains the need for internet connectivity to access map features.
+- #7 Unavailable Functionality after Connection Recovery: Re-enable map loading and museum fetching as soon as connectivity is restored.
+
+
+**Caching and retrieving strategy:** Network Only. No map or museum data is loaded without an active connection, and no cached data is displayed.
+
+**Storage type:** NA
+
+**Stored data type:** NA
+
+**Additional notes:** A connectivity listener is in place to monitor when the connection is restored. Once detected, the map view automatically attempts to retrieve the user’s location and nearby museum data without requiring further user action
+
+
+
+## Scenario 8: Offline Camera Access Attempt (Flutter)
+
+**Designed by:** Daniel Villar
+
+**ID:** 8
+
+**Event description:** The camera view is disabled if there is no internet connection. If connectivity is absent, the camera does not activate, and a message appears indicating that an internet connection is required to scan QR codes.
+
+**System response:** 
+Display a connection error message and do not activate the camera to prevent unsuccessful QR readings without internet.
+
+**Possible Anti-patterns:** 
+- #3 Non-Informative Message: Alert the user with a clear message that the scanning feature requires an internet connection.
+- #4 Lost Content: The scan attempt is omitted if there is no connection.
+- #7 Unavailable Functionality after Connection Recovery: The system will automatically refresh the view when the connection is restored.
+- #8 Unclear Behavior: Provide a clear message about the connection requirement.
+
+
+**Caching and retrieving strategy:** Network Only.
+
+**Storage type:** None for this view (no offline access for QR scanning).
+
+**Stored data type:** None; only the camera and connection status message are displayed.
+
+**Additional notes:** This approach ensures an error-free experience with no failed scan attempts, enhancing the user experience when offline.
+
+
+## Scenario 9: Home Attempt to Access Search Bar (Flutter)
+
+**Designed by:** Daniel Villar
+
+**ID:** 9
+
+**Event description:** When the user is on the home page and there's no internet connection, the search bar button is disabled, and a message appears notifying the user that there is no connection.
+
+**System response:** 
+The system detects the absence of an internet connection and automatically disables the search bar button. A pop-up is displayed when the user press the search bar button, informing the user that the connection is unavailable.
+
+**Possible Anti-patterns:** 
+- Error Obsession: Focusing too much on error handling without clear benefits to the user.
+- Greedy Catching: Handling all network-related exceptions in a way that may create redundant checks, rather than allowing the app to manage network states naturally.
+- Ignoring Feedback: If the message is too subtle, the user might not notice it and try to interact with the search button multiple times.
+
+**Caching and retrieving strategy:** Network Only.
+
+**Storage type:** None.
+
+**Stored data type:** None.
+
+**Additional notes:** This approach ensures that users are immediately aware of the connectivity issue, reducing frustration by clearly indicating why the search function is unavailable. This proactive handling of connectivity helps improve user experience by minimizing unproductive interactions.
+
+
+## Scenario 10: Search Bar View Protected (Flutter)
+
+**Designed by:** Daniel Villar
+
+**ID:** 10
+
+**Event description:** In the Search Bar view, a message appears notifying the user that an internet connection is required, and all functionalities in the view are disabled. If the connection is restored, all functionalities are re-enabled automatically.
+
+**System response:** 
+The system detects the lack of an internet connection, displays a message indicating that internet access is required, and disables all interactive elements on the page. Once the connection is re-established, the message disappears, and all functionalities are restored without needing further user interaction.
+
+**Possible Anti-patterns:** 
+- Greedy Catching: Overly broad handling of connection-related issues, which could prevent functionalities from being restored seamlessly.
+- Error Obsession: Focusing excessively on notifying the user about the lack of connection might detract from the overall user experience if not handled subtly.
+- Feedback Ignorance: If the reconnection message is not prominent enough, users might remain unaware that functionalities are restored.
+
+**Caching and retrieving strategy:** Network Only.
+
+**Storage type:** None for this view (no offline access for QR scanning).
+
+**Stored data type:** None; only the camera and connection status message are displayed.
+
+**Additional notes:** This approach provides a clear and immediate indication of connectivity requirements, minimizing user frustration. By restoring functionalities automatically when internet access is regained, the system maintains a seamless experience, allowing users to resume their tasks without manual intervention.
+
+  _Designed by: Santiago Najar, Dionny Cardenas y Sebastian Guerrero
+
+We collaboratively developed several strategies to enhance our project's functionality. Santiago Najar was responsible for creating the composables, which are crucial for building the user interface components of our application. Dionny took on the task of implementing a broadcaster. This component continuously monitors the internet connectivity status, providing real-time updates to the rest of the system. Meanwhile, Sebastian focused on developing a crucial function that checks whether the cellphone is connected to the internet. This function returns a boolean value, serving as a fundamental checkpoint for enabling or disabling certain features in the app depending on the availability of an internet connection. Together, these elements contribute significantly to the robustness and user experience of our application.
+
+## Scenario 11: Offline LogIn Attempt (Kotlin)
+  - **ID:** 11
+  
+  - **Event description:** The user is attempting to log in by entering their email and password, but the request fails due to a lack of internet connectivity.
+
+  - **System response:** Disable the "Log In" view and display an informative message to the user indicating that an internet connection is required to log in. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
+
+## Scenario 12: Offline Artist List (Kotlin)
+  - **ID:** 12
+  
+  - **Event description:** The user is attempting to see the artist list.
+
+  - **System response:** Disable the "Artist List" view and display an informative message to the user indicating that an internet connection is required. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
+
+## Scenario 13: Offline Map Attempt (Kotlin)
+  - **ID:** 13
+  
+  - **Event description:** The user is attempting to see the museums that are close, but the connection is unavailable.
+
+  - **System response:** Disable the "Map" view and display an informative message to the user indicating that an internet connection is required. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
+
+## Scenario 14: Offline Museums List Attempt (Kotlin)
+  - **ID:** 14
+  
+  - **Event description:** The user is attempting to see the museums list but connectivity is lost.
+
+  - **System response:** Disable the "Museums List" view and display an informative message to the user indicating that an internet connection is required. Prompt the user to check their connection and retry once connectivity is restored.
+
+  - **Possible Anti-patterns:** #3 Non-Informative Message, #7 Unavailable functionality after connection recovery.
+
+  - **Caching and retrieving strategy:** Network Only.
+
+  - **Storage type:** NA
+
+  - **Stored data type:** NA
+
+  - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
+
+
+
+
+# Sprint 4 Contributions
 
 ## Flutter
 
