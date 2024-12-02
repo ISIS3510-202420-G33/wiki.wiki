@@ -991,7 +991,7 @@ Context: Currently, this question is classified as Type 4 because the insights g
 
 _Implemented by Sebastian Guerrero_
 
-![image](https://github.com/user-attachments/assets/147705fc-2b70-4622-aca9-566d4c4cdb28)
+![image](https://github.com/user-attachments/assets/182aed6b-793a-44c2-bb12-1025fd9a545a)
 
 **Context:** This question helps identify the least utilized features within the app, providing developers with insights into functionalities that may require optimization, better user onboarding, or potential removal. Understanding the low usage of certain features can help identify areas where users might face barriers or lack awareness of functionality, allowing the team to either improve usability or reallocate resources to more impactful features. This analysis provides a data-driven approach to evaluating the app's feature set and ensuring development efforts align with user needs and business goals. This is a type 3 question because it examines usage patterns to inform decisions about resource optimization and feature prioritization based on user behavior.
 
