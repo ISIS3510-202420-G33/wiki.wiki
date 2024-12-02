@@ -732,6 +732,15 @@ https://github.com/user-attachments/assets/59eb1fcd-d2b8-43b8-82c9-5b269a8d3ec5
 **Context:** This question helps assess the popularity and relevance of the map view within the application. By analyzing usage patterns, developers can gain insights into how often users rely on this feature to locate museums or explore nearby places. This data is crucial for prioritizing future enhancements, such as optimizing performance, improving user interaction, or adding features like more detailed map layers or custom markers to better serve user needs.
 
 
+**Question:** Which three core functionalities are being used, on average, the least in the last month?
+
+_Implemented by Sebastian Guerrero_
+
+![image](https://github.com/user-attachments/assets/147705fc-2b70-4622-aca9-566d4c4cdb28)
+
+**Context:** This question helps identify the least utilized features within the app, providing developers with insights into functionalities that may require optimization, better user onboarding, or potential removal. Understanding the low usage of certain features can help identify areas where users might face barriers or lack awareness of functionality, allowing the team to either improve usability or reallocate resources to more impactful features. This analysis provides a data-driven approach to evaluating the app's feature set and ensuring development efforts align with user needs and business goals. This is a type 3 question because it examines usage patterns to inform decisions about resource optimization and feature prioritization based on user behavior.
+
+
 
 **Question:** How frequently has the scan QR code functionality been used over time?
 
