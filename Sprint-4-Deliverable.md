@@ -12,7 +12,7 @@
 
 - [Profiling Scenarios (Kotlin)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#profiling-scenarios-kotlin)
     - [Scenario 1 - Opening the app main menu](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#scenario-1--opening-the-app-main-menu)
-    - [Scenario 2 - Liked Artworks]()
+    - [Scenario 2 - Artworks]()
 - Implemented Features
     - [Implemented Features Sprint 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-features-in-sprint-2)
     - [Implemented Features Sprint 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-features-in-sprint-3)
@@ -724,6 +724,14 @@ The provided memory profiling screenshot highlights the excellent performance an
 - Efficient use of components, modifiers, and layouts ensures that the app avoids excessive memory allocation during interactions, such as navigating screens or interacting with UI elements like the carousel.
 
 The graph demonstrates that the app is highly optimized, with stable memory usage, no garbage collection interruptions, and efficient memory allocation across categories. This indicates that the app can provide a smooth and responsive user experience without performance degradation or unnecessary memory consumption.
+
+
+## Scenario 2 - Artworks
+
+### Overdrawing
+
+
+
 
 ## Implemented Features in Sprint 2
 
