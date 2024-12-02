@@ -12,7 +12,7 @@
 
 - [Profiling Scenarios (Kotlin)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#profiling-scenarios-kotlin)
     - [Scenario 1 - Opening the app main menu](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#scenario-1--opening-the-app-main-menu)
-    - [Scenario 2 - Artworks]()
+    - [Scenario 2 - Artworks](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#scenario-2---artworks)
 - Implemented Features
     - [Implemented Features Sprint 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-features-in-sprint-2)
     - [Implemented Features Sprint 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-features-in-sprint-3)
@@ -728,8 +728,12 @@ The graph demonstrates that the app is highly optimized, with stable memory usag
 
 ## Scenario 2 - Artworks
 
-### Overdrawing
+1. Overdrawing
 
+
+2. Caching Structure 
+
+3. Unused Imports 
 
 
 
