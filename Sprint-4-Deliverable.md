@@ -1226,8 +1226,8 @@ Display a connection error message and do not activate the camera to prevent uns
 We collaboratively developed several strategies to enhance our project's functionality. Santiago Najar was responsible for creating the composables, which are crucial for building the user interface components of our application. Dionny took on the task of implementing a broadcaster. This component continuously monitors the internet connectivity status, providing real-time updates to the rest of the system. Meanwhile, Sebastian focused on developing a crucial function that checks whether the cellphone is connected to the internet. This function returns a boolean value, serving as a fundamental checkpoint for enabling or disabling certain features in the app depending on the availability of an internet connection. Together, these elements contribute significantly to the robustness and user experience of our application.
 
 
-## Scenario 11: Offline Museums List Attempt (Kotlin)
-  - **ID:** 11
+## Scenario 9: Offline Museums List Attempt (Kotlin)
+  - **ID:** 9
   
   - **Event description:** The user is attempting to see the museums list but connectivity is lost.
 
@@ -1244,8 +1244,8 @@ We collaboratively developed several strategies to enhance our project's functio
   - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
 
 
-## Scenario 12: Offline Artist List (Kotlin)
-  - **ID:** 12
+## Scenario 10: Offline Artist List (Kotlin)
+  - **ID:** 10
   
   - **Event description:** The user is attempting to see the artist list.
 
@@ -1261,8 +1261,8 @@ We collaboratively developed several strategies to enhance our project's functio
 
   - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
 
-## Scenario 13: Offline Map Attempt (Kotlin)
-  - **ID:** 13
+## Scenario 11: Offline Map Attempt (Kotlin)
+  - **ID:** 11
   
   - **Event description:** The user is attempting to see the museums that are close, but the connection is unavailable.
 
