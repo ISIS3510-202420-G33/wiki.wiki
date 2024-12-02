@@ -16,7 +16,7 @@
 - Implemented Features
     - [Implemented Features Sprint 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-features-in-sprint-2)
     - [Implemented Features Sprint 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-features-in-sprint-3)
-    - [Implemented Features Sprint 4]()
+    - [Implemented Features Sprint 4](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-features-in-sprint-4)
 - Implemented BQ
     - [BQ Sprint 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-bq-sprint-2)
     - [BQ Sprint 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-bq-sprint-3)
@@ -829,6 +829,8 @@ https://github.com/user-attachments/assets/39b002e4-45bf-4030-855d-29ae7fcca28a
 
 ## Implemented Features in Sprint 3
 
+### Kotlin
+
 ### Flutter
 
 #### Search Bar
@@ -837,6 +839,15 @@ https://github.com/user-attachments/assets/29bbb247-076d-4da8-88e7-e6470b6d8528
 
 
 ## Implemented Features in Sprint 4
+
+### Kotlin
+
+#### Search Bar 
+
+https://github.com/user-attachments/assets/21c9ddad-8cca-442e-a958-57c87cc3416e
+
+#### Forum and Comments in Artwork
+
 ### Flutter
 
 #### Artists View
