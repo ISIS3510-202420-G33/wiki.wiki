@@ -6,6 +6,12 @@
    - [Revenue Model](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#revenue-model)
    - [ArtLens Value Proposition](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#artLens-value-proposition)
 - [Profiling Scenarios (Flutter)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#profiling-scenarios-flutter)
+   - [Scenario 1- Create an account](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#scenario-1--create-and-account)
+      - [Overdrawing Analysis](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#overdrawing-analysis)
+      - [GPU Rendering Analysis (before Micro-Optimization)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#gpu-rendering-analysis (before-micro-optimization))
+
+
+
 
 
 # Value Proposition for ArtLens
@@ -63,7 +69,7 @@ ArtLens enhances the traditional museum experience by combining accessibility, p
 By bridging the gap between traditional museum experiences and modern technology, ArtLens redefines how people interact with art, creating meaningful and lasting connections for audiences and institutions alike.
 
 # Profiling Scenarios (Flutter)
-## Scenario 1- Create and account 
+## Scenario 1- Create an account 
 We selected the "Create an Account" scenario as a critical profiling scenario because it is a mandatory step for all users to access the app. Optimizing this flow ensures a smooth user experience from the start. Additionally, it allows us to analyze and improve key aspects such as GPU rendering, overdrawing, and memory management to ensure the process is efficient and performs well across all devices.
 ### Overdrawing Analysis
 
