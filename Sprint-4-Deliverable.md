@@ -1343,6 +1343,163 @@ We collaboratively developed several strategies to enhance our project's functio
   - **Additional notes:** The system detects when the connection is restored and automatically re-enables it.
 
 
+# Local Storage Strategies
+
+## Flutter
+
+We implemented a robust local storage strategy to enhance the offline experience, using **SharedPreferences**, **Hive**, and **local file storage** to manage essential data, images, and user preferences. This setup allows users to access critical features and content even without an internet connection.
+
+### Key Components of Our Local Storage Strategy
+
+1. **User Preferences with SharedPreferences**  
+   We utilize **SharedPreferences** to store lightweight user data, such as the `userId`, which helps identify the current user. By saving this data locally, we eliminate the need for users to repeatedly log in, providing a faster and more seamless experience each time the app is opened.
+
+2. **Artwork Data and Favorites with Hive**  
+   - **Spotlight Artworks**: Using a dedicated **Hive box** (`spotlightArtworks`), we store a selection of spotlight artworks locally, allowing users to view spotlighted artwork even when offline in key views.
+  
+   - **Favorites**: The **favoritesArtworks** Hive box stores the user’s favorite artworks, enabling the app to display favorites offline. This approach enhances user engagement by keeping these personal selections accessible at any time.
+
+3. **Metadata and Last Update Tracking with Hive**  
+   The **metadata** Hive box stores important metadata, including the last refresh date of specific datasets. This allows the app to determine whether the locally stored data is still valid or needs refreshing upon reconnection, balancing data freshness with efficient storage use.
+
+4. **Image Files with Local Storage**  
+   To provide a complete offline experience, **images for spotlight artworks and favorites are stored as local files**. This setup enables the app to display artwork visuals without relying on remote sources, offering a quick and reliable display of artwork images even without internet connectivity.
+
+### Benefits of Our Strategy
+
+- **Enhanced User Convenience**: SharedPreferences stores user IDs for smoother logins and faster access to personalized features.
+- **Reliable Offline Access**: By caching artwork data in Hive and storing images as local files, the app ensures that essential content and visuals are available offline, allowing users to interact with key content seamlessly.
+- **Optimized Data Freshness and Consistency**: Metadata tracking enables efficient content updates, only refreshing data when necessary.
+
+By combining **SharedPreferences** for user data, **Hive** for structured data storage, and **local file storage** for images, we create a user-friendly, resilient app that performs well both online and offline. This hybrid approach supports essential functionalities, allowing users to engage with the app's core features reliably and efficiently.
+
+
+
+# Multi-threading Strategies
+
+## Flutter
+
+Our architecture in Flutter primarily relies on promises, implemented with asynchronous `Future` operations, to make various requests to the backend. However, since heavier tasks like downloading images locally can cause UI performance issues, we use an **isolate strategy** for these tasks. This approach ensures that the main UI thread is not blocked by tasks unrelated to immediate user interactions, thereby maintaining a smooth and responsive experience. By handling these heavier operations in isolates, we effectively separate intensive processes from the user interface, enhancing overall app performance.
+
+### Local Image Downloads with Isolates
+
+To manage local image downloads efficiently, we also leverage isolates for these processes. Since downloading images can be time-consuming, running it on a separate isolate prevents delays or interruptions in the user interface. By isolating this background task, we ensure it does not interfere with immediate user interactions, as the download process does not directly impact user input or feedback.
+
+### Managed Future for Connectivity Notifications
+
+In the QR scanning feature, we implemented a managed `Future` with a 3-second delay for the "no internet connection" message. Without this delay, the message would display repeatedly for each scan attempt, potentially disrupting the user experience. By using `Future.delayed(Duration(seconds: 3))`, we control the frequency of this notification, allowing it to reappear only after a 3-second interval if connectivity is still unavailable.
+
+### Simple Asynchronous Operations with Future
+
+For simpler asynchronous needs, such as checking initial connectivity status and listening for connectivity changes, we use a standard `Future`. For example, in the `_checkConnectivity` method, `Future` is used to await the result of the connectivity check before updating the UI. This straightforward approach enables seamless handling of network status changes without blocking other interactions, further enhancing app reliability.
+
+### API Calls with Isolates
+
+Additionally, an isolate is used to handle POST requests. This allows API calls to execute on a separate thread, preventing the user interface from freezing during slow network operations. By employing `compute` to invoke a method that performs the POST request, we ensure that the application remains responsive even during prolonged network wait times.
+
+
+## Kotlin
+
+
+We employed various multithreading methods in our application to improve performance and user experience by efficiently managing background tasks and UI updates.
+
+### Scenario 1: MuseumDetail (Kotlin)
+Design by Sebastian Guerrero
+
+  - **ID:** 1
+
+  - **Event Description:** The user requests details about an museums. The application needs to retrieve this data from external services while concurrently preparing the UI to display this information.
+
+  - **System Response:** The system utilizes Kotlin's coroutines with dispatchers for input/output operations, allowing data retrieval on a secondary thread. Simultaneously, the UI is being prepared on the main thread. Once the data is available, it is seamlessly integrated into the UI.
+
+  - **Benefits:** This approach enhances the user experience by loading data in the background, making the process seem instantaneous and smooth.
+
+### Scenario 2: Recommendations (Kotlin)
+Design by Dionny Cardenas
+
+  - **ID:** 2
+
+  - **Event Description:** The user seeks recommendations, which triggers the app to fetch data using a backend service. During this process, the UI for the recommendations list is also being prepared.
+
+  - **System Response:** Dionny implemented an advanced multithreading approach using Kotlin's coroutines. By switching from LiveData to MutableLiveData, the application can now handle variable updates dynamically, essential for writing data within coroutines. This mutable nature is crucial as the data initially starts as null and is later fetched asynchronously using the .IO dispatcher. Once the data is retrieved, it is posted to the main thread by updating the MutableLiveData, ensuring the UI can reactively display the updated recommendations.
+
+  - **Additional** Implementation Details: Dionny also incorporated the suspend keyword in our services, enhancing the efficiency of our coroutine execution by allowing them to pause and resume without blocking the main thread.
+
+  - **Benefits:** The integration of MutableLiveData and the use of suspend functions in our services significantly improve the responsiveness and reliability of our application, ensuring data is handled efficiently in a multithreaded environment.
+
+### Scenario 3: Artist View (Kotlin)
+Design by Santiago Najar
+
+  - **ID:** 3
+
+  - **Event Description:** The user seeks artist detail, which triggers the app to fetch data using a backend service. During this process, the UI for the recommendations list is also being prepared.
+
+  - **System Response:** The system utilizes Kotlin's coroutines with dispatchers for input/output operations, allowing data retrieval on a secondary thread. Simultaneously, the UI is being prepared on the main thread. Once the data is available, it is seamlessly integrated into the UI.
+
+
+  - **Benefits:** This approach enhances the user experience by loading data in the background, making the process seem instantaneous and smooth.
+
+# Caching Strategies 
+
+## Flutter
+
+To further enhance the performance and efficiency of our application, we implemented a caching strategy that reduces redundant network calls to our backend (Django). By caching certain types of data locally, we ensure that users experience faster load times and reduced data usage, especially for frequently accessed content.
+
+There are some key components in our strategy:
+
+1. **Cache Manager with DefaultCacheManager**  
+   We use **DefaultCacheManager** from the `flutter_cache_manager` package to cache data for **artist**, **museum**, and **artwork** entities. By caching this data locally, we avoid making repeated requests to our Django backend for the same information, which optimizes app performance and improves the user experience.
+
+   - **Artist Data**: When artist data is fetched from the backend, it is cached using `_cacheManager`, allowing the app to retrieve artist information quickly from the cache during subsequent visits instead of making new network requests.
+   - **Museum Data**: Museum details are also stored in the cache, so users can browse museum information offline or with reduced load times when revisiting.
+   - **Artwork Data**: Artwork details, including images and descriptions, are cached. This approach reduces the load on the backend and ensures that users can access artwork data without delay, even if they frequently revisit certain artworks.
+
+2. **Reduced Backend Dependency**  
+   With caching in place, our app does not need to call the Django backend every time for artist, museum, and artwork data. This significantly reduces network dependency, enabling faster data retrieval and a more responsive app experience, especially in scenarios where network conditions are unreliable.
+
+3. **Efficient Data Management and Offline Access**  
+   Cached data allows users to continue accessing previously loaded content offline or in low-connectivity situations. By retaining information on artists, museums, and artworks locally, we provide continuity of experience for users, enabling them to explore core features without constantly requiring internet access.
+
+There are some benefits in our strategy:
+- **Improved Load Times**: By retrieving data from the cache, users experience faster load times, especially when revisiting frequently accessed content.
+- **Reduced Network Load**: The app reduces the number of requests sent to the backend, decreasing network usage and improving performance in both the app and server.
+- **Seamless Offline Experience**: Cached data provides an offline fallback, allowing users to continue browsing stored content even when connectivity is limited or unavailable.
+
+By leveraging **DefaultCacheManager** for caching artist, museum, and artwork data, we optimize our app’s performance, reduce redundant network calls, and create a more consistent experience for users. This caching approach ensures that the app remains responsive and user-friendly while minimizing dependency on constant connectivity.
+
+## Kotlin
+
+
+## Scenario 1: Images (Kotlin)
+Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
+
+  - **ID:** 1
+
+  - **Event Description:** As users navigate through the app or search within it, they encounter various sections where images are displayed. Managing these images efficiently is crucial for performance.
+
+  - **System Response:** Se utilizó coil para manejar TODAS las fotos que se obtienen en la aplicación en todas
+las screen. Se utilizó RememberAsync que guarda las fotos en caché durante la sesión.
+
+  - **Additional** The team implemented Coil, a Kotlin-based image loading library, to handle image retrieval and caching across all screens of the application. To optimize memory usage and speed up image display, RememberAsync is used to cache the images during the session. This function memorizes the images once loaded, preventing repeated downloads and reducing latency.
+
+
+  - **Benefits:** The primary benefit of using Coil combined with RememberAsync is significantly faster navigation and improved app responsiveness. Users experience quicker load times for images, smoother transitions between screens, and reduced data usage, which is particularly beneficial for those on limited data plans or slower network connections. This caching strategy enhances the overall user experience by providing a seamless visual experience without delays in image loading.
+
+## Scenario 2: Details (Kotlin)
+Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
+
+  - **ID:** 2
+
+  - **Event Description:** To enhance user experience and decrease loading times, the app implements caching strategies for detail views of artists, artworks, and museums. When a user revisits a detail page they have previously accessed, the app retrieves the information from cache.
+
+  - **System Response:** Upon the user’s first visit to a detail page, the app triggers an API call to fetch the required information. For any subsequent visits to the same detail page, the app retrieves the data from a cache maintained during the session. This prevents unnecessary network calls and leverages locally stored data to deliver content quickly.
+
+  - **Additional** The caching mechanism is supported by a session-based strategy where data is stored in memory. This temporary cache holds detail information that users access during their session, ensuring that returning to a previously visited detail page does not require a repeat of the initial data retrieval process. The cache is structured to recognize user requests for the same content within a session and serves data directly from memory.
+
+
+  - **Benefits:** The primary advantage of implementing this caching approach is significantly improved loading times for returning to detail pages. This results in a smoother, more efficient navigation experience for the user, reduces server load, and minimizes data usage, which is particularly advantageous for users with limited bandwidth. Additionally, this strategy conserves resources on the device and enhances the overall performance of the app.
+
+
 
 
 # Sprint 4 Contributions
