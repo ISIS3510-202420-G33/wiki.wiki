@@ -1311,16 +1311,6 @@ By combining **Hive** for structured data storage, and **local file storage** fo
 
 ## Flutter
 
-Our architecture in Flutter primarily relies on promises, implemented with asynchronous `Future` operations, to make various requests to the backend. However, since heavier tasks like downloading images locally can cause UI performance issues, we use an **isolate strategy** for these tasks. This approach ensures that the main UI thread is not blocked by tasks unrelated to immediate user interactions, thereby maintaining a smooth and responsive experience. By handling these heavier operations in isolates, we effectively separate intensive processes from the user interface, enhancing overall app performance.
-
-### Local Image Downloads with Isolates
-
-To manage local image downloads efficiently, we also leverage isolates for these processes. Since downloading images can be time-consuming, running it on a separate isolate prevents delays or interruptions in the user interface. By isolating this background task, we ensure it does not interfere with immediate user interactions, as the download process does not directly impact user input or feedback.
-
-### Managed Future for Connectivity Notifications
-
-In the QR scanning feature, we implemented a managed `Future` with a 3-second delay for the "no internet connection" message. Without this delay, the message would display repeatedly for each scan attempt, potentially disrupting the user experience. By using `Future.delayed(Duration(seconds: 3))`, we control the frequency of this notification, allowing it to reappear only after a 3-second interval if connectivity is still unavailable.
-
 ### Simple Asynchronous Operations with Future
 
 For simpler asynchronous needs, such as checking initial connectivity status and listening for connectivity changes, we use a standard `Future`. For example, in the `_checkConnectivity` method, `Future` is used to await the result of the connectivity check before updating the UI. This straightforward approach enables seamless handling of network status changes without blocking other interactions, further enhancing app reliability.
@@ -1335,21 +1325,10 @@ Additionally, an isolate is used to handle POST requests. This allows API calls 
 
 We employed various multithreading methods in our application to improve performance and user experience by efficiently managing background tasks and UI updates.
 
-### Scenario 1: MuseumDetail (Kotlin)
-Design by Sebastian Guerrero
-
-  - **ID:** 1
-
-  - **Event Description:** The user requests details about an museums. The application needs to retrieve this data from external services while concurrently preparing the UI to display this information.
-
-  - **System Response:** The system utilizes Kotlin's coroutines with dispatchers for input/output operations, allowing data retrieval on a secondary thread. Simultaneously, the UI is being prepared on the main thread. Once the data is available, it is seamlessly integrated into the UI.
-
-  - **Benefits:** This approach enhances the user experience by loading data in the background, making the process seem instantaneous and smooth.
-
-### Scenario 2: Recommendations (Kotlin)
+### Scenario 1: Recommendations (Kotlin)
 Design by Dionny Cardenas
 
-  - **ID:** 2
+  - **ID:** 1
 
   - **Event Description:** The user seeks recommendations, which triggers the app to fetch data using a backend service. During this process, the UI for the recommendations list is also being prepared.
 
@@ -1359,10 +1338,10 @@ Design by Dionny Cardenas
 
   - **Benefits:** The integration of MutableLiveData and the use of suspend functions in our services significantly improve the responsiveness and reliability of our application, ensuring data is handled efficiently in a multithreaded environment.
 
-### Scenario 3: Artist View (Kotlin)
+### Scenario 2: Artist View (Kotlin)
 Design by Santiago Najar
 
-  - **ID:** 3
+  - **ID:** 2
 
   - **Event Description:** The user seeks artist detail, which triggers the app to fetch data using a backend service. During this process, the UI for the recommendations list is also being prepared.
 
@@ -1386,41 +1365,13 @@ There are some key components in our strategy:
    - **Museum Data**: Museum details are also stored in the cache, so users can browse museum information offline or with reduced load times when revisiting.
    - **Artwork Data**: Artwork details, including images and descriptions, are cached. This approach reduces the load on the backend and ensures that users can access artwork data without delay, even if they frequently revisit certain artworks.
 
-2. **Reduced Backend Dependency**  
-   With caching in place, our app does not need to call the Django backend every time for artist, museum, and artwork data. This significantly reduces network dependency, enabling faster data retrieval and a more responsive app experience, especially in scenarios where network conditions are unreliable.
-
-3. **Efficient Data Management and Offline Access**  
-   Cached data allows users to continue accessing previously loaded content offline or in low-connectivity situations. By retaining information on artists, museums, and artworks locally, we provide continuity of experience for users, enabling them to explore core features without constantly requiring internet access.
-
-There are some benefits in our strategy:
-- **Improved Load Times**: By retrieving data from the cache, users experience faster load times, especially when revisiting frequently accessed content.
-- **Reduced Network Load**: The app reduces the number of requests sent to the backend, decreasing network usage and improving performance in both the app and server.
-- **Seamless Offline Experience**: Cached data provides an offline fallback, allowing users to continue browsing stored content even when connectivity is limited or unavailable.
-
-By leveraging **DefaultCacheManager** for caching artist, museum, and artwork data, we optimize our app’s performance, reduce redundant network calls, and create a more consistent experience for users. This caching approach ensures that the app remains responsive and user-friendly while minimizing dependency on constant connectivity.
 
 ## Kotlin
 
-
-## Scenario 1: Images (Kotlin)
+## Scenario 1: Details (Kotlin)
 Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
 
   - **ID:** 1
-
-  - **Event Description:** As users navigate through the app or search within it, they encounter various sections where images are displayed. Managing these images efficiently is crucial for performance.
-
-  - **System Response:** Se utilizó coil para manejar TODAS las fotos que se obtienen en la aplicación en todas
-las screen. Se utilizó RememberAsync que guarda las fotos en caché durante la sesión.
-
-  - **Additional** The team implemented Coil, a Kotlin-based image loading library, to handle image retrieval and caching across all screens of the application. To optimize memory usage and speed up image display, RememberAsync is used to cache the images during the session. This function memorizes the images once loaded, preventing repeated downloads and reducing latency.
-
-
-  - **Benefits:** The primary benefit of using Coil combined with RememberAsync is significantly faster navigation and improved app responsiveness. Users experience quicker load times for images, smoother transitions between screens, and reduced data usage, which is particularly beneficial for those on limited data plans or slower network connections. This caching strategy enhances the overall user experience by providing a seamless visual experience without delays in image loading.
-
-## Scenario 2: Details (Kotlin)
-Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
-
-  - **ID:** 2
 
   - **Event Description:** To enhance user experience and decrease loading times, the app implements caching strategies for detail views of artists, artworks, and museums. When a user revisits a detail page they have previously accessed, the app retrieves the information from cache.
 
@@ -1430,8 +1381,6 @@ Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
 
 
   - **Benefits:** The primary advantage of implementing this caching approach is significantly improved loading times for returning to detail pages. This results in a smoother, more efficient navigation experience for the user, reduces server load, and minimizes data usage, which is particularly advantageous for users with limited bandwidth. Additionally, this strategy conserves resources on the device and enhances the overall performance of the app.
-
-
 
 
 # Sprint 4 Contributions
