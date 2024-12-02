@@ -262,13 +262,7 @@ To manage local image downloads efficiently, we also leverage isolates for these
 
 In the QR scanning feature, we implemented a managed `Future` with a 3-second delay for the "no internet connection" message. Without this delay, the message would display repeatedly for each scan attempt, potentially disrupting the user experience. By using `Future.delayed(Duration(seconds: 3))`, we control the frequency of this notification, allowing it to reappear only after a 3-second interval if connectivity is still unavailable.
 
-### Simple Asynchronous Operations with Future
 
-For simpler asynchronous needs, such as checking initial connectivity status and listening for connectivity changes, we use a standard `Future`. For example, in the `_checkConnectivity` method, `Future` is used to await the result of the connectivity check before updating the UI. This straightforward approach enables seamless handling of network status changes without blocking other interactions, further enhancing app reliability.
-
-### API Calls with Isolates
-
-Additionally, an isolate is used to handle POST requests. This allows API calls to execute on a separate thread, preventing the user interface from freezing during slow network operations. By employing `compute` to invoke a method that performs the POST request, we ensure that the application remains responsive even during prolonged network wait times.
 
 
 ## Kotlin
@@ -287,31 +281,6 @@ Design by Sebastian Guerrero
 
   - **Benefits:** This approach enhances the user experience by loading data in the background, making the process seem instantaneous and smooth.
 
-### Scenario 2: Recommendations (Kotlin)
-Design by Dionny Cardenas
-
-  - **ID:** 2
-
-  - **Event Description:** The user seeks recommendations, which triggers the app to fetch data using a backend service. During this process, the UI for the recommendations list is also being prepared.
-
-  - **System Response:** Dionny implemented an advanced multithreading approach using Kotlin's coroutines. By switching from LiveData to MutableLiveData, the application can now handle variable updates dynamically, essential for writing data within coroutines. This mutable nature is crucial as the data initially starts as null and is later fetched asynchronously using the .IO dispatcher. Once the data is retrieved, it is posted to the main thread by updating the MutableLiveData, ensuring the UI can reactively display the updated recommendations.
-
-  - **Additional** Implementation Details: Dionny also incorporated the suspend keyword in our services, enhancing the efficiency of our coroutine execution by allowing them to pause and resume without blocking the main thread.
-
-  - **Benefits:** The integration of MutableLiveData and the use of suspend functions in our services significantly improve the responsiveness and reliability of our application, ensuring data is handled efficiently in a multithreaded environment.
-
-### Scenario 3: Artist View (Kotlin)
-Design by Santiago Najar
-
-  - **ID:** 3
-
-  - **Event Description:** The user seeks artist detail, which triggers the app to fetch data using a backend service. During this process, the UI for the recommendations list is also being prepared.
-
-  - **System Response:** The system utilizes Kotlin's coroutines with dispatchers for input/output operations, allowing data retrieval on a secondary thread. Simultaneously, the UI is being prepared on the main thread. Once the data is available, it is seamlessly integrated into the UI.
-
-
-  - **Benefits:** This approach enhances the user experience by loading data in the background, making the process seem instantaneous and smooth.
-
 # Caching Strategies 
 
 ## Flutter
@@ -320,17 +289,10 @@ To further enhance the performance and efficiency of our application, we impleme
 
 There are some key components in our strategy:
 
-1. **Cache Manager with DefaultCacheManager**  
-   We use **DefaultCacheManager** from the `flutter_cache_manager` package to cache data for **artist**, **museum**, and **artwork** entities. By caching this data locally, we avoid making repeated requests to our Django backend for the same information, which optimizes app performance and improves the user experience.
-
-   - **Artist Data**: When artist data is fetched from the backend, it is cached using `_cacheManager`, allowing the app to retrieve artist information quickly from the cache during subsequent visits instead of making new network requests.
-   - **Museum Data**: Museum details are also stored in the cache, so users can browse museum information offline or with reduced load times when revisiting.
-   - **Artwork Data**: Artwork details, including images and descriptions, are cached. This approach reduces the load on the backend and ensures that users can access artwork data without delay, even if they frequently revisit certain artworks.
-
-2. **Reduced Backend Dependency**  
+1. **Reduced Backend Dependency**  
    With caching in place, our app does not need to call the Django backend every time for artist, museum, and artwork data. This significantly reduces network dependency, enabling faster data retrieval and a more responsive app experience, especially in scenarios where network conditions are unreliable.
 
-3. **Efficient Data Management and Offline Access**  
+2. **Efficient Data Management and Offline Access**  
    Cached data allows users to continue accessing previously loaded content offline or in low-connectivity situations. By retaining information on artists, museums, and artworks locally, we provide continuity of experience for users, enabling them to explore core features without constantly requiring internet access.
 
 There are some benefits in our strategy:
@@ -358,19 +320,6 @@ las screen. Se utilizó RememberAsync que guarda las fotos en caché durante la 
 
   - **Benefits:** The primary benefit of using Coil combined with RememberAsync is significantly faster navigation and improved app responsiveness. Users experience quicker load times for images, smoother transitions between screens, and reduced data usage, which is particularly beneficial for those on limited data plans or slower network connections. This caching strategy enhances the overall user experience by providing a seamless visual experience without delays in image loading.
 
-## Scenario 2: Details (Kotlin)
-Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
-
-  - **ID:** 2
-
-  - **Event Description:** To enhance user experience and decrease loading times, the app implements caching strategies for detail views of artists, artworks, and museums. When a user revisits a detail page they have previously accessed, the app retrieves the information from cache.
-
-  - **System Response:** Upon the user’s first visit to a detail page, the app triggers an API call to fetch the required information. For any subsequent visits to the same detail page, the app retrieves the data from a cache maintained during the session. This prevents unnecessary network calls and leverages locally stored data to deliver content quickly.
-
-  - **Additional** The caching mechanism is supported by a session-based strategy where data is stored in memory. This temporary cache holds detail information that users access during their session, ensuring that returning to a previously visited detail page does not require a repeat of the initial data retrieval process. The cache is structured to recognize user requests for the same content within a session and serves data directly from memory.
-
-
-  - **Benefits:** The primary advantage of implementing this caching approach is significantly improved loading times for returning to detail pages. This results in a smoother, more efficient navigation experience for the user, reduces server load, and minimizes data usage, which is particularly advantageous for users with limited bandwidth. Additionally, this strategy conserves resources on the device and enhances the overall performance of the app.
 
 
 # Ethics Video
