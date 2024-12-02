@@ -485,6 +485,8 @@ The following analysis evaluates the **Access the Favorites View and See the Det
 
 **LINK:** https://youtu.be/c13ZLA4PDqM?si=wpQT7dGlxA8iBpuz
 
+The app's memory management appears efficient, with lightweight object allocations and regular GC events ensuring that unused objects are promptly cleaned up. Overall, the app demonstrates a solid baseline for memory management, with opportunities to enhance performance through further optimizations in resource-heavy areas like image handling or state updates.
+
 ### Micro-Optimizations Applied
 
 The same micro-optimizations applied in **Scenario 1** were also implemented here because they were performed in shared code blocks, such as the facade, which impact all views of the app. These optimizations ensure consistent performance improvements across different features and functionalities, contributing to an efficient and responsive application overall.
