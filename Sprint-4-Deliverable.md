@@ -696,6 +696,97 @@ The provided memory profiling screenshot highlights the excellent performance an
 
 The graph demonstrates that the app is highly optimized, with stable memory usage, no garbage collection interruptions, and efficient memory allocation across categories. This indicates that the app can provide a smooth and responsive user experience without performance degradation or unnecessary memory consumption.
 
+## Implemented Features in Sprint 2
+
+Implemented mobile app features:
+* Use of at least one sensor in the phone: Scan a QR code.
+* Answer type 2 questions: What are the saved/liked artworks by the user?
+* Are context aware: Which 3 museums are closest to the user's current position?
+* Are considered smart features: Text to speech of the artwork interpretation.
+* Allow users authentication: Log in and register a user.
+* Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
+
+
+## Use of at least one sensor in the phone: Scan a QR code.
+
+### Flutter
+https://github.com/user-attachments/assets/6a169a43-9144-46ea-9f53-3cd8917a6f9b
+
+### Kotlin
+
+https://github.com/user-attachments/assets/f899c2e1-f648-49ac-a871-8b24af0a278f
+
+## Answer type 2 questions: What are the saved/liked artworks by the user?
+
+### Flutter
+
+https://github.com/user-attachments/assets/075949d7-b453-46df-8c0d-7ae4a5360c71
+
+
+### Kotlin
+
+
+https://github.com/user-attachments/assets/f6e1a5de-dff3-4e31-8eaf-d1aa01283af0
+
+
+
+## Are context aware: Which 3 museums are closest to the user's current position?
+In this video, we demonstrate an innovative context-aware feature that allows users to view the three nearest museums based on their current location. As the user's position changes, the app recalculates the distances to nearby museums and updates the display accordingly. This means that if a user moves closer to a previously distant museum, it will appear on the screen, while one of the other museums may drop off the list, ensuring that users always see the top three closest options.
+
+While the video illustrates how this dynamic updating works, please note that we do not show a user physically moving closer to another museum, as that would require a real-time demonstration of movement, which is not feasible for this recording. However, the functionality remains clear: as users navigate through their environment, the app continuously adapts to provide the most relevant and convenient museum options.
+
+### Flutter
+
+https://github.com/user-attachments/assets/c99999b6-8783-4bc9-ab9b-a67ebf73d336
+
+### Kotlin
+
+
+https://github.com/user-attachments/assets/f5a5e1e8-95e7-4b8c-8760-53b2db6330e9
+
+
+## Are considered smart features: Text to speech of the artwork interpretation.
+
+### Flutter
+
+https://github.com/user-attachments/assets/36561a1c-ab32-4aa3-965e-524b060ff1a0
+
+
+### Kotlin
+
+
+https://github.com/user-attachments/assets/fa17dba9-c2b9-454e-af3d-c5cb739d53b4
+
+
+
+## Allow users authentication: Log in and register a user.
+
+### Flutter
+
+https://github.com/user-attachments/assets/5ca7867d-6972-4bbd-8a0a-f7b8626b4fa4
+
+
+### Kotlin
+
+
+https://github.com/user-attachments/assets/69cc83b2-acb1-4ef3-bd11-32ed546849ce
+
+
+## Use external services: Invoke the Django backend to get an artist and all his/her artworks (artist view). 
+
+### Flutter
+
+
+https://github.com/user-attachments/assets/a1521a1e-af53-4790-820e-d0540fa7c20d
+
+
+
+### Kotlin
+
+https://github.com/user-attachments/assets/39b002e4-45bf-4030-855d-29ae7fcca28a
+
+
+## Implemented Features in Sprint 3
 
 ## Implemented Features in Sprint 4
 ### Flutter
@@ -720,8 +811,91 @@ https://github.com/user-attachments/assets/429fe236-f66e-4a43-8c6b-d613d6cd5d2b
 
 https://github.com/user-attachments/assets/59eb1fcd-d2b8-43b8-82c9-5b269a8d3ec5
 
+## Implemented BQ Sprint 2
 
-## BQ
+Some of the **business questions** were implemented through an **analytics pipeline** connected to **Firebase**, which uses a **Firestore database**. This pipeline communicates with **Looker Studio**, our main visualization tool for all business questions that are not directly visible to the user within the app.
+
+For a comprehensive view of our analytics, you can explore the following report:
+
+[View Analytics Report in Looker Studio](https://lookerstudio.google.com/reporting/e7933023-63cb-4985-b239-d853eedf02f4)
+
+This setup allows us to gather, process, and visualize critical insights that help drive decision-making and continuous improvement of the app.
+
+## Type 2
+
+### 2.1
+Question: What other artworks or exhibitions might interest the user based on his/her previous searches and interactions?
+
+Context: This question allows the app to provide personalized recommendations for other artworks or exhibitions that align with the user’s preferences. By analyzing the user’s past searches, viewed artworks, and interactions within the app, the analytical engine can suggest similar or related pieces that the user might enjoy, enhancing their overall experience. This is a type 2 question because it focuses on improving the user experience by tailoring recommendations to individual user preferences. By providing personalized suggestions, the app can enhance user engagement and satisfaction, ultimately fostering a more meaningful and enjoyable interaction with the content.
+
+
+
+This BQ was implemented for both Flutter and Kotlin app.
+
+### Flutter app (_Implemented by Juan Camilo Neira Campos_)
+
+https://github.com/user-attachments/assets/8d427232-af2a-4ea4-8701-bedbbd6fd276
+
+### Kotlinn app (_Implemented by Dionny Cárdenas_)
+
+## Without Log in
+
+https://github.com/user-attachments/assets/351df966-5d71-4da0-b144-e080dc1fe84f
+
+## With Login
+
+https://github.com/user-attachments/assets/3eef7506-0036-4d14-aeb4-7adf6ad71bc4
+
+
+## Type 3
+
+### 3.1
+_Implemented by Daniel Villar_
+
+Question: What is the proportion of users who actively engage in the forum compared to those who simply open the forum feature, and how does this engagement index change over time?
+
+Context: This question aims to measure the effectiveness of the forum feature in the app by calculating the ratio of users who participate (i.e., comment) compared to those who only open the forum without engaging. This "engagement index" provides valuable insights into how compelling and interactive the forum is for users. By tracking this index over time, the app can identify trends in user engagement, determine whether changes or improvements to the forum are having the desired effect, and make data-driven decisions to enhance user participation. This question is crucial for understanding user behavior and optimizing the forum's role in the app’s overall ecosystem. This is a type 3 question because it focuses on analyzing the performance and impact of a specific feature (the forum) to determine whether it meets user needs and expectations. The insights gained can guide decisions regarding enhancements, modifications, or potential removal of the feature based on user engagement trends.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c9f2a777-2d3a-4bf1-8d92-600a87660971" alt="BQ32" width="700"/>
+</p>
+
+### 3.2
+_Implemented by David Santiago Vargas_
+
+Question: How often do users complete the full audio description for a piece of art versus skipping or stopping early?
+
+Context: This question focuses on understanding user engagement with the audio description feature, a critical aspect of the app's functionality, especially for visually impaired users. By analyzing how often users listen to the entire audio description versus abandoning it midway, the app can identify potential issues in content quality, length, or relevance. This data will help in refining the audio content to better match user expectations, thus enhancing the overall user experience and ensuring the app effectively serves its core audience. This is a type 3 question because it analyzes a specific feature (the audio description) to evaluate its effectiveness and user engagement. The findings will guide decisions regarding potential enhancements or adjustments needed to improve the feature's quality and relevance, ensuring it meets the needs of the intended user base.
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c5ff0683-bf96-4731-a2c8-ae624b7da0f0" alt="BQ32" width="700"/>
+</p>
+
+### 3.3 
+_Implemented by Sebastian Guerrero_
+
+Question: Which three core functionalities are being used, on average, the most in the last month?
+
+Context: This question helps identify what are the top funtionalities being used, giving the developers an idea on what features they should center and develop more. This analysis can provide insights into user preferences and behaviors, helping to understand which features are most valuable to users. This information could guide future development efforts, such as enhancing popular features, ensuring they remain robust, and possibly expanding their capabilities based on their high usage. This is a type 3 question because it analyzes the usage patterns of specific features within the app. Understanding which functionalities are most frequently used allows the business to make informed decisions about resource allocation, feature enhancements, and future development, ensuring that the app evolves in line with user needs and preferences.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4a1fe817-cf19-44c2-ad92-52e6bdea5be1" alt="BQ33" width="700"/>
+</p>
+
+
+## Type 4
+
+### 4.1
+
+_Implemented by Santiago Najar_
+Question: What is the most saved/liked artwork in a museum in the last month?
+
+Context: This question focuses on how museum administrators can utilize the app's data to make informed decisions that enhance the overall visitor experience. By analyzing trends in user behavior, such as which exhibits are most interacted with, museums can optimize their exhibits and services to better meet the needs and interests of their visitors and can create souvenirs for specific atrwoks. This is a type 4 question because it explores how museums can leverage user interaction data to generate revenue and enhance their offerings. By understanding which artworks are most popular among visitors, museums can make strategic decisions that not only improve visitor satisfaction but also create opportunities for profit through targeted merchandise and exhibit improvements
+
+## Implemented BQ Sprint 3
+
+## Implemented BQ Sprint 4
 
 ### Type 3
 **Question:** How frequently has the Map functionality been used over time?
