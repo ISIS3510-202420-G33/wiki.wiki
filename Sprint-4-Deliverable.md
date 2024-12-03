@@ -730,8 +730,15 @@ The graph demonstrates that the app is highly optimized, with stable memory usag
 
 1. Overdrawing
 
-<img src="https://github.com/user-attachments/assets/aa1a91f3-438d-44a3-97c3-43a708ebe81f" alt="image" width="400" />
+Overdrawing occurs when the system renders the same pixels multiple times in a single frame, leading to performance issues such as increased CPU/GPU workload, higher battery consumption, and reduced frame rates. This can also cause excessive memory use, thermal issues, and poor scalability, especially on lower-end devices. To avoid overdrawing, it's important to optimize layouts, minimize unnecessary transparency, and remove invisible or overlapping views. By doing so, you can improve performance, battery life, and overall user experience.
 
+In the following image we can see problems in the favorites artworks view with execive overdrawing in the cards.
+
+<img src="https://github.com/user-attachments/assets/aa1a91f3-438d-44a3-97c3-43a708ebe81f" alt="image" width="300" />
+
+First we can fix the navigation element at the top of the screen for this, we want to change the background color to a transparent background in the row that encapsulates the back button, title and user button the changes can be seen in the following code snippets found in the views/composables/LikedListScreen.kt.
+
+- Original Code
 
 ``` kotlin
 / Barra superior con la flecha atrás y el título centrado
@@ -744,11 +751,11 @@ The graph demonstrates that the app is highly optimized, with stable memory usag
             ) { ...}
 ```
 
-
+- Optimized Code
 ```kotlin
 // Barra superior con la flecha atrás y el título centrado
             Row(
-                modifier = Modifier
+                modif![image]()ier = Modifier
                     .fillMaxWidth()
                     .height(80.dp)
                     .background(Color.Transparent),
@@ -757,23 +764,61 @@ The graph demonstrates that the app is highly optimized, with stable memory usag
 
 ```
 
+Next we can also reduce the overdrawing in the card itself by also changing the default background to transparent in each card. This canges can be seen in the folowing code found in the views/composables/LikedListScreen.kt:
 
-![image](https://github.com/user-attachments/assets/4bd6133d-9973-4fef-8a5e-53e2f88d41a7)
+- Original Code
+```kotlin
+Card(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clickable { onClick() },
+            elevation = 4.dp
+        ) { ... }
+
+```
+
+- Optimized code
+```kotlin
+Card(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clickable { onClick() },
+            elevation = 4.dp,
+            backgroundColor = Color.Transparent
+        ) { ... }
+```
+
+
+Now we can see the view has reduced the overdrawing, this way optimizing load times and using les processing power for redrawing the same pixels with the same color.
+
+<img src="https://github.com/user-attachments/assets/4bd6133d-9973-4fef-8a5e-53e2f88d41a7" alt="image" width="300" />
 
 
 
 2. Caching Structure 
 
+In the following image we can see the memory usage before optimizations, we can see a spike wen we insert a new item to the cache and everytime there is a spike. For optimizing the cache used we changed from a hashmap datastructure to an arraymap. ArrayMap is often considered better than HashMap in Android development due to its lower memory usage and better performance in scenarios where the number of entries is small or fixed. Unlike HashMap, which uses more memory due to its overhead for resizing and storing entries, ArrayMap is optimized for lightweight storage with a simpler structure, making it more efficient for handling small datasets. This is particularly beneficial in resource-constrained environments like mobile apps, where memory and performance optimizations are crucial.
+
 ![image](https://github.com/user-attachments/assets/eba568ba-b713-4700-9e29-1b5458b2935a)
 
-```private val cache = ArrayMap<Int, ArtworkResponse>()````
+- Original code found in cache/ArtworkCache:
+```kotlin
+private val cache = ArrayMap<Int, ArtworkResponse>()
+```
 
-`private val cache = HashMap<Int, ArtworkResponse>()`
+- Optimized code found in cache/ArtworkCache:
+```kotlin
+private val cache = HashMap<Int, ArtworkResponse>()
+```
+
+And finally we can see that we still get some memory usage but the spikes are way less noticable, each time a new element is added it does not create a spike very big but it remains fairly consistent.
 
 ![image](https://github.com/user-attachments/assets/9efe500d-6004-49ca-841a-993a43e92b84)
 
 
 3. Unused Imports 
+
+
 
 
 
