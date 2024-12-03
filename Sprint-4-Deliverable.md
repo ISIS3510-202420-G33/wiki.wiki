@@ -1658,9 +1658,9 @@ Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
 
 # Ethics Video
 
-_Video source: https://youtu.be/baXnAzXPK6k
+_Video source: https://youtu.be/baXnAzXPK6k_
 
-[![Video Thumbnail](https://youtu.be/baXnAzXPK6k/1.jpg)](https://youtu.be/baXnAzXPK6k)
+[![Video Thumbnail](https://img.youtube.com/vi/baXnAzXPK6k/1.jpg)](https://youtu.be/baXnAzXPK6k)
 
 # Sprint 4 Contributions
 
