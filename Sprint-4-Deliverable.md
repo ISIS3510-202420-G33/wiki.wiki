@@ -1315,7 +1315,7 @@ _Implemented by Dionny S. Cárdenas_
 
 **Context:** This question aims to help developers determine on the app built on Kotlin,how really are used the new feature Comments section. It makes to know if the users are really using the commentary section and sharing their thoughts. The goal is to find up how are the users engaged to read about the opinion of other people or sharing their owns.
 
-![imagen](https://github.com/user-attachments/assets/888c7762-cac6-423c-8eb7-676b930677d3)
+![imagen](https://github.com/user-attachments/assets/c5bdf116-5a30-4d82-a26a-62f522496cf1)
 
 
 ### Type 4
