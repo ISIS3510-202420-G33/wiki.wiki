@@ -1151,6 +1151,16 @@ _Implemented by Santiago Najar_
 
 ![imagen](https://github.com/user-attachments/assets/934cc022-4d47-4cb2-bd12-65900bd0c9a6)
 
+
+**Question:** How frequently has the comments section been used over time?
+
+_Implemented by Dionny S. Cárdenas_
+
+**Context:** This question aims to help developers determine on the app built on Kotlin,how really are used the new feature Comments section. It makes to know if the users are really using the commentary section and sharing their thoughts. The goal is to find up how are the users engaged to read about the opinion of other people or sharing their owns.
+
+![imagen](https://github.com/user-attachments/assets/888c7762-cac6-423c-8eb7-676b930677d3)
+
+
 ### Type 4
 **Question:** Which artworks are most frequently accessed through the favorites view over the last month?
 
