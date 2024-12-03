@@ -803,12 +803,12 @@ In the following image we can see the memory usage before optimizations, we can 
 
 - Original code found in cache/ArtworkCache:
 ```kotlin
-private val cache = ArrayMap<Int, ArtworkResponse>()
+private val cache = HashMap<Int, ArtworkResponse>()
 ```
 
 - Optimized code found in cache/ArtworkCache:
 ```kotlin
-private val cache = HashMap<Int, ArtworkResponse>()
+private val cache = ArrayMap<Int, ArtworkResponse>()
 ```
 
 And finally we can see that we still get some memory usage but the spikes are way less noticable, each time a new element is added it does not create a spike very big but it remains fairly consistent.
@@ -817,6 +817,11 @@ And finally we can see that we still get some memory usage but the spikes are wa
 
 
 3. Unused Imports 
+
+![image](https://github.com/user-attachments/assets/75a43e2f-dfe0-4502-9272-e938029581fe)
+
+
+![image](https://github.com/user-attachments/assets/815c794b-6f22-42aa-8e5d-21e9b0b4b580)
 
 
 
