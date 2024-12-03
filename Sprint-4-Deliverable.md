@@ -620,6 +620,8 @@ The following analysis evaluates the **Access to the Map View** scenario in the 
 
 **LINK:** https://youtu.be/NbPB6y86Lrw?si=w3hD5RrRgDL4cr4J
 
+Before the micro-optimizations, the Map View in the Memory Profiler displayed some inefficiencies in memory management. The memory chart shows frequent garbage collection (GC) events, represented by purple triangles, and noticeable fluctuations in memory allocation, as indicated by the blue dots. These fluctuations suggest that objects were being frequently created and disposed of, leading to higher memory churn. While the Color class consumed the most memory (7.2 KB across 139 instances), other objects like JInheritedProviderScopeElement and SingleChildRenderObjectElement showed smaller, consistent memory usage. However, the overall memory profile hinted at opportunities for improvement, especially in optimizing object reuse and reducing redundant allocations, which could enhance performance and stability.
+
 ### Micro-Optimizations Applied
 
 The same micro-optimizations applied in **Scenario 1** were also implemented here because they were performed in shared code blocks, such as the facade, which impact all views of the app. These optimizations ensure consistent performance improvements across different features and functionalities, contributing to an efficient and responsive application overall.
@@ -637,6 +639,7 @@ Below is the accompanying video.
 
 **LINK:** https://youtu.be/rHkEZrzU8sI?si=_QF41JuURajq6GqE
 
+Following the micro-optimizations, the Memory Profiler for the Map View shows significant improvements in stability and efficiency. The memory chart now displays a flatter and more consistent trendline, with fewer and more evenly spaced GC events, reflecting reduced memory churn. The blue dots, representing memory allocations, are more evenly distributed, indicating better control over object creation and reuse. The Color class still consumes 7.2 KB across 139 instances, and other classes retain lightweight memory usage, but the overall reduction in memory fluctuations and GC frequency demonstrates a more efficient management of resources. These optimizations result in a smoother and more predictable memory behavior, ensuring better performance and scalability for the Map View.
 
 # Profiling Scenarios (Kotlin)
 ## Scenario 1- Opening the app, main menu.
