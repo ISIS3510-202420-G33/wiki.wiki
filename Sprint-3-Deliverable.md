@@ -99,6 +99,13 @@ https://github.com/user-attachments/assets/59eb1fcd-d2b8-43b8-82c9-5b269a8d3ec5
 
 ### Kotlin
 
+#### Artists View
+
+https://github.com/user-attachments/assets/c80b2882-76a1-47b8-ac56-b8cba2232556
+
+#### Museum View
+
+https://github.com/user-attachments/assets/124fe92c-b03e-4647-a7ad-bc0b845ea6a4
 
 # List of Implemented Business Questions
 
