@@ -840,6 +840,14 @@ https://github.com/user-attachments/assets/39b002e4-45bf-4030-855d-29ae7fcca28a
 
 ### Kotlin
 
+#### Artists View
+
+https://github.com/user-attachments/assets/c80b2882-76a1-47b8-ac56-b8cba2232556
+
+#### Museum View
+
+https://github.com/user-attachments/assets/124fe92c-b03e-4647-a7ad-bc0b845ea6a4
+
 ### Flutter
 
 #### Search Bar
