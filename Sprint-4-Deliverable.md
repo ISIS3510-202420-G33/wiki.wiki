@@ -730,9 +730,10 @@ The graph demonstrates that the app is highly optimized, with stable memory usag
 
 1. Overdrawing
 
-![image](https://github.com/user-attachments/assets/aa1a91f3-438d-44a3-97c3-43a708ebe81f)
+<img src="https://github.com/user-attachments/assets/aa1a91f3-438d-44a3-97c3-43a708ebe81f" alt="image" width="400" />
 
-``` 
+
+``` kotlin
 / Barra superior con la flecha atrás y el título centrado
             Row(
                 modifier = Modifier
@@ -741,6 +742,19 @@ The graph demonstrates that the app is highly optimized, with stable memory usag
                     .background(Color.White),
                 verticalAlignment = Alignment.CenterVertically
             ) { ...}
+```
+
+
+```kotlin
+// Barra superior con la flecha atrás y el título centrado
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(80.dp)
+                    .background(Color.Transparent),
+                verticalAlignment = Alignment.CenterVertically
+            ) { ... }
+
 ```
 
 
