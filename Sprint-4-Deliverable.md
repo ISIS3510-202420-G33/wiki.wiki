@@ -9,6 +9,24 @@
    - [Scenario 1- Create an account](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#scenario-1--create-an-account)
       - [Overdrawing Analysis](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#overdrawing-analysis)
       - [GPU Rendering Analysis (before Micro-Optimization)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#gpu-rendering-analysis-before-micro-optimization)
+      - [Memory Management Analysis (before Micro-Optimization)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#memory-management-analysis-before-micro-optimization)
+      - [Micro-Optimizations Applied](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#micro-optimizations-applied)
+      - [GPU Rendering Analysis (after Micro-Optimization)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#gpu-rendering-analysis-after-micro-optimization)
+      - [Memory Management Analysis (after Micro-Optimization)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#memory-management-analysis-after-micro-optimization)
+   - [Scenario 2: Access the Favorites View and See the Details of One Artwork](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#scenario-2-access-the-favorites-view-and-see-the-details-of-one-artwork)
+      - [Overdrawing Analysis](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#overdrawing-analysis-1)
+      - [GPU Rendering Analysis (before Micro-Optimization)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#gpu-rendering-analysis-before-micro-optimization-1)
+      - [Memory Management Analysis (before Micro-Optimization)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#memory-management-analysis-before-micro-optimization-1)
+      - [Micro-Optimizations Applied](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#micro-optimizations-applied-1)
+      - [GPU Rendering Analysis (after Micro-Optimization)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#gpu-rendering-analysis-after-micro-optimization-1)
+      - [Memory Management Analysis (after Micro-Optimization)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#memory-management-analysis-after-micro-optimization-1)
+   - [Scenario 3: Access to the Map View](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#scenario-3-access-to-the-map-view)
+      - [Overdrawing Analysis](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#overdrawing-analysis-2)
+      - [GPU Rendering Analysis (before Micro-Optimization)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#gpu-rendering-analysis-before-micro-optimization-2)
+      - [Memory Management Analysis (before Micro-Optimization)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#memory-management-analysis-before-micro-optimization-2)
+      - [Micro-Optimizations Applied](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#micro-optimizations-applied-2)
+      - [GPU Rendering Analysis (after Micro-Optimization)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#gpu-rendering-analysis-after-micro-optimization-2)
+      - [Memory Management Analysis (after Micro-Optimization)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#memory-management-analysis-after-micro-optimization-2)
 
 - [Profiling Scenarios (Kotlin)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#profiling-scenarios-kotlin)
     - [Scenario 1 - Opening the app main menu](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#scenario-1--opening-the-app-main-menu)
@@ -25,6 +43,8 @@
 - [Local Storage Strategies](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#local-storage-strategies)
 - [Multi-threading Strategies](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#multi-threading-strategies)
 - [Caching Strategies](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#caching-strategies) 
+- [Sprint 4 Contributions](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#sprint-4-contributions) 
+
  
 
 
