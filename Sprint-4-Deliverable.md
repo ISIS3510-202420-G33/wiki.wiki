@@ -1683,5 +1683,12 @@ Design by Dionny Cardenas, Santiago Najar y Sebastian Guerrero
 
 
 ### Sebastian Guerrero
-
+- BQ type 3
+- Value proposition
+- Fix some bugs
+- Design, implement and justify micro-optimization strategies
+- GPU rendering analysis
+- GPU rendering analysis videos
+- View search implementation
+- Wiki
 
