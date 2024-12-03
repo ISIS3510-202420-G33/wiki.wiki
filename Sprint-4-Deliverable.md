@@ -31,6 +31,7 @@
 - [Profiling Scenarios (Kotlin)](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#profiling-scenarios-kotlin)
     - [Scenario 1 - Opening the app main menu](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#scenario-1--opening-the-app-main-menu)
     - [Scenario 2 - Artworks](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#scenario-2---artworks)
+    - [Scenario 3 - Artwork detail](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#Scenario-3-ArtWork-Detail)
 - Implemented Features
     - [Implemented Features Sprint 2](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-features-in-sprint-2)
     - [Implemented Features Sprint 3](https://github.com/ISIS3510-202420-G33/wiki/wiki/Sprint-4-Deliverable#implemented-features-in-sprint-3)
@@ -935,7 +936,48 @@ Now we can see that the peak in the cpu usage is much lower and it takes much le
 
 ![image](https://github.com/user-attachments/assets/815c794b-6f22-42aa-8e5d-21e9b0b4b580)
 
+## Scenario 3 ArtWork Detail
 
+### Gpu Analysis
+![imagen](https://github.com/user-attachments/assets/c0f9cc50-2d5f-4411-8814-7f688f89961f)
+
+The overdraw analysis of the "Art Detail View" reveals inefficiencies in rendering, with multiple overlapping layers causing unnecessary GPU work. While the light green areas, like the background, indicate efficient rendering with no overdraw, most UI components, such as the header, artwork image, buttons, and bottom navigation bar, show light and dark red zones. These red areas highlight significant overdraw, where multiple layers are unnecessarily drawn over each other. This inefficient rendering leads to performance issues, especially on devices with lower processing power, and can be addressed by simplifying the layout structure.
+
+The header, which includes the "ARTWORK" text and the profile icon, exhibits dark red overdraw, likely caused by overlapping background layers and shadow effects. Similarly, the artwork image itself has significant dark red areas, which suggest redundant background rendering or improper scaling of the image. Buttons, such as "Crash App Simulation" and "View Artist Detail," show similar issues, with overlapping shapes, padding, and shadow effects contributing to overdraw. Even the bottom navigation bar, with its icons and background, suffers from overlapping elements, which could be simplified to improve performance.
+
+### CPU Analysis
+
+![imagen](https://github.com/user-attachments/assets/0133f0eb-07af-45d1-8fec-94772d0500d3)
+
+The memory consumption graph for the "Artwork Detail View" shows a steady and well-managed allocation of resources. The total memory usage stabilizes around 291 MB, with native memory occupying the largest portion at 119.6 MB, followed by "others" at 128.8 MB, and smaller contributions from Java (23.2 MB) and code (17.8 MB). The garbage collector (GC) activity is present but infrequent, indicating that the app is efficiently managing memory without unnecessary spikes or leaks. The flat behavior of the dashed line (allocated memory) further confirms that there are no major memory allocation issues or excessive memory churn when interacting with this view.
+
+Given the data, there appears to be no significant optimization needed for this screen. The system effectively clears memory when needed, and no abnormal memory spikes or high GC activity are detected. This suggests that the view is well-optimized in terms of layout rendering, resource loading, and overall memory management. The steady-state behavior of the memory profile is a positive indicator of a stable and efficient implementation.
+
+### Optimizations
+![imagen](https://github.com/user-attachments/assets/fd072dcd-275e-499f-8bfd-5b7c09c9b3db)
+
+- **Top Bar**
+
+- before
+
+```Kotlin
+backgroundColor = Color.White
+elevation = AppBarDefaults.TopAppBarElevation
+```
+- After
+
+```Kotlin
+backgroundColor = Color.White
+elevation = 0.dp
+```
+Removed unnecessary shadow rendering to avoid overdraw, as the background color is already white.
+
+- **Imports**
+- before
+![imagen](https://github.com/user-attachments/assets/bfa9e7ea-281f-47fa-bfdc-27b27bad9ab1)
+
+- After
+![imagen](https://github.com/user-attachments/assets/904f24cd-b305-4e98-bd61-29e334bb232b)
 
 
 
