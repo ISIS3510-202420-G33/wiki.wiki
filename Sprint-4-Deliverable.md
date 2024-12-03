@@ -730,12 +730,29 @@ The graph demonstrates that the app is highly optimized, with stable memory usag
 
 1. Overdrawing
 
+![image](https://github.com/user-attachments/assets/aa1a91f3-438d-44a3-97c3-43a708ebe81f)
+
+``` 
+/ Barra superior con la flecha atrás y el título centrado
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(80.dp)
+                    .background(Color.White),
+                verticalAlignment = Alignment.CenterVertically
+            ) { ...}
+```
+
+
+![image](https://github.com/user-attachments/assets/4bd6133d-9973-4fef-8a5e-53e2f88d41a7)
+
+
 
 2. Caching Structure 
 
 ![image](https://github.com/user-attachments/assets/eba568ba-b713-4700-9e29-1b5458b2935a)
 
-`private val cache = ArrayMap<Int, ArtworkResponse>()`
+```private val cache = ArrayMap<Int, ArtworkResponse>()````
 
 `private val cache = HashMap<Int, ArtworkResponse>()`
 
