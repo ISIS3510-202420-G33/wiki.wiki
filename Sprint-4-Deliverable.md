@@ -1750,7 +1750,13 @@ _Video source: https://youtu.be/baXnAzXPK6k_
 - Wiki
 
 ### Dionny Cardenas
-
+- BQ type 3
+- Value proposition
+- Design, implement and justify micro-optimization strategies
+- View Comments Section implementation
+- Recording features
+- Wiki
+- Edit Ethics Video
 
 ### Sebastian Guerrero
 - BQ type 3
